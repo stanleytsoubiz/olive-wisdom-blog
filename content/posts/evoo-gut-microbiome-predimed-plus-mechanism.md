@@ -11,10 +11,10 @@ tags: ["PREDIMED", "腸道菌相", "多酚", "認知功能", "科學研究"]
 sources:
   - "Estruch R, et al. (2018). Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with EVOO or nuts (corrected). N Engl J Med, 378(25), e34. https://doi.org/10.1056/NEJMoa1800389"
   - "Ni J, Nishi SK, Babio N, et al. (2026). Total and different types of olive oil consumption, gut microbiota, and cognitive function changes in older adults. Microbiome. https://doi.org/10.1186/s40168-025-02306-4"
-  - "Muralidharan J, Papandreou C, Schneider BC, et al. (2021). Effect on gut microbiota of a 1-year lifestyle intervention with Mediterranean diet plus caloric restriction and physical activity (PREDIMED-Plus). Am J Clin Nutr, 114(3), 1148-1158. https://doi.org/10.1093/ajcn/nqab150"
+  - "Muralidharan J, Moreno-Indias I, Bulló M, et al. (2021). Effect on gut microbiota of a 1-year lifestyle intervention with Mediterranean diet plus caloric restriction and physical activity (PREDIMED-Plus). Am J Clin Nutr, 114(3), 1148-1158. https://doi.org/10.1093/ajcn/nqab150"
   - "Farràs M, Martinez-Gili L, Portune K, et al. (2020). Modulation of the gut microbiota by olive oil phenolic compounds: implications for lipid metabolism, immune system, and obesity. Nutrients, 12(8), 2200. https://doi.org/10.3390/nu12082200"
   - "Barrera-Chamorro L, et al. (2025). Unveiling the neuroprotective impact of virgin olive oil ingestion via the microbiota-gut-brain axis. Food Funct. https://doi.org/10.1039/D4FO04560B"
-  - "de la Cruz JC, Jimenez-Lucena R, Rangel-Zúñiga OA, et al. (2025). Gut Microbiota Signatures as Predictors of Cardiovascular Events: The CORDIOPREV Randomized Clinical Trial. European Heart Journal. https://doi.org/10.1093/eurheartj/ehaf181"
+  - "Arenas-Montes J, et al. (2025). A microbiota pattern associated with cardiovascular events in secondary prevention: the CORDIOPREV study. European Heart Journal, 46(22), 2104-2115. https://doi.org/10.1093/eurheartj/ehaf181"
 focusKeyword: "橄欖油腸道菌"
 qc_gate:
   GA1: pass
@@ -29,7 +29,7 @@ faq:
   - q: "橄欖油多酚如何改變腸道菌相？"
     a: "橄欖油多酚（包括 Hydroxytyrosol、Oleuropein 衍生物等）僅約 5-10% 在小腸被吸收，其餘 90% 直接進入結腸，成為腸道益菌的碳源與調節信號。研究顯示多酚會選擇性地與 Bifidobacterium、Lactobacillus、Akkermansia muciniphila 等菌屬的生長相關，同時觀察到 Firmicutes/Bacteroidetes 比值（該比值升高與代謝症候群和動脈粥狀硬化風險相關）有所下降。菌群代謝多酚後觀察到短鏈脂肪酸（SCFA，尤其是丁酸）生成增加，丁酸與腸道屏障完整性維護及全身性炎症反應調節相關。（來源：Farràs et al., Nutrients, 2020, DOI: 10.3390/nu12082200）"
   - q: "PREDIMED 的心血管保護效果，和腸道菌有什麼關係？"
-    a: "PREDIMED（2013/2018，NEJM，n=7,447）觀察到補充特級初榨橄欖油的地中海飲食與心血管複合事件 HR 0.69（95% CI 0.53–0.91），即相對心血管複合事件風險約低 31% 相關，但當時研究並未直接檢測腸道菌相。後續的 CORDIOPREV 研究（de la Cruz JC et al., European Heart Journal, 2025，DOI: 10.1093/eurheartj/ehaf181）在 679 名冠心病患者中發現，10 個腸道菌屬組合與心血管不良事件預測指標相關（AUC 68.8%）。這兩條研究線索指向同一個值得深入探索的方向：橄欖油多酚透過腸道菌相生態改變和腸道屏障調節，可能是 PREDIMED 觀察到的心血管關聯背後的中介機制之一。我們要特別說明：PREDIMED 原始研究並未追蹤腸道菌相，心血管保護觀察與腸道菌機制的連結目前仍為研究假說，尚未有直接因果證明的 RCT 支撐。"
+    a: "PREDIMED（2013/2018，NEJM，n=7,447）觀察到補充特級初榨橄欖油的地中海飲食與心血管複合事件 HR 0.69（95% CI 0.53–0.91），即相對心血管複合事件風險約低 31% 相關，但當時研究並未直接檢測腸道菌相。後續的 CORDIOPREV 研究（Arenas-Montes J et al., European Heart Journal, 2025，DOI: 10.1093/eurheartj/ehaf181）在 679 名冠心病患者中發現，10 個腸道菌屬組合與心血管不良事件預測指標相關（驗證集 AUC 68.6%）。這兩條研究線索指向同一個值得深入探索的方向：橄欖油多酚透過腸道菌相生態改變和腸道屏障調節，可能是 PREDIMED 觀察到的心血管關聯背後的中介機制之一。我們要特別說明：PREDIMED 原始研究並未追蹤腸道菌相，心血管保護觀察與腸道菌機制的連結目前仍為研究假說，尚未有直接因果證明的 RCT 支撐。"
   - q: "每天吃多少橄欖油才能對腸道菌相有效？"
     a: "目前無針對腸道菌相的官方最低有效劑量標準。參考現有研究的用量框架：PREDIMED 試驗中補充 EVOO 組每日約攝取 50 mL（4 湯匙）；地中海人群的自然觀察數據顯示每日 25-50 mL 初榨橄欖油（約含 9 mg 酚類）即與腸道益菌促進相關。實踐建議：每日 1-2 湯匙（15-30 mL）多酚含量 ≥250 mg/kg 的特級初榨橄欖油作為日常烹飪主油，是目前科學依據最穩健的起點。我們的建議是：多酚含量決定到腸道的有效劑量——選一瓶標注 TPC（總多酚含量）的油，讓數字說話。"
 draft: false

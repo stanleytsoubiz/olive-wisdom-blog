@@ -14,7 +14,7 @@ sources:
   - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 16 – 2019."
   - "European Commission Regulation (EEC) No 2568/91 on the characteristics of olive oil and olive-residue oil."
   - "Lucci, P., Bertoz, V., Pacetti, D., Moret, S., & Conte, L. (2020). Effect of the Refining Process on Total Hydroxytyrosol, Tyrosol, and Tocopherol Contents of Olive Oil. Foods, 9(3), 292. https://doi.org/10.3390/foods9030292"
-  - "Gomez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at three different temperatures. *Food Chemistry*, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
+  - "Gomez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at room temperature. *Food Chemistry*, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
 faq:
   - q: "顏色越深代表橄欖油品質越好嗎？"
     a: "不一定。橄欖油顏色（金黃到深綠）主要反映品種、熟成度與產地，而非品質高低。顏色無法作為 EVOO 品質判斷依據，化學指標（酸度 ≤0.8%、過氧化值 ≤20、K270 ≤0.22）與感官評鑑才是關鍵。我們的建議是：選油時翻看化學指標數字，而非觀察油液顏色。"

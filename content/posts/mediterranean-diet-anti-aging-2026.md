@@ -12,7 +12,7 @@ coverImage: "/images/covers/mediterranean-diet-anti-aging-2026.jpg"
 coverAlt: "深色木桌上的地中海餐桌：烤魚、番茄、麵包、橄欖與橄欖油瓶，暖色側光"
 sources:
   - "Estruch, R. et al. (2018). Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. New England Journal of Medicine, 378(25), e34. https://doi.org/10.1056/NEJMoa1800389（2013 年原版因隨機分派問題撤回，此為 2018 年重分析重刊版）"
-  - "Boccardi, V. et al. (2021). Modulation of Telomere Length by Mediterranean Diet, Caloric Restriction, and Exercise: Results from PREDIMED-Plus Study. Antioxidants, 10(10):1596. https://pubmed.ncbi.nlm.nih.gov/34679731/"
+  - "Fernández de la Puente, M. et al. (2021). Modulation of Telomere Length by Mediterranean Diet, Caloric Restriction, and Exercise: Results from PREDIMED-Plus Study. Antioxidants, 10(10):1596. https://pubmed.ncbi.nlm.nih.gov/34679731/"
   - "Canudas, S. et al. (2020). Mediterranean Diet and Telomere Length: A Systematic Review and Meta-Analysis. Advances in Nutrition, 11(6):1544-1554. https://pmc.ncbi.nlm.nih.gov/articles/PMC7666892/"
   - "Caruso, D. et al. (2023). Hydroxytyrosol Interference with Inflammaging via Modulation of Inflammation and Autophagy. Nutrients, 15(4):1070. https://pmc.ncbi.nlm.nih.gov/articles/PMC10096543/"
   - "EFSA (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
@@ -54,7 +54,7 @@ draft: false
 
 端粒（Telomere）是染色體末端的保護結構，每次細胞分裂都會縮短一段。端粒長度與細胞生物年齡指標直接相關。
 
-PREDIMED-Plus 研究（Boccardi et al., 2021）探討地中海飲食、熱量限制與運動對端粒長度的影響，是目前最具規模的飲食介入端粒研究之一。研究觀察到地中海飲食模式與端粒縮短減緩有相關趨勢；系統性回顧與統合分析（Canudas et al., 2020，納入 14 項研究）觀察到較高的地中海飲食依從性與較長的端粒長度之間呈正相關。相關機制：Omega-3 脂肪酸與橄欖多酚與慢性低度炎症（Inflammaging）下調有相關，與每次細胞分裂時的氧化損傷指標較低有相關。
+PREDIMED-Plus 研究（Fernández de la Puente et al., 2021）探討地中海飲食、熱量限制與運動對端粒長度的影響，是一項隨機選取 80 人、實際分析 69 人、為期 1 年的先導子研究；追蹤後介入組與對照組在端粒長度上未見顯著組間差異（僅時間效應顯著），規模與結果都不支持強結論。系統性回顧與統合分析（Canudas et al., 2020，量化統合納入 8 項橫斷面研究、共 13,733 人）則觀察到較高的地中海飲食依從性與較長的端粒長度之間呈正相關。相關機制：Omega-3 脂肪酸與橄欖多酚與慢性低度炎症（Inflammaging）下調有相關，與每次細胞分裂時的氧化損傷指標較低有相關。
 
 ### 機制二：粒線體功能指標（細胞能量引擎）
 

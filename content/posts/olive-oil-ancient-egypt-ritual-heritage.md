@@ -12,7 +12,6 @@ sources:
   - "Bryan, C. P. (Trans.). (1974). *The Papyrus Ebers*. Ares Publishers. (Original work c. 1550 BC)"
   - "Ridgway, D. (1992). *The first western Greeks*. Cambridge University Press."
   - "Zohary, D., Hopf, M., & Weiss, E. (2012). *Domestication of plants in the Old World: The origin and spread of domesticated plants in Southwest Asia, Europe, and the Mediterranean Basin* (4th ed.). Oxford University Press."
-  - "Pagnoux, C., Butaud, J. F., Bouby, L., & Newton, C. (2013). Inferring the agronomic history of olive tree cultivation in the Mediterranean from the morphology of ancient olive endocarps. *Vegetation History and Archaeobotany*, 22, 409–430. https://doi.org/10.1007/s00380-013-0682-8"
 published: true
 coverAlt: "古埃及風格的橄欖油陶罐與象形文字石刻，法老時代的聖油儀式歷史場景｜知橄生活"
 focusKeyword: "古埃及橄欖油"
@@ -24,7 +23,7 @@ faq:
   - q: "地中海橄欖油文化從哪個文明起源？"
     a: "考古和遺傳學研究指出，橄欖樹的系統性栽培最早可追溯至約西元前 6000-7000 年的近東地區（現今以色列、巴勒斯坦和敘利亞一帶）。約西元前 3500 年，橄欖油生產技術傳播至克里特島，米諾斯文明建立了第一批大規模橄欖油生產和貿易體系。之後透過腓尼基人和希臘人的海上貿易網絡，橄欖油文化逐漸擴展至整個地中海世界。"
   - q: "古埃及橄欖油與今日特級初榨橄欖油的品質相比如何？"
-    a: "兩者在加工原理上相通：都是以機械方式壓榨果實取得油脂。但品質無法直接相比：古代沒有游離酸度（≤0.8%）或過氧化值（≤20 meq/kg）的系統性標準，品質完全依賴感官經驗與傳統工藝；現代特級初榨橄欖油的 IOC 標準是 20 世紀後才以科學語言建立的規範。現代考古化學能在古代容器殘留物中驗出脂肪酸等油脂痕跡，幫助判斷容器曾裝過什麼油，但無法還原當年油品的完整品質。Pagnoux et al.（2013）的種核形態學研究顯示，地中海各地古代橄欖栽培品系與今日主要品種存在遺傳連續性——現代消費者手中那瓶 Koroneiki 或 Picual，與 3,300 年前埃及使用的橄欖油，來自同一條農業馴化的歷史脈絡。"
+    a: "兩者在加工原理上相通：都是以機械方式壓榨果實取得油脂。但品質無法直接相比：古代沒有游離酸度（≤0.8%）或過氧化值（≤20 meq/kg）的系統性標準，品質完全依賴感官經驗與傳統工藝；現代特級初榨橄欖油的 IOC 標準是 20 世紀後才以科學語言建立的規範。現代考古化學能在古代容器殘留物中驗出脂肪酸等油脂痕跡，幫助判斷容器曾裝過什麼油，但無法還原當年油品的完整品質。依 Zohary、Hopf 與 Weiss（2012）的植物考古整理，橄欖的栽培馴化源自近東地區，其後傳遍地中海——現代消費者手中那瓶 Koroneiki 或 Picual，與 3,300 年前埃及使用的橄欖油，來自同一條綿延數千年的農業馴化脈絡。"
 draft: false
 ---
 

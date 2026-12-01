@@ -13,7 +13,7 @@ tags: ["CoA", "特級初榨", "品質驗證", "選購指南", "酸值", "多酚"
 sources:
   - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 16, 2025. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
   - "Cert, V., Moreda, W., & Pérez-Camino, M. C. (2000). Journal of Chromatography A, vol. 881, pp. 131–148. DOI: https://doi.org/10.1016/S0021-9673(00)00219-7"
-  - "Bendini, A. et al. (2007). Molecules, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/molecules12081679"
+  - "Bendini, A. et al. (2007). Molecules, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679"
   - "European Commission Regulation (EU) No 1348/2013. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R1348"
   - "Boskou, D. (Ed.) (2006). Olive Oil: Chemistry and Technology, 2nd ed. AOCS Press."
   - "Frankel, E. N. (2005). Lipid Oxidation, 2nd ed. Woodhead Publishing."
@@ -255,7 +255,7 @@ CoA 是你讀懂紙上語言的工具。手心的溫度，是最終的感官驗�
 
 2. Cert, V., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148. DOI: https://doi.org/10.1016/S0021-9673(00)00219-7
 
-3. Bendini, A., Cerretani, L., Carrasco-Pancorbo, A., Gómez-Caravaca, A. M., Segura-Carretero, A., Fernández-Gutiérrez, A., & Lercker, G. (2007). Phenolic molecules in virgin olive oils: a survey of their sensory properties, health effects, antioxidant activity and analytical methods. *Molecules*, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/molecules12081679
+3. Bendini, A., Cerretani, L., Carrasco-Pancorbo, A., Gómez-Caravaca, A. M., Segura-Carretero, A., Fernández-Gutiérrez, A., & Lercker, G. (2007). Phenolic molecules in virgin olive oils: a survey of their sensory properties, health effects, antioxidant activity and analytical methods. *Molecules*, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679
 
 4. European Commission Regulation (EU) No 1348/2013 of 16 December 2013 amending Regulation (EEC) No 2568/91 on the characteristics of olive oil and olive-residue oil and on the relevant methods of analysis. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R1348
 
