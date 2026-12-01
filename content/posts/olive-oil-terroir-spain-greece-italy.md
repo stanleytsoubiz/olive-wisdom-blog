@@ -10,9 +10,9 @@ coverImage: "/images/covers/olive-oil-terroir-spain-greece-italy.jpg"
 readTime: 7
 sources:
   - "International Olive Council (IOC). World Olive Oil Figures 2024-2025."
-  - "Servili, M. et al. (2016). Phenolic compounds in olive oil: Importance from a health perspective. Molecules."
+  - "Servili, M., Sordini, B., Esposto, S., Urbani, S., Veneziani, G., Di Maio, I., Selvaggini, R., & Taticchi, A. (2014). Biological activities of phenolic compounds of extra virgin olive oil. Antioxidants, 3(1), 1–23. https://doi.org/10.3390/antiox3010001"
   - "Aparicio, R. & Harwood, J. (2013). Handbook of Olive Oil: Analysis and Properties. Springer."
-  - "Cicerale, S. et al. (2012). Chemistry and health of olive oil phenolics. Critical Reviews in Food Science."
+  - "Cicerale, S., Conlan, X. A., Sinclair, A. J., & Keast, R. S. J. (2009). Chemistry and health of olive oil phenolics. Critical Reviews in Food Science and Nutrition, 49(3), 218–236. https://doi.org/10.1080/10408390701856223"
   - "European Commission. Protected Designations of Origin (PDO) database 2024."
 coverAlt: "三國橄欖油產地風景並排，西班牙安達盧西亞希臘科孚義大利托斯卡尼橄欖園｜知橄生活"
 focusKeyword: "橄欖油風土產地"
@@ -49,8 +49,8 @@ draft: false
 | 問題 | 答案 |
 |---|---|
 | 風味為什麼不同？ | 主因是品種不同，其次是氣候與土壤；選油時，品種名稱比產地國名更能預測風味 |
-| 西班牙的代表？ | Picual 為主力：油酸含量約 75–80%，穩定性高，苦澀明顯，帶青番茄與青草氣息，多酚常見範圍約 250–450 mg/kg |
-| 希臘的代表？ | Koroneiki 為核心：多酚常見範圍約 400–800 mg/kg，三者中喉嗆感最強烈，帶朝鮮薊與苦杏仁尾韻 |
+| 西班牙的代表？ | Picual 為主力：油酸含量約 75–80%，穩定性高，苦澀明顯，帶青番茄與青草氣息，多酚常見範圍約 250–550 mg/kg |
+| 希臘的代表？ | Koroneiki 為核心：多酚常見範圍約 350–800 mg/kg，三者中喉嗆感最強烈，帶朝鮮薊與苦杏仁尾韻 |
 | 義大利的特色？ | 品種超過 500 個，多樣性最高；Coratina 多酚常見範圍約 500–800 mg/kg，托斯卡納混採則追求平衡圓潤 |
 | 怎麼確認風土可追溯？ | 標籤同時有品種名稱、採收年份與 PDO 認證，三個資訊並存是最直接的訊號 |
 
@@ -90,7 +90,7 @@ draft: false
 
 克里特島的 PDO 產區（如 Sitia、Kolymvari）是全球多酚研究最多的原產地之一。
 
-**換句話說，研究與抽測的常見範圍顯示，希臘 Koroneiki（約 400–800 mg/kg）、義大利 Coratina（約 500–800 mg/kg）、西班牙 Picual（約 250–450 mg/kg）在多酚濃度上有大致的梯度——但這些是群體範圍，個別批次受採收時間與製程影響很大。選油若以多酚為優先，品種標示比產地標示更具參考價值，最終仍要看當批次的檢驗數字。** 這些多酚化合物的健康研究背景，可參考[橄欖油多酚的七大科學效益](/blog/olive-oil-health-benefits-polyphenol-science-complete)。
+**換句話說，研究與抽測的常見範圍顯示，希臘 Koroneiki（約 350–800 mg/kg）、義大利 Coratina（約 500–800 mg/kg）、西班牙 Picual（約 250–550 mg/kg）在多酚濃度上有大致的梯度——但這些是群體範圍，個別批次受採收時間與製程影響很大。選油若以多酚為優先，品種標示比產地標示更具參考價值，最終仍要看當批次的檢驗數字。** 這些多酚化合物的健康研究背景，可參考[橄欖油多酚的七大科學效益](/blog/olive-oil-health-benefits-polyphenol-science-complete)。
 
 ### 義大利：風土多樣性的百科全書
 

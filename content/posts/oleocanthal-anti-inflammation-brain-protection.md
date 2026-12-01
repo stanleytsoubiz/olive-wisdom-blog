@@ -10,6 +10,7 @@ coverImage: "/images/covers/oleocanthal-anti-inflammation-brain-protection.jpg"
 readTime: 8
 sources:
   - "Beauchamp, G.K. et al. (2005). Phytochemistry: Ibuprofen-like activity in extra-virgin olive oil. Nature, 437, 45-46. https://doi.org/10.1038/437045a"
+  - "Peyrot des Gachons, C. et al. (2011). Unusual pungency from extra-virgin olive oil is attributable to restricted spatial expression of the receptor of oleocanthal. Journal of Neuroscience, 31(3), 999–1009. https://doi.org/10.1523/JNEUROSCI.1374-10.2011 (PMID: 21248124)"
   - "Abuznait, A.H. et al. (2013). Olive-Oil-Derived Oleocanthal Enhances β-Amyloid Clearance as a Potential Neuroprotective Mechanism against Alzheimer's Disease. ACS Chemical Neuroscience, 4(6), 973–982. https://doi.org/10.1021/cn400024q"
   - "Scotece, M. et al. (2018). Oleocanthal Inhibits Catabolic and Inflammatory Mediators in LPS-Activated Human Primary Osteoarthritis (OA) Chondrocytes Through MAPKs/NF-κB Pathways. Cellular Physiology and Biochemistry, 49, 2414–2426. https://doi.org/10.1159/000493840"
   - "Monti, M.C. et al. (2011). New insights on the interaction mechanism between tau protein and oleocanthal, an extra-virgin olive-oil bioactive component. Food & Function, 2(7), 423–428. https://doi.org/10.1039/C1FO10064E"
@@ -18,7 +19,7 @@ coverAlt: "橄欖油倒入玻璃碗的特寫，展現高多酚EVOO的天然辣�
 focusKeyword: "油橄欖醛抗炎"
 faq:
   - q: "Oleocanthal 真的和布洛芬一樣有效嗎？"
-    a: "Oleocanthal 與 Ibuprofen（布洛芬）的作用路徑高度相似：兩者均透過抑制 COX-1 和 COX-2 酶產生抗炎效果（Beauchamp et al., Nature, 2005）。研究估算，50g 高多酚橄欖油中的 Oleocanthal 劑量相當於約 1/10 的成人布洛芬劑量；劑量雖較低，但長期每日攝取累積的慢性抗炎效果已有流行病學數據支持。我們的建議是：以抗慢性炎症為主要目的→每日 30–50ml 高多酚 EVOO（總多酚 ≥250mg/kg，判斷以 CoA 為準），嗆感出現是最直接的品質驗證；以一般日常保健為目的→每日 20ml，選購時以喉嚨有一聲輕咳的強度作為感官門檻。"
+    a: "Oleocanthal 與 Ibuprofen（布洛芬）的作用路徑高度相似：兩者均透過抑制 COX-1 和 COX-2 酶產生抗炎效果（Beauchamp et al., Nature, 2005）。研究估算，50g 高多酚橄欖油中的 Oleocanthal 劑量相當於約 1/10 的成人布洛芬劑量；劑量雖較低，但要提醒：目前沒有針對 oleocanthal 單一成分長期攝取的流行病學證據；有流行病學支持的是地中海飲食的整體型態，不能移作單一成分的效果證據。我們的建議是：以抗慢性炎症為主要目的→每日 30–50ml 高多酚 EVOO（總多酚 ≥250mg/kg，判斷以 CoA 為準），嗆感出現是最直接的品質驗證；以一般日常保健為目的→每日 20ml，選購時以喉嚨有一聲輕咳的強度作為感官門檻。"
   - q: "如何確認橄欖油含有足夠的 Oleocanthal？"
     a: "最直接的指標是喉嚨感官反應：吞嚥後 3-5 秒，喉嚨後部出現辛辣刺激感（俗稱「嗆感」）即為 Oleocanthal 的標誌性反應。品油師以「咳嗽次數」評估濃度：一咳為中等，二至三咳為高濃度。化學上，可要求廠商提供 CoA 報告中的 Oleocanthal 含量（以 mg/kg 標示）。單一 Oleocanthal 的數字要看 CoA 的檢測項目；實務上先看總多酚是否 ≥250 mg/kg，再看嗆感。"
   - q: "Oleocanthal 能預防阿茲海默症嗎？"
@@ -102,11 +103,11 @@ Oleocanthal 的意義，在此背景下變得格外深刻。它不是一種治�
 
 並非所有橄欖油都含有豐富的 Oleocanthal。這個分子的濃度，受到以下因素影響：
 
-**品種**：Koroneiki（希臘）、Picual（西班牙）、Coratina（義大利南部）是公認 Oleocanthal 含量最高的品種。
+**品種**：Koroneiki（希臘）、Picual（西班牙）、Coratina（義大利南部）常被列為 Oleocanthal 含量較高的品種（實際含量仍以該瓶的 CoA 為準）。
 
 **採收時機**：早採（10–11 月，橄欖仍綠）的油，通常多酚較高。Oleocanthal 屬於多酚類，同樣適用這個規律。
 
-**榨取方式**：冷壓（低於 27°C）能保留最多 Oleocanthal；加熱或化學溶劑萃取會大量破壞它。
+**榨取方式**：低溫機械萃取（「冷萃」標示的門檻為 27°C 以下）有助於保留 Oleocanthal；高溫或化學溶劑萃取會大量破壞它。
 
 **儲存條件**：避光、避熱、避空氣。深色瓶或鐵罐比透明玻璃瓶更能避光，有助保留多酚。
 

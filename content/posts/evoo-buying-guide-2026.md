@@ -11,7 +11,7 @@ readTime: 10
 focusKeyword: "特級初榨橄欖油選購"
 coverAlt: "窗光下木桌上並排的三瓶深色橄欖油，素面空白標籤與橄欖枝｜知橄生活"
 sources:
-  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 17 — 2019. https://www.internationaloliveoil.org/"
+  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 22 — 2026. https://www.internationaloliveoil.org/"
   - "Boskou, D. (2006). Olive Oil: Chemistry and Technology. AOCS Press."
   - "EFSA Panel on Dietetic Products, Nutrition and Allergies (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal, 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
   - "European Commission (2012). Commission Regulation (EU) No 432/2012. https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
@@ -56,7 +56,7 @@ draft: false
 
 ## 一、EVOO 的法定門檻：酸值與感官，缺一不可
 
-「特級初榨」（Extra Virgin）不是行銷用語，而是 IOC 貿易標準（COI/T.15/NC No 3/Rev. 17）定義的法定分類，必須同時滿足兩個條件：
+「特級初榨」（Extra Virgin）不是行銷用語，而是 IOC 貿易標準（COI/T.15/NC No 3/Rev. 22）定義的法定分類，必須同時滿足兩個條件：
 
 **化學門檻：**
 - 游離酸度（Free Acidity）：≤0.8%（以油酸計）
@@ -122,7 +122,7 @@ TPC（Total Polyphenol Content，總多酚含量）是 CoA 中最關鍵的健康
 | 標準 | 100–249 mg/kg | 日常料理選擇 |
 | 基礎 | <100 mg/kg | 多數調配油或過期油的實際範圍 |
 
-EFSA（歐洲食品安全局）2011 年的科學意見書確認：每日攝取 20ml、多酚含量 ≥250 mg/kg 的 EVOO，其中羥基酪醇（Hydroxytyrosol）及其衍生物合計 ≥5mg，與保護 LDL 免受氧化有相關（EFSA Journal 9(4):2033）。關於如何驗證標籤上的多酚聲稱是否有依據，可參考[橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試](/blog/olive-oil-polyphenol-content-how-to-verify)。
+EFSA（歐洲食品安全局）2011 年的科學意見書確認：每日攝取 20 g 的 EVOO，其中羥基酪醇（Hydroxytyrosol）及其衍生物合計 ≥5 mg（換算約 250 mg/kg，指的是羥基酪醇衍生物濃度、不是總多酚），與保護 LDL 免受氧化有相關（EFSA Journal 9(4):2033）。關於如何驗證標籤上的多酚聲稱是否有依據，可參考[橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試](/blog/olive-oil-polyphenol-content-how-to-verify)。
 
 ### 如何取得 CoA
 
@@ -138,7 +138,7 @@ EFSA（歐洲食品安全局）2011 年的科學意見書確認：每日攝取 2
 
 ## 五、採收年份（Harvest Year）：為什麼重要，怎麼找
 
-橄欖油的多酚含量會隨時間衰減，且溫度越高、衰減越快——Krichene 等人（2015）的 18 個月儲存研究顯示，25°C 以上的降解速率明顯高於低溫組。一瓶 2024 年 10 月採收、2026 年 6 月才送到消費者手中的油，即使還在賞味期內，多酚也已流失相當比例。這正是本站把採收日期列為選油第一順位的原因。
+橄欖油的多酚含量會隨時間衰減，且溫度越高、衰減越快——Krichene 等人（2015）的 18 個月儲存研究顯示，5°C 與 15°C 的降解速率相近、25°C 起明顯加快、50°C 更快。一瓶 2024 年 10 月採收、2026 年 6 月才送到消費者手中的油，即使還在賞味期內，多酚也已流失相當比例。這正是本站把採收日期列為選油第一順位的原因。
 
 **採收年份（Harvest Year）**，不是「最佳賞味期限（Best Before Date）」，才是判斷多酚新鮮度的正確基準。
 
@@ -164,7 +164,7 @@ EFSA（歐洲食品安全局）2011 年的科學意見書確認：每日攝取 2
 如上所述，「Pure Olive Oil」是精製混調油，中文標示「純橄欖油」往往遮蓋了這個分類訊息。
 
 **陷阱三：透明玻璃瓶裝**
-任何透過光線都是多酚的催化劑。透明玻璃瓶裝的 EVOO，在台灣超市貨架燈光下，多酚的損耗速度研究顯示比深色玻璃快一倍以上。
+任何透過光線都是多酚的催化劑。透明玻璃瓶裝的 EVOO，在台灣超市貨架燈光下，多酚的損耗速度比深色玻璃更快（光照會加速多酚降解，選購優先深色瓶或有遮光外盒者）。
 
 **陷阱四：超低價「特級初榨」**
 以本站的市場觀察估計（未經系統抽查）：真正符合 IOC 標準、多酚含量 ≥250 mg/kg 的 EVOO，500ml 在台灣市場的售價多在 NT$450 以上；早摘高多酚款常見 NT$800–1,500。若標榜「高多酚特級初榨」但 500ml 售價低於 NT$400，數字需要核實。

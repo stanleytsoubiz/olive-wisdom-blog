@@ -11,6 +11,8 @@ readTime: 8
 sources:
   - "EFSA (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
   - "Boskou, D. (Ed.). (2015). Olive and Olive Oil Bioactive Constituents. AOCS Press. https://www.sciencedirect.com/book/edited-volume/9781630670412/olive-and-olive-oil-bioactive-constituents"
+  - "Krichene, D., Salvador, M. D., & Fregapane, G. (2015). Stability of virgin olive oil phenolic compounds during long-term storage (18 months) at temperatures of 5–50 °C. Journal of Agricultural and Food Chemistry, 63(30), 6779–6786. https://doi.org/10.1021/acs.jafc.5b02187"
+  - "Lobo-Prieto, A., Tena, N., Aparicio-Ruiz, R., García-González, D. L., & Sikorska, E. (2020). Monitoring virgin olive oil shelf-life by fluorescence spectroscopy and sensory characteristics: A multidimensional study carried out under simulated market conditions. Foods, 9(12), 1846. https://doi.org/10.3390/foods9121846 (PMID: 33322615)"
   - "Lozano-Castellon, J. et al. (2020). Health-promoting properties of oleocanthal and oleacein: Two secoiridoids from extra-virgin olive oil. *Critical Reviews in Food Science and Nutrition*, 60(15), 2532–2548. https://doi.org/10.1080/10408398.2019.1650715"
 coverAlt: "橄欖油品質分析數據與試管，多酚含量科學驗證的實驗室視覺概念｜知橄生活"
 focusKeyword: "橄欖油多酚含量"
@@ -20,7 +22,7 @@ faq:
   - q: "如何在購買時確認橄欖油的多酚含量？"
     a: "有三個實用方法：(1) 直接要求供應商提供 CoA（Certificate of Analysis）分析證明書，查看 TPC（Total Polyphenol Content）數值；(2) 尋找 NYIOOC、EVOOLEUM Guide 等國際競賽金牌得主，這些油款通常有公開的多酚檢測數據；(3) 觀察感官特徵——真正高多酚油在吞嚥後 3-5 秒應有明顯的喉嚨刺激感（Oleocanthal）和苦味（Oleuropein）。"
   - q: "橄欖油開封後多酚含量會下降嗎？"
-    a: "是的，多酚含量在開封後會因氧化而持續下降。儲存研究顯示，採收後 12 個月多酚約流失三到四成，18 個月後約剩一半（詳見本站多酚衰減文章的儲存研究整理）。開封後應在 2-3 個月內使用完畢，且需避光（深色瓶或錫罐）、避熱（室溫陰涼處）、避免接觸氧氣（用後立即蓋緊）。超過採收後 18 個月的橄欖油，即使未開封，多酚功效也大幅衰退。"
+    a: "是的，多酚含量在開封後會因氧化而持續下降。儲存研究顯示，室溫保存下採收後 12 個月總酚約流失三到四成、18 個月後約剩一半上下（Krichene et al., 2015；Lobo-Prieto et al., Foods 2020）——實際幅度依品種差異很大，低溫保存明顯較慢（詳見本站多酚衰減文章的儲存研究整理）。開封後應在 2-3 個月內使用完畢，且需避光（深色瓶或錫罐）、避熱（室溫陰涼處）、避免接觸氧氣（用後立即蓋緊）。超過採收後 18 個月的橄欖油，即使未開封，多酚功效也大幅衰退。"
   - q: "標籤上標示「初榨」和「特級初榨」有什麼差別？"
     a: "根據 IOC 標準：特級初榨橄欖油（Extra Virgin Olive Oil, EVOO）要求游離酸度 ≤0.8%、過氧化值 ≤20 meq/kg，且通過感官評鑑無缺陷；初榨橄欖油（Virgin Olive Oil）酸度 ≤2%，允許輕微感官缺陷；精製橄欖油（Refined Olive Oil）經化學或物理精製，多酚幾乎為零，健康功效極低。購買時只有 EVOO 才值得為健康功效付費。"
 draft: false
@@ -47,7 +49,7 @@ qc_gate:
 | 多酚多少才對應 EFSA 健康聲稱？ | 總酚含量（TPC）≥250 mg/kg；條件是每天攝取 20 克油，其中的羥基酪醇及其衍生物合計 ≥5 mg |
 | 有 CoA 先看什麼？ | 看 TPC 是否 ≥250 mg/kg，並確認數字有檢測方法與日期背書，否則只是文案 |
 | 沒有 CoA 怎麼判斷？ | 看品種、看採收年份、看苦辣味；吞嚥後 3–5 秒喉頭有刺激感、帶苦味，是高多酚的感官線索 |
-| 哪些品種多酚潛力較高？ | 科拉帝納（Coratina）、科里克（Koroneiki）、賓科利諾（Picholine）常見範圍 500–800 mg/kg，但判斷仍以 CoA 報告為準 |
+| 哪些品種多酚潛力較高？ | 科拉帝納（Coratina）、賓科利諾（Picholine）常見範圍 500–800 mg/kg、科里克（Koroneiki）約 350–800 mg/kg，但判斷仍以 CoA 報告為準 |
 | 貨架前要找哪三個數字？ | TPC ≥250 mg/kg、採收年份距今 ≤12 個月、羥基酪醇含量 |
 
 ---
@@ -70,9 +72,9 @@ qc_gate:
 
 不同橄欖品種的多酚天花板差異極大。以下是主要品種的多酚潛力排列：
 
-- **超高多酚品種**：科拉帝納（Coratina，義大利）、科里克（Koroneiki，希臘）、賓科利諾（Picholine，法國）→ 常見範圍 500-800mg/kg
-- **中高多酚品種**：皮誇爾（Picual，西班牙）、弗拉克托伊奧（Frantoio，義大利）→ 常見範圍 250-450mg/kg
-- **中低多酚品種**：阿貝基納（Arbequina，西班牙）、萊秋諾（Leccino，義大利）→ 常見範圍 150-300mg/kg
+- **超高多酚品種**：科拉帝納（Coratina，義大利）、賓科利諾（Picholine，法國）→ 常見範圍 500-800mg/kg；科里克（Koroneiki，希臘）→ 常見範圍 350-800mg/kg
+- **中高多酚品種**：皮誇爾（Picual，西班牙）→ 常見範圍 250-550mg/kg；弗拉克托伊奧（Frantoio，義大利）→ 常見範圍 250-500mg/kg
+- **中低多酚品種**：阿貝基納（Arbequina，西班牙）→ 常見範圍 100-300mg/kg；萊秋諾（Leccino，義大利）→ 常見範圍 150-300mg/kg
 
 以上是常見範圍，不同檢測方法、產季與產區會有差異，判斷以 CoA 報告為準。
 
@@ -111,7 +113,7 @@ qc_gate:
 新鮮高多酚橄欖油通常呈現深邃的黃綠色，但顏色受品種、成熟度影響較大，只能作為輔助指標，不能單獨判斷。
 
 ### 測試三：冷藏凝結測試（反向指標）
-純正橄欖油在 4°C 冰箱中會出現白色凝結或模糊，這是正常的油酸（Oleic Acid）結晶現象，**不代表品質問題**。但若有廠商以「不會凝結」作為純正指標，反而是需要警惕的訊號（部分劣質調和油的熔點不同）。
+純正橄欖油在 4°C 冰箱中會出現白色凝結或模糊，這是正常的油酸（Oleic Acid）結晶現象，**不代表品質問題**。但要說清楚：凝結與否**不能**鑑別真偽——摻混油同樣會凝結，真油也可能凝結得很慢，冰箱測試沒有真偽鑑別力；廠商若以「會／不會凝結」作為純正指標，都是需要警惕的訊號。
 
 ## 值得參考的多酚驗證標誌
 

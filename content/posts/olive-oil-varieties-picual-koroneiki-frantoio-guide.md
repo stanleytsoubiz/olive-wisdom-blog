@@ -9,7 +9,7 @@ readTime: 8
 tags: ["產地風土", "Terroir", "特級初榨", "西班牙橄欖油"]
 sources:
   - "Aparicio, R. & Harwood, J. (2013). Handbook of Olive Oil: Analysis and Properties. Springer."
-  - "Servili, M. et al. (2016). Phenolic compounds in olive oil: Importance from a health perspective. Molecules."
+  - "Servili, M., Sordini, B., Esposto, S., Urbani, S., Veneziani, G., Di Maio, I., Selvaggini, R., & Taticchi, A. (2014). Biological activities of phenolic compounds of extra virgin olive oil. Antioxidants, 3(1), 1–23. https://doi.org/10.3390/antiox3010001"
   - "Cicerale, S., Conlan, X. A., Sinclair, A. J., & Keast, R. S. J. (2009). Chemistry and health of olive oil phenolics. Critical Reviews in Food Science and Nutrition, 49(3), 218–236. https://doi.org/10.1080/10408390701856223"
   - "International Olive Council (IOC). World Olive Oil Figures 2024-2025."
   - "Ghreishi Rad, A., et al. (2023). Maturity impact on physicochemical composition and polyphenol properties of extra virgin olive oils obtained from Manzanilla, Arbequina, and Koroneiki varieties. Food Science & Nutrition, 11(9). https://doi.org/10.1002/fsn3.3497"
@@ -25,7 +25,7 @@ faq:
   - q: "橄欖品種和葡萄品種一樣，會決定風味嗎？"
     a: "會，而且道理一樣。就像葡萄品種決定紅酒的風格，橄欖品種決定一瓶油的個性：苦不苦、辣不辣、有什麼香氣，品種是第一個決定因素。同一個品種種在不同地方，風味還會再變——那就是風土的影響。"
   - q: "Picual、Koroneiki、Frantoio，哪一個多酚含量最高？"
-    a: "一般來說，早摘的 Koroneiki 和 Picual 多酚含量較高，常見範圍約 350–650 mg/kg；Frantoio 約 300–500 mg/kg。但這只是常見範圍，不是保證：採收時間、產地、年份都會影響。判斷一瓶油的多酚，要看當批次的 CoA 檢驗報告，而不是只看品種名字。"
+    a: "一般來說，早摘的 Koroneiki 多酚含量較高，常見範圍約 350–800 mg/kg；Picual 約 250–550 mg/kg；Frantoio 約 250–500 mg/kg。但這只是常見範圍，不是保證：採收時間、產地、年份都會影響。判斷一瓶油的多酚，要看當批次的 CoA 檢驗報告，而不是只看品種名字。"
   - q: "第一次買單一品種的油，應該選哪一個？"
     a: "看你怕不怕苦辣。怕苦辣，從 Frantoio 開始，它的風味最平衡；已經習慣苦辣、想試試強烈的風味，從 Koroneiki 開始；常炒菜、想要一瓶穩定的油，從 Picual 開始。先買小瓶，沾麵包試味道，再決定要不要買大瓶。"
   - q: "市面上的橄欖油，大多是單一品種還是混合的？"
@@ -49,9 +49,9 @@ coverAlt: "黃昏梯田橄欖園前並置的三品種橄欖枝條"
 
 | 品種 | 產地 | 風味個性 | 多酚常見範圍（早摘油） | 適合的吃法 |
 |---|---|---|---|---|
-| Picual（皮夸爾） | 西班牙安達盧西亞 | 強勁、苦辣明顯，番茄葉與青草香 | 約 350–550 mg/kg | 炒菜、燉煮、烤肉，日常烹調的主力 |
-| Koroneiki（科羅尼基） | 希臘克里特島、伯羅奔尼撒 | 苦辣均衡，朝鮮薊與青杏仁香，後韻持久 | 約 350–650 mg/kg | 拌沙拉、沾麵包、淋成品，冷用最能表現風味 |
-| Frantoio（弗朗托約） | 義大利托斯卡尼 | 平衡圓潤，杏仁與朝鮮薊香，苦辣適中 | 約 300–500 mg/kg | 什麼都行：義大利麵、蔬菜、沾麵包，入門首選 |
+| Picual（皮夸爾） | 西班牙安達盧西亞 | 強勁、苦辣明顯，番茄葉與青草香 | 約 250–550 mg/kg | 炒菜、燉煮、烤肉，日常烹調的主力 |
+| Koroneiki（科羅尼基） | 希臘克里特島、伯羅奔尼撒 | 苦辣均衡，朝鮮薊與青杏仁香，後韻持久 | 約 350–800 mg/kg | 拌沙拉、沾麵包、淋成品，冷用最能表現風味 |
+| Frantoio（弗朗托約） | 義大利托斯卡尼 | 平衡圓潤，杏仁與朝鮮薊香，苦辣適中 | 約 250–500 mg/kg | 什麼都行：義大利麵、蔬菜、沾麵包，入門首選 |
 
 多酚數字是常見範圍，不是保證。採收時間、產地、年份都會影響，判斷一瓶油要看當批次的 CoA 檢驗報告。
 

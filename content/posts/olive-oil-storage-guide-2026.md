@@ -14,7 +14,7 @@ sources:
   - "Krichene, D., Salvador, M. D., & Fregapane, G. (2015). Stability of virgin olive oil phenolic compounds during long-term storage (18 months) at temperatures of 5–50 °C. *Journal of Agricultural and Food Chemistry*, 63(30), 6779–6786. https://doi.org/10.1021/acs.jafc.5b02187"
   - "Pristouri, G., Badeka, A., & Kontominas, M. G. (2010). Effect of packaging material headspace, oxygen and light transmission, temperature and storage time on quality characteristics of extra virgin olive oil. *Food Control*, 21(4), 412–418. https://doi.org/10.1016/j.foodcont.2009.06.019"
   - "Daskalaki, D., Kefi, G., Kotsiou, K., & Tasioula-Margari, M. (2009). Evaluation of phenolic compounds degradation in virgin olive oil during storage and heating. *Journal of Food and Nutrition Research*, 48(1), 31–41."
-  - "IOC (2024). Trade standard applying to olive oils and olive-pomace oils. COI/T.15/NC No 3/Rev. 21. International Olive Council. https://www.internationaloliveoil.org/"
+  - "IOC (2026). Trade standard applying to olive oils and olive-pomace oils. COI/T.15/NC No 3/Rev. 22. International Olive Council. https://www.internationaloliveoil.org/"
 faq:
   - q: "橄欖油開封後可以放多久？"
     a: "高品質 EVOO 開封後建議在 60-90 天內用完，以保留最大多酚活性。開封後在室溫下儲存 3 個月，多酚含量會明顯下降。若你不常使用橄欖油，建議購買 250ml 的小瓶裝，而非 1 公升大瓶，避免多酚在你用完之前就已大量流失。我們的建議是：每週用量 ≤100ml（1-2 人家庭）→購買 250-500ml 裝，開封後 45-60 天用完；每週用量 150ml+（多人家庭）→可購買 750ml-1L 裝，但開封後務必存放於深色密封容器和 15-20°C 環境，並在 90 天內用完；若超過 90 天未用完→以感官測試（喉頭嗆感+青草氣）判斷是否仍有多酚活性，失去嗆感即降格為烹飪用油。"
@@ -47,7 +47,7 @@ qc_gate:
 
 | 問題 | 答案 |
 |---|---|
-| 橄欖油最怕什麼？ | 光、熱、氧三大殺手：光啟動自由基反應，溫度每升高 10°C 氧化速率大約加倍，開封後氧氣從油面開始氧化 |
+| 橄欖油最怕什麼？ | 光、熱、氧三大殺手：光啟動自由基反應，溫度每升高 10°C 氧化速率大約加倍（Q10 經驗法則），開封後氧氣從油面開始氧化 |
 | 應該放在哪裡？ | 有門的陰涼收納櫃裡，遠離爐台；不要放在爐灶旁、窗邊或長期敞開的油壺裡 |
 | 用什麼容器？ | 深色玻璃瓶（墨綠、深棕）或馬口鐵罐；透明瓶裝的油要分裝到深色瓶，保留效果明顯較好 |
 | 開封後多久用完？ | 以 2–3 個月（約 60–90 天）內用完為目標；買的容量要配合使用速度，每日用油 20–30ml 建議買 250ml 或 500ml 瓶 |
@@ -63,7 +63,7 @@ qc_gate:
 光子能量直接激發油中的不飽和脂肪酸，啟動自由基鏈式反應，導致多酚分子被氧化消耗。透明玻璃瓶在窗邊放置，多酚流失明顯快於深色瓶裝存放。
 
 **2. 熱能（氧化速率加倍器）**
-根據 Arrhenius 方程式，氧化反應速率每升高 10°C 大約加倍。廚房爐灶旁（35-40°C）的儲存環境，多酚衰減速率明顯快於 15°C 的涼爽環境。
+依食品科學常用的 Q10 經驗法則（源自 Arrhenius 方程式的近似），氧化反應速率每升高 10°C 大約加倍——這是經驗法則，不是橄欖油專屬的實測值。廚房爐灶旁（35-40°C）的儲存環境，多酚衰減速率明顯快於 15°C 的涼爽環境。
 
 **3. 氧氣（開封後的計時炸彈）**
 橄欖油與空氣接觸後，從油面開始逐步氧化，並向瓶底擴散。瓶中剩餘油量越少，與空氣的接觸面積比越高，氧化速率越快。一瓶剩 1/4 的油，氧化速率明顯快於滿瓶。

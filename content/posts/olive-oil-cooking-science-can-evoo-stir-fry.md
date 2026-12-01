@@ -11,11 +11,11 @@ tags: ["橄欖油炒菜", "EVOO", "發煙點", "料理應用"]
 focusKeyword: "橄欖油炒菜"
 coverAlt: "特級初榨橄欖油在鑄鐵鍋中加熱，地中海陽光灑落廚房場景"
 sources:
-  - "Kiritsakis, A. et al. (1998). Volatile compounds in olive oils from different varieties of Cretan olive trees. Grasas y Aceites, 49(3-4), 322–328."
   - "Daskalaki, D., Kefi, G., Kotsiou, K., & Tasioula-Margari, M. (2009). Evaluation of phenolic compounds degradation in virgin olive oil during storage and heating. Journal of Food and Nutrition Research, 48, 31–41."
-  - "IOC (2019). Trade Standard Applying to Olive Oils. COI/T.15/NC No 3/Rev. 17. https://www.internationaloliveoil.org/"
+  - "IOC (2026). Trade Standard Applying to Olive Oils. COI/T.15/NC No 3/Rev. 22. https://www.internationaloliveoil.org/"
   - "Kalogeropoulos, N. & Tsimidou, M.Z. (2014). Antioxidants in Greek Virgin Olive Oils. Antioxidants, 3(2), 387–413. https://doi.org/10.3390/antiox3020387"
-  - "Totani, N. et al. (2012). Deterioration of Heated Frying Oils. Journal of Oleo Science, 61(11), 601–607."
+  - "De Alzaa, F., Guillaume, C., & Ravetti, L. (2018). Evaluation of Chemical and Physical Changes in Different Commercial Oils during Heating. Acta Scientific Nutritional Health, 2(6), 2–11."
+  - "USDA FoodData Central. Olive oil (SR Legacy). Vitamin E (alpha-tocopherol) ≈14.4 mg/100g."
 faq:
   - q: "特級初榨橄欖油（EVOO）可以用來炒菜嗎？"
     a: "可以，但需控制溫度。EVOO 的發煙點約在 190–210°C，台灣家庭炒菜實際鍋溫通常在 160–190°C 之間。在此範圍內，EVOO 的天然抗氧化物（多酚與維生素 E）反而能保護油脂不被氧化，比許多精製植物油更穩定。超過 200°C 才會明顯破壞多酚，因此一般翻炒沒有問題；大火爆炒或長時間油炸（>200°C）建議改用精製橄欖油。我們的建議是：日常中火翻炒蔬菜→直接用 EVOO，無需猶豫；料理需要大火鎖汁（牛排、爆炒）→改用精製橄欖油，保留橄欖油家族的脂肪酸優勢而不犧牲高溫穩定性。"
@@ -56,14 +56,7 @@ draft: false
 
 這個邏輯有一半是對的，有一半是過度簡化。
 
-**EVOO 的實際發煙點：**
-
-| 品種 | 發煙點估算 |
-|------|-----------|
-| Koroneiki（希臘科羅內基） | 約 210°C |
-| Arbequina（西班牙阿貝金納） | 約 190–200°C |
-| Frantoio/Moraiolo（義大利）| 約 195–210°C |
-| 一般 EVOO（混合） | 約 190–210°C |
+**EVOO 的實際發煙點：** 約 190–210°C。發煙點主要取決於游離脂肪酸含量與油品狀態，而不是品種本身——目前沒有可靠的「品種別發煙點」實測表，本站先前版本列出的品種別數字查無實測出處，已撤下。
 
 對照台灣家庭的實際炒菜溫度：中火翻炒約 150–170°C，大火快炒約 170–190°C。這個數字告訴我們：**日常炒菜，EVOO 的發煙點是夠的**。
 
@@ -71,7 +64,7 @@ draft: false
 
 ## 氧化穩定性：比發煙點更關鍵的指標
 
-2012 年《油脂科學期刊》（Journal of Oleo Science）的研究比較了不同食用油在加熱條件下的氧化穩定性，結論讓很多人意外：
+2018 年 De Alzaa 等人比較了十種市售食用油在加熱條件下的氧化穩定性（極性化合物生成量），結論讓很多人意外：
 
 **EVOO 的抗氧化表現，優於許多「高發煙點」的精製植物油。**
 
@@ -81,10 +74,10 @@ draft: false
 Oleocanthal、Hydroxytyrosol、Oleuropein——這些天然抗氧化物如同油脂的「守衛」，在加熱時優先被氧化，延緩油脂本身的劣化。含量越高（≥250 mg/kg 以上），保護力越強。
 
 **2. 維生素 E（α-生育酚）**
-EVOO 每 100g 平均含 12–19mg 維生素 E，是脂溶性抗氧化劑，在加熱過程中持續發揮保護作用。
+EVOO 每 100g 約含 14mg 維生素 E（USDA FoodData Central 基準約 14.4 mg），是脂溶性抗氧化劑，在加熱過程中持續發揮保護作用。
 
 **3. 高單元不飽和脂肪酸（Oleic Acid，油酸）**
-EVOO 油酸含量約 65–80%，遠高於多元不飽和脂肪（如亞麻酸）。多元不飽和脂肪有多個雙鍵，在熱與氧作用下更容易斷裂形成醛類有害物。油酸只有一個雙鍵，熱穩定性顯著較高。
+EVOO 油酸含量約 55–83%（IOC 標準範圍），遠高於多元不飽和脂肪（如亞麻酸）。多元不飽和脂肪有多個雙鍵，在熱與氧作用下更容易斷裂形成醛類有害物。油酸只有一個雙鍵，熱穩定性顯著較高。
 
 > 反而是那些「高發煙點」的精製玉米油、葵花油——因為多元不飽和脂肪酸含量高，在高溫下氧化速度比 EVOO 快，更容易累積醛類與極性化合物等氧化產物。（先澄清一個常見誤解：反式脂肪主要來自工業部分氫化製程，家庭加熱本身不會讓油脂大量轉成反式脂肪；高溫真正的問題是氧化產物。）
 
