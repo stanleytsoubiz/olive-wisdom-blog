@@ -67,7 +67,7 @@ coverAlt: "三大產區地景前並排的三瓶橄欖油"
 
 克里特島約佔希臘橄欖油產量三成，島上有約 3,400 萬棵橄欖樹，幾乎都是 Koroneiki 品種。Koroneiki 果實小，大約像一顆大葡萄，通常趁還綠的時候早摘，為的是保留苦味與多酚。
 
-島上有五個 PDO 產區，最知名的是 Sitia（東部，味道強烈、苦味明顯、多酚常超過 250 mg/kg）與 Kolymvari（西部，溫和果香、酸值低、國際得獎常客），另外還有 Archanes、Peza 等。希臘全國有 33 個橄欖油 PDO/PGI 認證，數量居歐洲前列。
+島上有至少九個 PDO 產區，最知名的是 Sitia（東部，味道強烈、苦味明顯、多酚常超過 250 mg/kg）與 Kolymvari（西部，溫和果香、酸值低、國際得獎常客），另外還有 Archanes、Peza 等。希臘全國有 33 個橄欖油 PDO/PGI 認證，數量居歐洲前列。
 
 味道：青草、苦、喉頭辣。適合：生食、涼拌、淋在豆類與蔬菜上。
 
@@ -77,7 +77,7 @@ coverAlt: "三大產區地景前並排的三瓶橄欖油"
 
 托斯卡尼的油以早摘聞名：十月就開始採收，果實還綠的時候就榨油。主角是三個品種的混釀：Frantoio（骨架、果香）、Moraiolo（苦味與辛辣、多酚高）、Leccino（柔和、圓潤）。
 
-認證分兩層：Toscano IGP（全托斯卡尼通用，採收須在 12 月 15 日前完成，酸值上限 0.5%，比一般特級初榨的 0.8% 更嚴），以及四個更嚴格的 DOP：Chianti Classico、Terre di Siena、Lucca、Seggiano。
+認證分兩層：Toscano IGP（全托斯卡尼通用，採收須在 12 月 15 日前完成，酸值上限 0.45%（2025 年修訂規格），比一般特級初榨的 0.8% 更嚴），以及四個更嚴格的 DOP：Chianti Classico、Terre di Siena、Lucca、Seggiano。
 
 味道：青草、苦、辛辣直接。適合：淋麵包、沙拉、最後收尾的一匙。
 
@@ -92,7 +92,7 @@ coverAlt: "三大產區地景前並排的三瓶橄欖油"
 | 主力品種 | Picual | Koroneiki | Frantoio、Moraiolo、Leccino 混釀 |
 | 風味關鍵詞 | 穩重、堅果香、溫和苦味 | 青草、苦、喉頭辣 | 青草味重、辛辣直接 |
 | 苦／辣強度 | 苦味溫和，辣感收斂 | 三者中最鮮明 | 辛辣直接，苦味居中 |
-| 認證錨點 | Baena、Priego de Córdoba 等 PDO | Sitia、Kolymvari 等五個 PDO | Toscano IGP 與四個 DOP |
+| 認證錨點 | Baena、Priego de Córdoba 等 PDO | Sitia、Kolymvari 等九個以上 PDO | Toscano IGP 與四個 DOP |
 | 最適合 | 日常烹調、大量用油 | 生食、涼拌、淋豆類與蔬菜 | 淋麵包、沙拉收尾 |
 
 品飲線索（同一匙油，三種讀法）：

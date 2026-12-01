@@ -10,7 +10,6 @@ readTime: 9
 tags: ["古埃及", "歷史", "橄欖油", "文明"]
 sources:
   - "Bryan, C. P. (Trans.). (1974). *The Papyrus Ebers*. Ares Publishers. (Original work c. 1550 BC)"
-  - "Ridgway, D. (1992). *The first western Greeks*. Cambridge University Press."
   - "Zohary, D., Hopf, M., & Weiss, E. (2012). *Domestication of plants in the Old World: The origin and spread of domesticated plants in Southwest Asia, Europe, and the Mediterranean Basin* (4th ed.). Oxford University Press."
 published: true
 coverAlt: "古埃及風格的橄欖油陶罐與象形文字石刻，法老時代的聖油儀式歷史場景｜知橄生活"
@@ -53,7 +52,7 @@ draft: false
 
 ---
 
-## 《埃伯斯紙草卷》：人類最古老的橄欖油藥典
+## 《埃伯斯紙草卷》：以油脂入藥的古老配方集
 
 公元前 1550 年，在尼羅河畔的底比斯城，一位祭司醫師將 700 種醫療配方謹慎地抄錄在一卷長達 20 公尺的莎草紙上。這就是《埃伯斯紙草卷》（Ebers Papyrus）——人類已知最古老的醫學文獻之一。
 
@@ -82,9 +81,9 @@ draft: false
 
 橄欖油在古埃及的最高政治功能，是**塗油加冕儀式**（Anointing）。
 
-當新法老登基，祭司將橄欖油塗抹在其前額、手掌與腳底，象徵神聖力量的賦予。這個儀式並非埃及獨創——它同樣存在於蘇美爾、迦南、以色列，並一路延續至中世紀的歐洲基督教君主加冕典禮。
+登基與宗教儀式中的「塗油」是古埃及與近東的共同傳統：祭司以聖油塗抹法老，象徵神聖力量的賦予；儀式用油的種類因時地而異，史料並未指明就是橄欖油。這個傳統同樣存在於蘇美爾、迦南、以色列，並一路延續至中世紀的歐洲基督教君主加冕典禮。
 
-事實上，「基督」（Christ）這個詞本身來自希臘語 *Christos*，意思就是「被橄欖油塗抹者」。
+事實上，「基督」（Christ）這個詞本身來自希臘語 *Christos*，意思是「受膏者」——被聖油塗抹的人；膏油的成分因時地而異，不必然是橄欖油。
 
 ---
 

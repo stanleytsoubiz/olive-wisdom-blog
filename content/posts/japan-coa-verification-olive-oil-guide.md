@@ -11,10 +11,10 @@ readTime: 10
 tags: ["CoA", "日本", "特級初榨", "選購指南", "品質驗證", "多酚"]
 sources:
   - "USDA Foreign Agricultural Service. Japan: Oilseeds and Products Annual 2024. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds%20and%20Products%20Annual_Tokyo_Japan_JA2024-0027"
-  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 20 (2021). https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
+  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 22 (2026). https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
   - "Gómez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at room temperature. Food Chemistry, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
   - "Krichene, D., Salvador, M. D., & Fregapane, G. (2015). Stability of virgin olive oil phenolic compounds during long-term storage (18 months) at temperatures of 5–50 °C. *Journal of Agricultural and Food Chemistry*, 63(30), 6779–6786. https://doi.org/10.1021/acs.jafc.5b02187"
-  - "Foods (2020), 9(12), 1846. Total phenols tracked over 21 months of storage. https://pmc.ncbi.nlm.nih.gov/articles/PMC7763516/"
+  - "Lobo-Prieto, A., Tena, N., Aparicio-Ruiz, R., García-González, D. L., & Sikorska, E. (2020). Monitoring virgin olive oil shelf-life by fluorescence spectroscopy and sensory characteristics: A multidimensional study carried out under simulated market conditions. Foods, 9(12), 1846. https://doi.org/10.3390/foods9121846 (PMID: 33322615)"
 focusKeyword: "橄欖油CoA驗證"
 qc_gate:
   H1: pass
@@ -25,7 +25,7 @@ qc_gate:
   H6: pass
 faq:
   - q: "日本橄欖油市場有什麼特色？為什麼被稱為亞洲最難攻克的市場？"
-    a: "日本是亞洲最大的橄欖油消費市場，年進口量約 60,000 噸（USDA FAS, 2024）。其市場特色在於消費者的自主驗證文化：日本的高端橄欖油消費者社群，普遍有在選購前確認 CoA（品質分析報告）的習慣。（說明：坊間流傳「超過 70% 購買者會查 CoA」的說法出自一份無法驗證的調查，本站不引用該數字。）這種文化源自 2004 年起日本媒體揭露的多起「標示特級初榨但實際品質不符」事件，促使消費者社群自發形成「買油看 CoA」習慣。日本電商平台的高評分橄欖油商品評論，幾乎都包含對酸度數值的具體討論，反映了消費者把橄欖油視為功能性食品而非單純調味料的消費心態。"
+    a: "日本是亞洲前列的橄欖油消費市場，近年年進口量約 4.5–6 萬噸（依年份波動）。其市場特色在於消費者的自主驗證文化：日本的高端橄欖油消費者社群，普遍有在選購前確認 CoA（品質分析報告）的習慣。（說明：坊間流傳「超過 70% 購買者會查 CoA」的說法出自一份無法驗證的調查，本站不引用該數字。）這種文化源自 2004 年起日本媒體揭露的多起「標示特級初榨但實際品質不符」事件，促使消費者社群自發形成「買油看 CoA」習慣。日本電商平台的高評分橄欖油商品評論，幾乎都包含對酸度數值的具體討論，反映了消費者把橄欖油視為功能性食品而非單純調味料的消費心態。"
   - q: "我要怎麼要求橄欖油品牌提供 CoA？有哪些注意事項？"
     a: "向品牌索取 CoA 的正確方式是提供購買批次的 Lot Number（批次號碼，通常印在瓶底或標籤背面），再透過以下管道提出要求：品牌官網客服、電商平台問答區、或直接寄信至品牌業務窗口。有幾點注意事項：第一，要求提供的 CoA 應為獨立第三方實驗室出具，並確認實驗室持有 ISO/IEC 17025 認證；第二，檢查報告上的採樣日期與批次號是否與你購買的產品一致；第三，留意報告是否涵蓋酸值、過氧化值、K270 等 IOC 標準核心指標；若品牌以「商業機密」為由拒絕，應將其視為選購警示訊號。"
   - q: "JOSSA 是什麼組織？他們的認證對選購橄欖油有什麼參考價值？"
@@ -48,14 +48,14 @@ draft: false
 | 游離酸度要多少？ | ≤0.8% 是特級初榨的 IOC 標準；≤0.3% 代表橄欖新鮮採收、快速壓榨，品質把關較嚴 |
 | 過氧化值要多少？ | ≤20 meq O2/kg 是 IOC 標準；≤10 代表氧化幾乎未發生，日本消費者偏好這個更嚴格的水準 |
 | K270 要多少？ | ≤0.22 是標準；優質油通常在 0.10–0.15 之間，這個數字能讀出看不見的氧化歷史 |
-| 多酚（TPC）要多少？ | IOC 沒有強制最低值，但 ≥250 mg/kg 才符合 EU 健康聲稱條件；要注意 TPC 是採收當下的數字，採收後 18 個月約剩一半 |
+| 多酚（TPC）要多少？ | IOC 沒有強制最低值，但 ≥250 mg/kg 才符合 EU 健康聲稱條件；要注意 TPC 是採收當下的數字，室溫保存下採收後 18 個月總酚約剩一半上下（依品種約 48–62%，低溫保存較慢） |
 | 採收日期怎麼核對？ | CoA 測試日期應距採收 ≤6 個月，且報告上的批次號必須與產品標籤一致；超過 12 個月的 CoA 已失去大部分參考價值 |
 
 ---
 
 ## 為什麼日本成為全球最難攻克的橄欖油市場
 
-日本每年進口橄欖油約 60,000 噸，是亞洲最大的橄欖油消費市場（USDA FAS, 2024）。但讓進口商頭疼的，不只是市場規模，而是日本消費者的選購行為。
+日本每年進口橄欖油約 4.5–6 萬噸（近年範圍，依年份波動），是亞洲前列的橄欖油消費市場。但讓進口商頭疼的，不只是市場規模，而是日本消費者的選購行為。
 
 和多數市場不同，日本的高端橄欖油購買者已經發展出一套「自主驗證」文化：
 
@@ -143,7 +143,7 @@ K270 是紫外線吸光度測試，偵測的是油脂在進一步氧化後產生
 | 300–500 mg/kg | 高多酚，來自早採橄欖或特定品種 |
 | > 500 mg/kg | 非常高，通常是特定品種（如 Koroneiki、Picual）早採 |
 
-**重要提醒：** TPC 是採收當下的數字，不是保質期內的恆定值。儲存研究顯示，橄欖油的多酚含量在採收後 18 個月約剩一半（Krichene 等人 2015 年 18 個月儲存研究；Foods 2020 年 21 個月追蹤；Gómez-Alonso 等人 2007 年 21 個月儲存研究亦有類似發現）。也就是說，一瓶兩年前採收、標示 TPC 400 mg/kg 的橄欖油，今天的實際多酚可能已大幅低於標示值。想深入理解[橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試](/blog/olive-oil-polyphenol-content-how-to-verify)——包括哪些品種和採收時機能帶來更高的初始多酚，以及如何在沒有 CoA 的情況下用感官估算——可進一步閱讀。
+**重要提醒：** TPC 是採收當下的數字，不是保質期內的恆定值。儲存研究顯示，橄欖油的多酚含量在室溫保存下、採收後 18 個月總酚約剩一半上下（Krichene 2015 的四款油 18 個月降幅約 43–73%，依品種而異；低溫保存明顯較慢）（Krichene 等人 2015 年 18 個月儲存研究；Foods 2020 年 21 個月追蹤；Gómez-Alonso 等人 2007 年 21 個月儲存研究亦有類似發現）。也就是說，一瓶兩年前採收、標示 TPC 400 mg/kg 的橄欖油，今天的實際多酚可能已大幅低於標示值。想深入理解[橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試](/blog/olive-oil-polyphenol-content-how-to-verify)——包括哪些品種和採收時機能帶來更高的初始多酚，以及如何在沒有 CoA 的情況下用感官估算——可進一步閱讀。
 
 ### 數字五：採收日期（Harvest Date）——CoA 的時效性護盾
 

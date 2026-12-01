@@ -11,8 +11,8 @@ author: "知橄生活研究團隊"
 readTime: 12
 tags: ["CoA", "特級初榨", "品質驗證", "選購指南", "酸值", "多酚"]
 sources:
-  - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 16, 2025. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
-  - "Cert, V., Moreda, W., & Pérez-Camino, M. C. (2000). Journal of Chromatography A, vol. 881, pp. 131–148. DOI: https://doi.org/10.1016/S0021-9673(00)00219-7"
+  - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
+  - "Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. Journal of Chromatography A, 881, 131–148."
   - "Bendini, A. et al. (2007). Molecules, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679"
   - "European Commission Regulation (EU) No 1348/2013. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R1348"
   - "Boskou, D. (Ed.) (2006). Olive Oil: Chemistry and Technology, 2nd ed. AOCS Press."
@@ -29,7 +29,7 @@ faq:
   - q: "橄欖油 CoA 是什麼？一般消費者需要看嗎？"
     a: "CoA（Certificate of Analysis，品質分析報告）是針對特定批次橄欖油所做的理化檢測報告，通常應由具備相應檢測能力的第三方實驗室出具。它把品質宣稱轉成可對照 IOC 標準與批次資料的具體數字。對高單價、主打高多酚或精品產區的特級初榨橄欖油，核對 CoA 是很好的透明度檢查起點。"
   - q: "橄欖油 CoA 上應先看哪幾個數值？標準是什麼？"
-    a: "依 IOC 2025 年貿易標準，特級初榨橄欖油（EVOO）游離酸度須 ≤0.8%，過氧化值（PV）須 ≤20 meq O2/kg，K232 須 ≤2.50，K270 須 ≤0.22。這些數字不是用來比賽誰最低，而是用來確認油品是否仍在合理品質邊界內。多酚含量不是 IOC 強制分級條件，應搭配檢測方法、分析日期與感官表現一起看。"
+    a: "依 IOC 貿易標準（COI/T.15/NC No 3/Rev. 22），特級初榨橄欖油（EVOO）游離酸度須 ≤0.8%，過氧化值（PV）須 ≤20 meq O2/kg，K232 須 ≤2.50，K270 須 ≤0.22。這些數字不是用來比賽誰最低，而是用來確認油品是否仍在合理品質邊界內。多酚含量不是 IOC 強制分級條件，應搭配檢測方法、分析日期與感官表現一起看。"
   - q: "橄欖油多酚含量 CoA 上怎麼看？數字較高就代表健康結果較明確嗎？"
     a: "CoA 上的多酚可能以 Total Polyphenols、Biophenols 或特定化合物呈現，常見單位為 mg/kg。歐盟 2012 年健康聲稱法規對橄欖油多酚相關聲稱設有明確條件；但這不是醫療效果承諾，也不能把某一瓶油推論成疾病風險管理或醫療用途。讀多酚時，請同時看檢測方法、分析日期、採收年份、保存條件與感官狀態。"
   - q: "在哪裡可以取得一瓶橄欖油的 CoA 報告？品牌都會提供嗎？"
@@ -117,7 +117,7 @@ CoA 不應只是品牌自己整理的一張漂亮表格。較具公信力的 CoA
 
 ### 酸值：特級初榨的條件，與數字的陷阱
 
-根據[國際橄欖油理事會（International Olive Council，IOC）2025 年貿易標準](https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/)，特級初榨橄欖油（Extra Virgin Olive Oil，EVOO）的游離酸度上限為 **≤0.8%**。這是進入「特級初榨」等級的基本條件之一。
+根據[國際橄欖油理事會（International Olive Council，IOC）貿易標準（COI/T.15/NC No 3/Rev. 22）](https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/)，特級初榨橄欖油（Extra Virgin Olive Oil，EVOO）的游離酸度上限為 **≤0.8%**。這是進入「特級初榨」等級的基本條件之一。
 
 用生活語言來說，酸值不是在測「酸不酸」，而是在看橄欖果從採收到壓榨之間有沒有受傷、拖太久或處理不當。它比較像新鮮度與處理品質的警示燈。
 
@@ -151,7 +151,7 @@ K 值可以把它理解成更細的「氧化痕跡掃描」。有些油表面看
 
 **讀完只要記得：K 值是在幫你看更深一層的氧化與加工痕跡。**
 
-這兩個指標在技術層面能提供比瓶身文字更客觀的線索。混摻低等級油或精煉油的產品，K270 可能出現異常——因為精煉程序本身就會在油脂裡留下二次氧化副產物的痕跡。Cert、Moreda 與 Pérez-Camino（2000 年，Journal of Chromatography A）的研究顯示，K 值分析是鑑別油品混摻的工具之一。
+這兩個指標在技術層面能提供比瓶身文字更客觀的線索。混摻低等級油或精煉油的產品，K270 可能出現異常——因為精煉程序本身就會在油脂裡留下二次氧化副產物的痕跡。K 值（紫外線吸光度）分析本來就是 IOC 貿易標準與歐盟法規用來鑑別油品混摻與精煉痕跡的法定工具之一。
 
 如果你手上的 CoA 顯示 K270 明顯偏高，雖然未必直接代表不合格，仍值得搭配來源、批次、分析日期與其他氧化指標進一步確認。
 
@@ -173,7 +173,7 @@ K 值可以把它理解成更細的「氧化痕跡掃描」。有些油表面看
 
 **讀完只要記得：多酚是活性與感官線索，不是數字愈大愈好的成績。**
 
-多酚含量沒有 IOC 強制下限。「500 mg/kg 的多酚」這個數字，在不同分析方法下可能差異高達 30–40%。Folin-Ciocalteu 法（酚類物質的常見比色分析方法）與 HPLC（高效液相層析法，即利用液相流動相分離化合物的精密分析技術）測出的結果本來就無法直接比較。品牌 A 用方法一測到 600 mg/kg，品牌 B 用方法二測到 450 mg/kg——誰的油多酚含量更高，你其實無從判斷。
+多酚含量沒有 IOC 強制下限。「500 mg/kg 的多酚」這個數字，在不同分析方法下可能出現明顯差異（Bendini et al., 2007 定性指出分析方法會顯著影響多酚量測結果）。Folin-Ciocalteu 法（酚類物質的常見比色分析方法）與 HPLC（高效液相層析法，即利用液相流動相分離化合物的精密分析技術）測出的結果本來就無法直接比較。品牌 A 用方法一測到 600 mg/kg，品牌 B 用方法二測到 450 mg/kg——誰的油多酚含量更高，你其實無從判斷。
 
 **錯誤二：忽略分析日期**
 
@@ -251,9 +251,9 @@ CoA 是你讀懂紙上語言的工具。手心的溫度，是最終的感官驗�
 
 ## 來源
 
-1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 16, 2025. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/
+1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/
 
-2. Cert, V., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148. DOI: https://doi.org/10.1016/S0021-9673(00)00219-7
+2. Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148.（原稿所附 DOI 經 Crossref 與 doi.org 複核無法解析，已移除；書目依期刊卷期與頁碼核對。）
 
 3. Bendini, A., Cerretani, L., Carrasco-Pancorbo, A., Gómez-Caravaca, A. M., Segura-Carretero, A., Fernández-Gutiérrez, A., & Lercker, G. (2007). Phenolic molecules in virgin olive oils: a survey of their sensory properties, health effects, antioxidant activity and analytical methods. *Molecules*, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679
 

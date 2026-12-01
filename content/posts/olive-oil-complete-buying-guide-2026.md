@@ -13,12 +13,12 @@ coverAlt: "橄欖油瓶排列在貨架上，背景為地中海橄欖園"
 sources:
   - "EFSA Panel on Dietetic Products, Nutrition and Allergies (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal, 9(4), 2033. https://doi.org/10.2903/j.efsa.2011.2033"
   - "Pristouri, G., Badeka, A., & Kontominas, M. G. (2010). Effect of packaging material headspace, oxygen and light transmission, temperature and storage time on quality characteristics of extra virgin olive oil. Food Control, 21(4), 412–418. https://doi.org/10.1016/j.foodcont.2009.06.019"
-  - "IOC (2019). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 17. https://www.internationaloliveoil.org/"
+  - "IOC (2026). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 22. https://www.internationaloliveoil.org/"
 faq:
   - q: "如何在超市快速判斷橄欖油的品質？"
     a: "超市選油的 30 秒核心判斷：深色瓶（透明瓶直接排除）+ 採收日期 ≤12 個月內（非「最佳食用日期」）+ 單一產地標示 + 500ml 售價 NT$350 以上，四項缺任一即為低品質油。我們的建議是：健康補充用途需加驗 CoA（總多酚 ≥300mg/kg），烹飪用途確認前三項即可。"
   - q: "橄欖油標籤上的哪些字眼是可信的，哪些是行銷話術？"
-    a: "可信標示：Harvest Date（採收日期）、Single Estate（單一莊園）、PDO/PGI 認證、NYIOOC/EVOOLEUM 得獎，這些有法定或第三方查核依據。需謹慎的標示：「冷壓」（IOC 已停用）、「高多酚」（無法定門檻）、「天然」「地中海風味」（無意義行銷詞彙），任何廠商均可自由使用。"
+    a: "可信標示：Harvest Date（採收日期）、Single Estate（單一莊園）、PDO/PGI 認證、NYIOOC/EVOOLEUM 得獎，這些有法定或第三方查核依據。需謹慎的標示：「冷壓」（歐盟行銷法規對 cold extraction／first cold pressing 訂有萃取溫度條件，標示須符合才能使用）、「高多酚」（無法定門檻）、「天然」「地中海風味」（無意義行銷詞彙），任何廠商均可自由使用。"
   - q: "台灣哪裡可以買到真正高品質的橄欖油？"
     a: "台灣可信管道依序為：進口有機食品專門店（棉花田、主婦聯盟等，通常附 CoA）、橄欖油/葡萄酒專賣店（常引進 NYIOOC 得獎品牌）、品牌官網直購（希臘 GAEA 等有台灣授權）。我們的建議是：避免一般量販超市橄欖油（高多酚選項極少）與夜市地攤（造假風險高）。"
   - q: "NT$200 以下的橄欖油值得買嗎？"
@@ -50,7 +50,7 @@ qc_gate:
 
 差別就在於：**那 NT$299 的瓶身告訴你的事情，全是行銷話術；那 NT$1,200 的瓶身告訴你的事情，是 CoA 報告上的數字。** 而多數台灣消費者，從來沒被教過該看哪些數字。
 
-歐盟每年查獲數十噸不符合標示的「特級初榨橄欖油」。在監管相對寬鬆的台灣市場，問題更為普遍——超市貨架上「特級初榨」四個字的出現頻率，遠超過真正符合多酚標準的批次。
+歐盟歷年查獲過多起不符合標示的「特級初榨橄欖油」案例（官方未發布年度查獲噸數統計）。在監管相對寬鬆的台灣市場，問題更為普遍——超市貨架上「特級初榨」四個字的出現頻率，遠超過真正符合多酚標準的批次。
 
 本指南是知橄生活研究團隊的核心工具，適用於所有購買場景：超市、有機商店、網路商城、機場免稅店。我們用五個步驟，讓你在 30 秒內完成基礎篩選，在 5 分鐘內完成完整驗證。下一次站在那道貨架前，你看的不再是包裝設計，是瓶身那幾個被多數人忽略的數字。
 
@@ -60,7 +60,7 @@ qc_gate:
 
 問題的根源是信息不對稱：
 
-1. **「特級初榨」門檻過低：** IOC 的 EVOO 定義只要求酸度 <0.8% 和感官無重大缺陷，完全不要求多酚（橄欖油中的抗氧化成分，也是苦味與喉頭辣感的來源）含量。多酚 50mg/kg 的油和多酚 600mg/kg 的油，在法律上都可以稱為「特級初榨橄欖油」。四個等級在 IOC 標準下的正式定義與化學門檻，見[橄欖油分類完整指南](/blog/olive-oil-grades-classification-complete-guide)。
+1. **「特級初榨」門檻過低：** IOC 的 EVOO 定義只要求酸度 ≤0.8% 和感官無重大缺陷，完全不要求多酚（橄欖油中的抗氧化成分，也是苦味與喉頭辣感的來源）含量。多酚 50mg/kg 的油和多酚 600mg/kg 的油，在法律上都可以稱為「特級初榨橄欖油」。四個等級在 IOC 標準下的正式定義與化學門檻，見[橄欖油分類完整指南](/blog/olive-oil-grades-classification-complete-guide)。
 
 2. **造假技術成熟：** 在精製橄欖油中添加葉綠素和少量初榨油，製造出「看起來和聞起來像 EVOO」的仿冒品，在實驗室外難以識別。
 
@@ -115,11 +115,13 @@ qc_gate:
 | 品種 | 原產地 | 多酚潛力 | 風味特徵 |
 |:---|:---|:---|:---|
 | Coratina | 義大利 Puglia | ⭐⭐⭐⭐⭐ (500-800mg/kg) | 極苦極辣，進階者首選 |
-| Koroneiki（早摘） | 希臘 Crete / Peloponnese | ⭐⭐⭐⭐⭐ (400-650mg/kg) | 青草、朝鮮薊，辣感強 |
-| Picual（早摘） | 西班牙 Jaén | ⭐⭐⭐⭐ (350-550mg/kg) | 番茄、青草，穩定性佳 |
-| Frantoio | 義大利 Tuscany | ⭐⭐⭐⭐ (300-500mg/kg) | 杏仁、朝鮮薊，平衡感佳 |
-| Arbequina | 西班牙 Catalunya | ⭐⭐ (100-250mg/kg) | 溫和奶油感，入門款 |
+| Koroneiki（早摘） | 希臘 Crete / Peloponnese | ⭐⭐⭐⭐⭐ (350-800mg/kg) | 青草、朝鮮薊，辣感強 |
+| Picual（早摘） | 西班牙 Jaén | ⭐⭐⭐⭐ (250-550mg/kg) | 番茄、青草，穩定性佳 |
+| Frantoio | 義大利 Tuscany | ⭐⭐⭐⭐ (250-500mg/kg) | 杏仁、朝鮮薊，平衡感佳 |
+| Arbequina | 西班牙 Catalunya | ⭐⭐ (100-300mg/kg) | 溫和奶油感，入門款 |
 | Arbosana | 西班牙 | ⭐⭐ (150-300mg/kg) | 水果香為主，溫和 |
+
+> 本表多酚數字為市場抽測的常見範圍（本站全站統一口徑），不是官方標準：實際含量依產季、採收成熟度與製程差異極大，選購仍以該瓶 CoA 為準。
 
 **產地標示的可信度：**
 - 「單一莊園（Single Estate）」：可完整追溯產地與批次
@@ -195,7 +197,7 @@ qc_gate:
 
 **目標：** 健康日常用油，兼顧烹飪與冷食  
 **選購重點：** 採收日期 12 個月內、品種標示（Picual 或 Frantoio）、有獎項認證更佳  
-**健康期待：** 可達 EFSA（歐洲食品安全局，歐盟健康聲稱的審查機構）核准聲稱的劑量條件（20ml／日，且多酚 ≥250 mg/kg、羥基酪醇 ≥5 mg）
+**健康期待：** 可達 EFSA（歐洲食品安全局，歐盟健康聲稱的審查機構）核准聲稱的劑量條件（20 g／日，且每 20 g 油含羥基酪醇及其衍生物 ≥5 mg；換算約 250 mg/kg 的是羥基酪醇衍生物濃度、不是總多酚）
 
 ### 預算：NT$800-2,000 / 500ml
 

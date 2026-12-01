@@ -18,7 +18,7 @@ tags:
   - "料理換算"
 sources:
   - "USDA FoodData Central. (2019). Olive oil, salad or cooking. FDC ID: 171413. https://fdc.nal.usda.gov/fdc-app.html#/food-details/171413/nutrients"
-  - "International Olive Council. (2019). Trade standard applying to olive oils and olive-pomace oils. COI/T.15/NC No 3/Rev. 16. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards-and-methods/"
+  - "International Olive Council. (2026). Trade standard applying to olive oils and olive-pomace oils. COI/T.15/NC No 3/Rev. 22. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards-and-methods/"
   - "European Food Safety Authority (EFSA). (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal, 9(4), 2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
   - "Estruch, R., et al. (2018). Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts. New England Journal of Medicine, 378(25), e34. https://doi.org/10.1056/NEJMoa1800389"
 faq:
@@ -27,7 +27,7 @@ faq:
   - q: "一天吃橄欖油，大概吃進多少大卡？"
     a: "以常見用量換算：每天 20ml 約 160 大卡、30ml（2 湯匙）約 240 大卡、45ml 約 360 大卡；EFSA 健康聲稱的條件量是每天 20g，約 177 大卡。只要是取代原本的奶油或精製油，熱量帳大致不變；額外疊加使用，才會多出這筆熱量。"
   - q: "橄欖油一湯匙（15ml）有多少大卡？"
-    a: "根據 USDA FoodData Central 的官方數據，橄欖油每 15ml（一湯匙）約含 119–124 大卡，脂肪約 13.5g，不含碳水化合物或蛋白質。所有等級的橄欖油（特級初榨、初榨、精製）熱量基本相同，差異在於多酚含量而非熱量。"
+    a: "根據 USDA FoodData Central 的官方數據，橄欖油每 15ml（一湯匙）約含 119 大卡，脂肪約 13.5g，不含碳水化合物或蛋白質。所有等級的橄欖油（特級初榨、初榨、精製）熱量基本相同，差異在於多酚含量而非熱量。"
   - q: "橄欖油的脂肪酸組成是什麼？"
     a: "根據 IOC 標準與 USDA 數據，橄欖油的主要脂肪酸組成為：油酸（Oleic Acid，MUFA）約 55–83%、棕櫚酸（Palmitic Acid，SFA）約 7.5–20%、亞麻油酸（Linoleic Acid，PUFA）約 3.5–21%，以及少量硬脂酸、亞麻酸等。IOC 規範特級初榨橄欖油的油酸含量下限為 55%，確保 MUFA 佔主導比例。"
   - q: "橄欖油和其他食用油的熱量一樣嗎？"
@@ -83,13 +83,13 @@ qc_gate:
 
 ## IOC 脂肪酸組成規範：為何油酸比例是品質指標
 
-IOC 在其《橄欖油貿易標準》（COI/T.15/NC No 3/Rev. 16）中，對橄欖油各等級訂定了明確的脂肪酸組成範圍。特級初榨橄欖油的主要規範如下：
+IOC 在其《橄欖油貿易標準》（COI/T.15/NC No 3/Rev. 22）中，對橄欖油各等級訂定了明確的脂肪酸組成範圍。特級初榨橄欖油的主要規範如下：
 
 | 脂肪酸 | 化學名稱 | 類型 | IOC 規範範圍 | 典型值 |
 |--------|---------|------|------------|--------|
-| 油酸（C18:1） | Oleic Acid | MUFA | **≥55%，≤83%** | 65–75% |
-| 棕櫚酸（C16:0） | Palmitic Acid | SFA | 7.5–20% | 11–15% |
-| 亞麻油酸（C18:2） | Linoleic Acid | PUFA（Omega-6）| 3.5–21% | 9–14% |
+| 油酸（C18:1） | Oleic Acid | MUFA | **55–85%** | 65–75% |
+| 棕櫚酸（C16:0） | Palmitic Acid | SFA | 7.0–20% | 11–15% |
+| 亞麻油酸（C18:2） | Linoleic Acid | PUFA（Omega-6）| 2.5–21% | 9–14% |
 | 硬脂酸（C18:0） | Stearic Acid | SFA | 0.5–5% | 2–3% |
 | 亞麻酸（C18:3） | Linolenic Acid | PUFA（Omega-3）| ≤1% | 0.5–1% |
 | 棕櫚油酸（C16:1） | Palmitoleic Acid | MUFA | 0.3–3.5% | 0.5–1.5% |
@@ -156,7 +156,7 @@ IOC 特別規定油酸下限為 55%，原因是：**油酸比例是橄欖油區�
 
 高 MUFA（油酸）的特性使橄欖油的氧化穩定性優於高 PUFA 的植物油（如亞麻籽油、葡萄籽油）。油酸的雙鍵數量（1個）遠少於亞麻油酸（2個）和亞麻酸（3個），雙鍵越多，越容易在高溫下氧化裂解，產生有害醛類物質。
 
-特級初榨橄欖油的發煙點約為 185–210°C，適合：
+特級初榨橄欖油的發煙點約為 190–210°C，適合：
 - 中火炒蔬菜（約 160–180°C）
 - 低溫煎魚（約 150–170°C）
 - 烤蔬菜（烤箱 180–200°C，油與食材直接接觸溫度通常低於設定溫度）

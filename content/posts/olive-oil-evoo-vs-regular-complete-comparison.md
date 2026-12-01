@@ -11,7 +11,7 @@ author: "知橄生活研究團隊"
 readTime: 8
 focusKeyword: "特級初榨橄欖油和一般橄欖油差別"
 sources:
-  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 16 – 2019."
+  - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 22 – 2026."
   - "European Commission Regulation (EEC) No 2568/91 on the characteristics of olive oil and olive-residue oil."
   - "Lucci, P., Bertoz, V., Pacetti, D., Moret, S., & Conte, L. (2020). Effect of the Refining Process on Total Hydroxytyrosol, Tyrosol, and Tocopherol Contents of Olive Oil. Foods, 9(3), 292. https://doi.org/10.3390/foods9030292"
   - "Gomez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at room temperature. *Food Chemistry*, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
@@ -21,9 +21,9 @@ faq:
   - q: "「冷壓」和「冷萃」有什麼不同？"
     a: "「冷壓」（Cold Pressed）指石磨或鋼輪施壓，「冷萃」（Cold Extracted）指現代離心分離技術。IOC 標準規定 EVOO 萃取溫度不得超過 27°C，兩者只要符合溫度限制都可合法標示，品質差異不在技術方式而在溫控是否達標。"
   - q: "台灣市場上的橄欖油大部分是什麼等級？"
-    a: "依市售標示觀察，台灣超市 100–200 元區間橄欖油多屬「混合橄欖油」（Olive Oil），即精製橄欖油混合少量初榨油。真正符合 IOC EVOO 標準的產品售價通常在 300 元以上，但仍需查核認證與來源才能確認品質。"
+    a: "依本站市售觀察，台灣超市 100–200 元區間橄欖油多屬「混合橄欖油」（Olive Oil），即精製橄欖油混合少量初榨油。真正符合 IOC EVOO 標準的產品售價通常在 300 元以上，但仍需查核認證與來源才能確認品質。"
   - q: "橄欖渣油（Pomace Oil）可以食用嗎？"
-    a: "符合法規的精製橄欖渣油是可食用的，但多酚損失最為徹底，且歷史上曾發生溶劑殘留食安事件。我們的建議是：一般家庭選用至少 VOO 以上等級，避免使用橄欖渣油作為日常食用油。"
+    a: "符合法規的精製橄欖渣油是可食用的，但多酚損失最為徹底，且歷史上曾發生食安事件——2001 年西班牙果渣油因苯駢芘（Benzo[a]pyrene）超標被大規模下架。我們的建議是：一般家庭選用至少 VOO 以上等級，避免使用橄欖渣油作為日常食用油。"
 draft: false
 qc_gate:
   legacy_audit: pass
@@ -57,7 +57,7 @@ qc_gate:
 
 ## IOC 四級分類：橄欖油不是只有「初榨」和「非初榨」
 
-根據 IOC 貿易標準 COI/T.15/NC No 3/Rev. 16（2019），橄欖油依生產方式與品質被區分為九個細項等級，但對一般消費者最相關的是以下四大類：
+根據 IOC 貿易標準 COI/T.15/NC No 3/Rev. 22（2026），橄欖油依生產方式與品質被區分為九個細項等級，但對一般消費者最相關的是以下四大類：
 
 ### 1. Extra Virgin Olive Oil（特級初榨橄欖油，EVOO）
 直接以物理方式（冷壓或冷萃）從橄欖果實中取得，完全不經化學處理。必須同時通過化學檢測與官方感官評鑑（品評小組確認無缺陷風味）。
@@ -81,9 +81,11 @@ qc_gate:
 |----------|-----------|----------|----------------|-------------|
 | 游離脂肪酸（酸度，% 油酸計） | **≤0.8%** | ≤2.0% | ≤1.0% | ≤1.0% |
 | 過氧化值（mEq O₂/kg） | **≤20** | ≤20 | ≤15 | ≤15 |
-| K270 紫外線吸光度 | **≤0.22** | ≤0.25 | ≤1.10 | ≤2.00 |
+| K270 紫外線吸光度 | **≤0.22** | ≤0.25 | ≤1.15 | ≤1.70 |
 | K232 紫外線吸光度 | **≤2.50** | ≤2.60 | — | — |
 | 多酚含量（mg/kg，典型值） | 100–800 | 50–200 | 10–50 | <10 |
+
+> 註：化學指標上限依 IOC 貿易標準 Rev.22（2026）；「橄欖渣油」欄指精製橄欖渣油與初榨油調和的市售類別（K270 ≤1.70），純精製橄欖渣油的 K270 上限為 ≤2.00。多酚欄為文獻與市場抽測的典型值估計——IOC 法定標準並不規範多酚含量。
 
 **數值說明：**
 

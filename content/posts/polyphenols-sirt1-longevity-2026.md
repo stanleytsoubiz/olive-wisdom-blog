@@ -13,6 +13,7 @@ sources:
   - "Guasch-Ferré, M., Li, Y., Willett, W. C., Sun, Q., Sampson, L., Salas-Salvadó, J., Martínez-González, M. A., Stampfer, M. J., & Hu, F. B. (2022). Consumption of olive oil and risk of total and cause-specific mortality among U.S. adults. *Journal of the American College of Cardiology*, 79(2), 101–112. https://doi.org/10.1016/j.jacc.2021.10.041"
   - "Visioli, F., & Galli, C. (1998). Olive oil phenols and their potential effects on human health. *Journal of Agricultural and Food Chemistry*, 46(10), 4292–4296. https://doi.org/10.1021/jf980049c"
   - "Gorzynik-Debicka, M., Przychodzen, P., Cappello, F., Kuban-Jankowska, A., Marino Gammazza, A., Knap, N., Wozniak, M., & Gorska-Ponikowska, M. (2018). Potential health benefits of olive oil and plant polyphenols. *International Journal of Molecular Sciences*, 19(3), 686. https://doi.org/10.3390/ijms19030686"
+  - "Walle, T., Hsieh, F., DeLegge, M. H., Oatis, J. E., & Walle, U. K. (2004). High absorption but very low bioavailability of oral resveratrol in humans. *Drug Metabolism and Disposition*, 32(12), 1377–1382. https://doi.org/10.1124/dmd.104.000885"
 coverAlt: "攤開的長壽研究期刊、琥珀色多酚萃取液小瓶與橄欖枝｜知橄生活"
 focusKeyword: "多酚SIRT1長壽"
 faq:
@@ -21,7 +22,7 @@ faq:
   - q: "橄欖油與壽命有相關嗎？"
     a: "流行病學研究觀察到長期高橄欖油攝取與更長壽命之間有正相關。2022 年《JACC》發表的哈佛 28 年追蹤研究（90,000+ 人）顯示，每天攝取 ≥7g 橄欖油的族群，與全因死亡率較低 19%、心血管死亡率較低 19%、癌症死亡率較低 17%、神經退化性疾病死亡率較低 29% 有相關。這是觀察性相關數據，不可直接聲稱「橄欖油延長壽命」——地中海生活方式整體（運動、社交、慢食、午休）同為重要關聯因素。我們的建議是：將橄欖油視為整體地中海飲食模式的脂肪基礎→以 20–25ml/日的高多酚 EVOO 替換其他油脂來源，而非補充；若期待神經退化性疾病相關效益→研究觀察到的關聯在高多酚油品中更為穩定，多酚含量驗證是必要前提。"
   - q: "白藜蘆醇與橄欖油多酚，哪個與抗衰老指標相關性更強？"
-    a: "兩者機制不同，無法直接比較。白藜蘆醇（Resveratrol，主要來自紅葡萄酒）在試管實驗中與 SIRT1 激活有較強相關，但人體生物利用度極低（口服吸收率 <1%），高劑量補充劑的臨床試驗結果不一致。橄欖油多酚（羥基酪醇、Oleuropein、Oleocanthal）的人體吸收率相對較高，且有 PREDIMED 等大型流行病學研究觀察到的長期相關性支持。目前學界傾向「整體地中海飲食模式的協同效應，與任何單一化合物的補充相比，與健康指標相關性更穩定」。"
+    a: "兩者機制不同，無法直接比較。白藜蘆醇（Resveratrol，主要來自紅葡萄酒）在試管實驗中與 SIRT1 激活有較強相關，但口服後原型分子的生物利用度極低（<1%，Walle et al., 2004），高劑量補充劑的臨床試驗結果不一致。橄欖油多酚（羥基酪醇、Oleuropein、Oleocanthal）的人體吸收率相對較高，且有 PREDIMED 等大型流行病學研究觀察到的長期相關性支持。目前學界傾向「整體地中海飲食模式的協同效應，與任何單一化合物的補充相比，與健康指標相關性更穩定」。"
 draft: false
 ---
 
@@ -45,7 +46,7 @@ draft: false
 | 羥基酪醇和 SIRT1 有關嗎？ | 細胞與動物研究觀察到相關路徑，但還不能直接套用到人身上 |
 | 喝油能啟動長壽基因嗎？ | 目前沒有人體試驗證據，也沒有試驗給出「每天喝多少」的數字 |
 | 人體證據最穩的是什麼？ | 飲食模式層面的大型研究：PREDIMED 觀察到橄欖油地中海飲食組與心血管事件風險約低 30% 相關 |
-| 想選有多酚的油，看什麼？ | 要求 CoA 報告驗證多酚含量；SIRT1 相關路徑是在多酚 ≥250 mg/kg 的 EVOO 中被研究觀察到的 |
+| 想選有多酚的油，看什麼？ | 要求 CoA 報告驗證多酚含量；但 SIRT1 相關路徑目前只在細胞與動物研究中被觀察到，沒有證據顯示任何多酚門檻是啟動條件 |
 
 ## SIRT1 是什麼？為什麼研究者把它叫做「長壽基因調控器」
 
@@ -57,7 +58,7 @@ SIRT1（Sirtuin 1）是一種 NAD+ 依賴性的去乙醯化酶（Deacetylase，�
 
 ## 羥基酪醇與 SIRT1：四條相關路徑
 
-特級初榨橄欖油中含量最高的多酚化合物之一是**羥基酪醇（Hydroxytyrosol，即 EVOO 中與抗氧化指標最強相關的小分子酚類）**。研究觀察到它與 SIRT1 活性之間，有以下四條相關路徑：
+先說清楚證據位階：油中酚類的主體是橄欖苦苷衍生的裂環烯醚萜類，游離**羥基酪醇（Hydroxytyrosol）**佔比並不高，但它是最受研究關注的小分子酚類之一。細胞與動物研究提出它與 SIRT1 活性之間可能有以下四條相關路徑——這四條目前都屬於研究假說層級：尚無人體試驗證實，本站亦未能為每一條定位到可逐條對應的一手文獻，請勿把下表讀成已確立的機制：
 
 1. **直接結合**——體外實驗觀察到羥基酪醇與 SIRT1 蛋白活性位點有結合相關
 2. **NAD+ 比值上升**——細胞內 NAD+/NADH 比值與 SIRT1 活性所需輔因子供應有相關
@@ -72,7 +73,7 @@ SIRT1（Sirtuin 1）是一種 NAD+ 依賴性的去乙醯化酶（Deacetylase，�
 
 最穩的人體訊號，來自飲食模式層面的大型研究（[PREDIMED](https://doi.org/10.1056/NEJMoa1800389)、[JACC 2022](https://doi.org/10.1016/j.jacc.2021.10.041)），而不是單一分子的介入試驗。換句話說，SIRT1 這條路徑值得追蹤，但還不能寫成「喝油就能啟動長壽基因」。
 
-多酚含量 ≥250mg/kg 的橄欖油，與精煉橄欖油相比，與抗氧化指標有顯著差異——多酚濃度是這條代謝路徑是否成立的前提條件。
+精煉過程會移除橄欖油中的大部分多酚，所以要討論多酚相關的代謝路徑，前提是選未精煉的特級初榨橄欖油、並以 CoA 確認多酚含量。但要強調：需要多高的多酚濃度、才足以在人體啟動 SIRT1 相關路徑，目前沒有任何研究給出門檻——250 mg/kg 是 EFSA 血脂聲稱的換算值，與 SIRT1 無關，兩者不要混為一談。
 
 > **編輯說明：** 本文先前版本引用了一項系統性回顧的數字，但該數字無法在原始文獻中核對，已移除。證據標準以 `/evidence/` 證據圖書館為準。
 
@@ -93,7 +94,7 @@ SIRT1（Sirtuin 1）是一種 NAD+ 依賴性的去乙醯化酶（Deacetylase，�
 
 打開瓶蓋聞一下：青草氣、未熟番茄葉氣、青蘋果皮氣——三種氣味中至少要有一種能清楚分辨，是高多酚的訊號之一。喝一茶匙，三秒後喉嚨後段那股微微的灼熱，是 Oleocanthal 與 Hydroxytyrosol 在咽喉受體上的真實對話。
 
-**如果只記得一件事：SIRT1 相關路徑只在多酚含量 ≥250mg/kg 的特級初榨橄欖油中被研究觀察到——我們團隊建議，購買時要求附 CoA 報告且標示多酚數值，喉嚨後段的灼熱感可作為即時驗證，若三秒後無任何嗆感，這瓶油的多酚濃度很可能已低於研究有效閾值。**
+**如果只記得一件事：SIRT1 相關路徑目前只在細胞與動物研究中被觀察到，尚無人體證據、也沒有已知的多酚門檻——我們團隊建議，購買時要求附 CoA 報告且標示多酚數值，喉嚨後段的灼熱感可作為即時驗證，若三秒後無任何嗆感，這瓶油的多酚濃度很可能已低於研究有效閾值。**
 
 ## 結語：把那瓶 Acquaviva 的綠光，帶回台灣的廚房
 
@@ -105,7 +106,7 @@ SIRT1（Sirtuin 1）是一種 NAD+ 依賴性的去乙醯化酶（Deacetylase，�
 
 ---
 
-*本文引用資料：PREDIMED Study (NEJM, 2013); Frontiers in Nutrition Systematic Review (2025)*
+*本文引用資料：PREDIMED Study (NEJM, 2013/2018); Guasch-Ferré et al. (JACC, 2022); Walle et al. (2004)*
 
 ---
 

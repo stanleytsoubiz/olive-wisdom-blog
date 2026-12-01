@@ -9,9 +9,8 @@ author: "知橄生活研究團隊"
 readTime: 9
 tags: ["多酚衰減", "保鮮科學", "羥基酪醇"]
 sources:
-  - "Daskalaki, D., Kefi, G., Kotsiou, K., & Tasioula-Margari, M. (2009). Evaluation of phenolic compounds degradation in virgin olive oil during storage and heating. *Journal of Food and Nutrition Research*, 48(1), 31–41."
   - "Krichene, D., Salvador, M. D., & Fregapane, G. (2015). Stability of virgin olive oil phenolic compounds during long-term storage (18 months) at temperatures of 5–50 °C. *Journal of Agricultural and Food Chemistry*, 63(30), 6779–6786. https://doi.org/10.1021/acs.jafc.5b02187"
-  - "Foods (2020), 9(12), 1846. Total phenols tracked over 21 months of storage. https://pmc.ncbi.nlm.nih.gov/articles/PMC7763516/"
+  - "Lobo-Prieto, A., Tena, N., Aparicio-Ruiz, R., García-González, D. L., & Sikorska, E. (2020). Monitoring virgin olive oil shelf-life by fluorescence spectroscopy and sensory characteristics: A multidimensional study carried out under simulated market conditions. Foods, 9(12), 1846. https://doi.org/10.3390/foods9121846 (PMID: 33322615)"
   - "Pristouri, G., Badeka, A., & Kontominas, M. G. (2010). Effect of packaging material headspace, oxygen and light transmission, temperature and storage time on quality characteristics of extra virgin olive oil. *Food Control*, 21(4), 412–418. https://doi.org/10.1016/j.foodcont.2009.06.019"
   - "Visioli, F., & Galli, C. (1998). Olive oil phenols and their potential effects on human health. *Journal of Agricultural and Food Chemistry*, 46(10), 4292–4296. https://doi.org/10.1021/jf980049c"
 coverAlt: "窗邊白色大理石上兩瓶無標籤橄欖油並列，左瓶金綠新鮮、右瓶琥珀深沉象徵氧化衰減"
@@ -22,7 +21,7 @@ faq:
   - q: "什麼因素會加速橄欖油多酚的流失？"
     a: "多酚流失的四大加速因素：(1) 光線——特別是紫外線和藍光，可在數天內顯著降低多酚濃度，這是為什麼優質橄欖油必須用深色玻璃瓶或錫罐包裝；(2) 溫度——超過 25°C 的儲存環境會加速氧化反應，廚房爐灶旁是最糟糕的儲存位置；(3) 氧氣——開封後與空氣接觸觸發氧化連鎖反應；(4) 金屬接觸——橄欖油與金屬容器長期接觸會催化氧化，應避免使用金屬容器長期儲存。"
   - q: "如何判斷橄欖油的多酚是否已大量流失？"
-    a: "感官判斷有三個指標：(1) 嗆感消失——原本喉嚨後部的辛辣刺激感（Oleocanthal 的特徵）明顯減弱或消失；(2) 苦味減退——舌根的苦感不再明顯；(3) 氣味從清新果香轉為油膩、平淡甚至輕微酸敗味。化學指標上，過氧化值（Peroxide Value）升高（>15 meq/kg）是氧化程度的可量化指標。一旦感官出現上述變化，多酚保健功效已大幅降低，建議改作高溫烹飪用途而非直接食用。"
+    a: "感官判斷有三個指標：(1) 嗆感消失——原本喉嚨後部的辛辣刺激感（Oleocanthal 的特徵）明顯減弱或消失；(2) 苦味減退——舌根的苦感不再明顯；(3) 氣味從清新果香轉為油膩、平淡甚至輕微酸敗味。化學指標上，過氧化值（Peroxide Value）升高是氧化程度的可量化指標（特級初榨的法定上限為 20 meq O₂/kg，接近或超過即代表氧化明顯）。一旦感官出現上述變化，多酚保健功效已大幅降低，建議改作高溫烹飪用途而非直接食用。"
 draft: false
 ---
 
@@ -30,7 +29,7 @@ draft: false
 
 倒一茶匙左邊那瓶在白瓷小碟上——金黃色油液在碟底攤平，鼻子湊近只剩淡淡的橄欖油脂味，含一口入嘴，順順滑下，喉頭三秒過去沒有任何反應。再倒一茶匙右邊那瓶——金綠色油液在碟底凝住一瞬，青草氣與番茄葉的清香從碟緣升起，含一口入嘴，三秒後喉頭後段那股微微的灼熱浮現，鼻腔上方一道辛辣感往外撲。
 
-先給你一句話答案：**多酚會隨時間下降，採收後 12 個月約流失三到四成，18 個月後約剩一半。選油先看採收日期，再看包裝——新鮮度比多酚標稱值與獎牌都重要。**
+先給你一句話答案：**多酚會隨時間下降，採收後 12 個月約流失三到四成，18 個月後總酚約剩一半上下（四款油實測約 48–62%）。選油先看採收日期，再看包裝——新鮮度比多酚標稱值與獎牌都重要。**
 
 那道辛辣，就是答案。獎牌標的是一年半前那瓶油的多酚分子在評審口中的真實對話；今天你手上這瓶——那段對話可能已經衰減了將近一半。今天我們要拆解一個很少被廠商主動說明的科學事實：**多酚衰減 (Polyphenol Oxidation)**。理解這個現象，是挑油時最重要的一課。
 
@@ -68,7 +67,7 @@ draft: false
 | 超過 24 個月 | <20% | <10% | 可能出現輕微酸敗味 |
 
 「理想儲存」定義：深色玻璃或錫罐，15-18°C，避光，未開封。  
-「不良儲存」定義：透明瓶，室溫 25°C+，近爐灶光源。
+「不良儲存」定義：透明瓶，室溫 25°C+，近爐灶光源。（注意：本表為本站依兩項儲存研究的溫度趨勢整理的外推示意值，「不良儲存」欄沒有單一研究出處，請勿當作實測數字引用。）
 
 ## 包裝容器：深色瓶與鐵罐為什麼比較好
 
@@ -150,7 +149,7 @@ draft: false
 
 ## 一句話總結
 
-多酚會隨時間誠實衰減，18 個月後約剩一半，所以選油先看採收日期、再看深色瓶或鐵罐包裝——新鮮度比多酚標稱值與獎牌都重要。
+多酚會隨時間誠實衰減，18 個月後約剩一半上下（實測約 48–62%），所以選油先看採收日期、再看深色瓶或鐵罐包裝——新鮮度比多酚標稱值與獎牌都重要。
 
 **公正聲明：** 本文所有內容依據 IOC 國際橄欖理事會標準與同儕審查學術文獻撰寫，引用來源詳列於文末。本文不含品牌贊助或聯盟行銷連結，所有觀點為知橄生活研究團隊獨立判斷。
 

@@ -13,7 +13,7 @@ coverAlt: "超市貨架上三瓶橄欖油，標籤特寫顯示PDO、DOP、IGP認
 sources:
   - "European Commission (2024). Quality schemes explained: PDO, PGI and TSG. https://agriculture.ec.europa.eu/farming/geographical-indications-and-quality-schemes/geographical-indications-and-quality-schemes-explained_en"
   - "European Commission. eAmbrosia — The EU geographical indications register. https://www.tmdn.org/giview/"
-  - "International Olive Council (IOC) (2019). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 17."
+  - "International Olive Council (IOC) (2026). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 22."
   - "EFSA (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal 9(4):2033."
   - "European Commission (2012). Commission Regulation (EU) No 432/2012. https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
   - "Boskou, D. (Ed.) (2015). Olive Oil: Minor Constituents and Health. CRC Press."
@@ -70,7 +70,7 @@ draft: false
 | **PDO** | 英文 | Protected Designation of Origin（原產地名稱保護） |
 | **DOP** | 義大利文／西班牙文 | Denominazione di Origine Protetta / Denominación de Origen Protegida |
 | **AOP** | 法文 | Appellation d'Origine Protégée |
-| **IGP** | 英文 | Protected Geographical Indication（地理標示保護） |
+| **PGI** | 英文 | Protected Geographical Indication（地理標示保護）；義大利文、西班牙文與法文語系作 **IGP** |
 | **IGP** | 義大利文 | Indicazione Geografica Protetta |
 
 所有這些縮寫都受歐盟同一套法規管轄（Regulation (EU) 2024/1143，2024 年 5 月 13 日起適用，取代原 (EU) No 1151/2012），差別只在語言，沒有品質高低。
@@ -92,7 +92,7 @@ draft: false
 這不代表 PDO 一定比 IGP 更好喝，更不代表多酚更高——只代表地理鎖定更嚴格。
 
 知名 PDO/DOP 橄欖油產區（部分舉例）：
-- **Kalamata PDO**（希臘）：Koroneiki 和 Mavrolies 品種，卡拉馬塔地區
+- **Kalamata PDO**（希臘）：以 Koroneiki 為主要品種，卡拉馬塔地區
 - **Toscano IGP**（義大利）：托斯卡尼多品種混調，注意這是 **IGP** 不是 PDO
 - **Les Baux de Provence AOP**（法國）：普羅旺斯地區
 - **Priego de Córdoba DOP**（西班牙）：安達盧西亞的 Picual 和 Hojiblanca 混調
@@ -117,7 +117,7 @@ draft: false
 > 認證告訴你這瓶油從哪裡來。多酚含量告訴你這瓶油能給你什麼。  
 > 這兩件事，必須分開看。
 
-**換句話說，EFSA（2011）許可聲稱的條件是每 20 g 油含羥基酪醇及其衍生物 ≥5 mg（約當於總多酚 250mg/kg），而 PDO 制度從未將多酚數值納入認證標準——同一個 DOP 產區的橄欖油，多酚含量可從 80mg/kg 到 700mg/kg 不等，認證本身對這個決定性差異不提供任何保障。**
+**換句話說，EFSA（2011）許可聲稱的條件是每 20 g 油含羥基酪醇及其衍生物 ≥5 mg（約當於羥基酪醇衍生物濃度約 250 mg/kg，非總多酚門檻），而 PDO 制度從未將多酚數值納入認證標準——同一個 DOP 產區的橄欖油，多酚含量可從 80mg/kg 到 700mg/kg 不等，認證本身對這個決定性差異不提供任何保障。**
 
 ---
 
@@ -142,13 +142,13 @@ draft: false
 雖然認證不保證多酚，但某些 PDO 產區因為品種和氣候的先天優勢，獲得高多酚的機率確實更高。
 
 **希臘 Kalamata PDO 和 Crete PDO**  
-Koroneiki 品種是全球公認多酚含量最高的商業品種之一。早摘的 Koroneiki 多酚常見範圍 400–700mg/kg。希臘的 PDO 認證區域幾乎都以 Koroneiki 為主力，先天起點高。
+Koroneiki 品種是全球公認多酚含量最高的商業品種之一。早摘的 Koroneiki 多酚常見範圍 350–800mg/kg。希臘的 PDO 認證區域幾乎都以 Koroneiki 為主力，先天起點高。
 
 **義大利 Terra di Bari DOP**  
 以 Coratina 品種為主，是義大利多酚含量最高的品種之一，成熟油的多酚常見範圍 500–800mg/kg。Coratina 的風味極具個性：濃烈的朝鮮薊香氣，苦感強悍，喉嚨後面的辣感持續較久——第一次嚐的人往往以為油壞了，那其實是高 Oleocanthal 的信號。但需注意採收時機——晚摘的 Coratina 多酚也會明顯下降，那股特有的野性也會消失。
 
 **西班牙 Priego de Córdoba DOP 和 Sierra Mágina DOP**  
-Picual 品種主導，以高油酸（Oleic Acid）和良好的氧化穩定性見稱，多酚含量常見範圍 200–450mg/kg，是料理用途的可靠選擇。口感上帶著清晰的青草香與中等辣感，比 Koroneiki 溫和，比 Arbequina 有力——入門者容易接受，進階者不嫌淡。
+Picual 品種主導，以高油酸（Oleic Acid）和良好的氧化穩定性見稱，多酚含量常見範圍 250–550mg/kg，是料理用途的可靠選擇。口感上帶著清晰的青草香與中等辣感，比 Koroneiki 溫和，比 Arbequina 有力——入門者容易接受，進階者不嫌淡。
 
 （本節各產區的多酚範圍，為品種文獻與產區實測報告中常見的區間；個別批次仍以該批次 CoA 的實測數字為準。）
 
