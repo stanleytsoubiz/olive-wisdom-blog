@@ -13,7 +13,7 @@ sources:
   - "Aparicio, R., & Harwood, J. (Eds.). (2013). Handbook of Olive Oil: Analysis and Properties. Springer."
   - "Kiritsakis, A. K. (1998). Olive Oil: From the Tree to the Table (2nd ed.). Food and Nutrition Press."
   - "Méndez, A. I., & Falqué, E. (2007). Effect of storage time and container type on the quality of extra-virgin olive oil. Food Control, 18(5), 521–529. https://doi.org/10.1016/j.foodcont.2005.12.012"
-  - "Paganini, C., et al. (2021). Oxidative Stability of Extra Virgin Olive Oil: The Influence of Different Storage Conditions. Antioxidants, 10(5), 765."
+  - "Mousavi, S. et al. (2021). Evolution of Extra Virgin Olive Oil Quality under Different Storage Conditions. Foods, 10(8), 1945. https://doi.org/10.3390/foods10081945"
   - "International Olive Council (IOC). Guidelines on storage conditions for olive oils and olive pomace oils. COI/CBPS Doc. No 1. https://www.internationaloliveoil.org/wp-content/uploads/2022/10/COI-CBPS-Doc.-n%C2%BA-1-ENG.pdf"
 faq:
   - q: "橄欖油開封後多久要用完？"

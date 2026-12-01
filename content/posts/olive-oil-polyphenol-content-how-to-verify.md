@@ -10,7 +10,6 @@ coverImage: "/images/covers/olive-oil-polyphenol-content-how-to-verify.jpg"
 readTime: 8
 sources:
   - "EFSA (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
-  - "Visioli, F. et al. (2021). Olive oil: Composition, quality criteria, and biomedical implications. European Journal of Lipid Science and Technology, 123(3), 2000178. https://doi.org/10.1002/ejlt.202000178"
   - "Boskou, D. (Ed.). (2015). Olive and Olive Oil Bioactive Constituents. AOCS Press. https://www.sciencedirect.com/book/edited-volume/9781630670412/olive-and-olive-oil-bioactive-constituents"
   - "Lozano-Castellon, J. et al. (2020). Health-promoting properties of oleocanthal and oleacein: Two secoiridoids from extra-virgin olive oil. *Critical Reviews in Food Science and Nutrition*, 60(15), 2532–2548. https://doi.org/10.1080/10408398.2019.1650715"
 coverAlt: "橄欖油品質分析數據與試管，多酚含量科學驗證的實驗室視覺概念｜知橄生活"

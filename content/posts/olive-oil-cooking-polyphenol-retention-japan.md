@@ -12,7 +12,7 @@ tags: ["多酚", "炒菜", "加熱穩定性", "日本", "料理應用"]
 sources:
   - "Lozano-Castellón, J., Vallverdú-Queralt, A., Rinaldi de Alvarenga, J. F., Illán, M., Torrado-Prat, X., & Lamuela-Raventós, R. M. (2020). Domestic Sautéing with EVOO: Change in the Phenolic Profile. Antioxidants, 9(1), 77. https://doi.org/10.3390/antiox9010077"
   - "Gómez-Alonso, S. et al. (2003). Changes in phenolic composition and antioxidant activity of virgin olive oil during frying. Journal of Agricultural and Food Chemistry. https://pubmed.ncbi.nlm.nih.gov/12537439/"
-  - "Brenes, M. et al. (2002). Influence of thermal treatments simulating cooking processes on the polyphenol content in virgin olive oil. Journal of the American Oil Chemists' Society. https://pubmed.ncbi.nlm.nih.gov/12358466/"
+  - "Brenes, M. et al. (2002). Influence of thermal treatments simulating cooking processes on the polyphenol content in virgin olive oil. Journal of Agricultural and Food Chemistry, 50(21), 5962–5967. https://doi.org/10.1021/jf020506w"
   - "De Alzaa, F., Guillaume, C., & Ravetti, L. (2018). Evaluation of chemical and physical changes in different commercial oils during heating. Acta Scientific Nutritional Health, 2(6), 2–11.（作者任職於澳洲 Modern Olives 橄欖油產業實驗室）"
   - "Gómez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at room temperature. Food Chemistry, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
   - "International Olive Council (IOC). Olive Oil Dashboard — Imports by country（日本各年進口量，資料來源含日本財務省貿易統計）. https://www.internationaloliveoil.org/wp-content/uploads/2021/12/IOC-Olive-Oil-Dashboard-1.html"

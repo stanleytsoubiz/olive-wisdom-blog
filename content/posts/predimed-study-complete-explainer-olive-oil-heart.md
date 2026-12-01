@@ -14,7 +14,7 @@ sources:
   - "Estruch, R., et al. (2013). Primary Prevention of Cardiovascular Disease with a Mediterranean Diet. New England Journal of Medicine, 368(14), 1279–1290. https://doi.org/10.1056/NEJMoa1200303"
   - "Estruch, R., et al. (2018). Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts. New England Journal of Medicine, 378(25), e34. [Corrected and Republished] https://doi.org/10.1056/NEJMoa1800389"
   - "Guasch-Ferré, M., et al. (2014). Olive oil intake and risk of cardiovascular disease and mortality in the PREDIMED Study. BMC Medicine, 12, 78. https://doi.org/10.1186/1741-7015-12-78"
-  - "Martínez-González, M.A., et al. (2017). Benefits of the Mediterranean Diet: Insights From the PREDIMED Study. Progress in Cardiovascular Diseases, 58(1), 50–60. https://doi.org/10.1016/j.pcad.2015.04.003"
+  - "Martínez-González, M.A., et al. (2015). Benefits of the Mediterranean Diet: Insights From the PREDIMED Study. Progress in Cardiovascular Diseases, 58(1), 50–60. https://doi.org/10.1016/j.pcad.2015.04.003"
   - "Schwingshackl, L., & Hoffmann, G. (2014). Monounsaturated fatty acids, olive oil and health status: a systematic review and meta-analysis of cohort studies. Lipids in Health and Disease, 13, 154. https://doi.org/10.1186/1476-511X-13-154"
 faq:
   - q: "PREDIMED 研究的主要發現是什麼？"
@@ -128,7 +128,7 @@ PREDIMED 研究顯示，在高心血管風險族群中，地中海飲食搭配�
 
 | 終點 | 地中海飲食 + EVOO vs. 低脂組 |
 | --- | --- |
-| 中風（Stroke） | 風險約低 39%（HR 0.61，2018 年修正版） |
+| 中風（Stroke） | 風險約低 35%（HR 0.65，2018 年修正版） |
 | 心肌梗塞（MI） | 無顯著差異 |
 | 心血管疾病死亡 | 未達統計顯著差異 |
 
@@ -154,7 +154,7 @@ Guasch-Ferré 等（2014）針對 PREDIMED 數據的子分析發現，在整個 
 
 **2018 年修正結論（補充 EVOO 組 vs. 對照組）：**
 - 複合心血管終點：HR 0.69（95% CI 0.53–0.91），p = 0.009
-- 中風：HR 0.61（95% CI 0.44–0.86）
+- 中風：HR 0.65（95% CI 0.44–0.95）
 
 **結論沒有反轉，但統計信心區間稍有擴大。**
 
