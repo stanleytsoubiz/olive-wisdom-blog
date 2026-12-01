@@ -12,7 +12,7 @@ tags: ["CoA", "日本", "特級初榨", "選購指南", "品質驗證", "多酚"
 sources:
   - "USDA Foreign Agricultural Service. Japan: Oilseeds and Products Annual 2024. https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=Oilseeds%20and%20Products%20Annual_Tokyo_Japan_JA2024-0027"
   - "International Olive Council (IOC). Trade Standard Applying to Olive Oils and Olive-Pomace Oils. COI/T.15/NC No 3/Rev. 20 (2021). https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
-  - "Gómez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at three different temperatures. Food Chemistry, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
+  - "Gómez-Alonso, S., Mancebo-Campos, V., Salvador, M. D., & Fregapane, G. (2007). Evolution of major and minor components and oxidation indices of virgin olive oil during 21 months storage at room temperature. Food Chemistry, 100(1), 36–42. https://doi.org/10.1016/j.foodchem.2005.09.006"
   - "Krichene, D., Salvador, M. D., & Fregapane, G. (2015). Stability of virgin olive oil phenolic compounds during long-term storage (18 months) at temperatures of 5–50 °C. *Journal of Agricultural and Food Chemistry*, 63(30), 6779–6786. https://doi.org/10.1021/acs.jafc.5b02187"
   - "Foods (2020), 9(12), 1846. Total phenols tracked over 21 months of storage. https://pmc.ncbi.nlm.nih.gov/articles/PMC7763516/"
 focusKeyword: "橄欖油CoA驗證"

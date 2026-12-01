@@ -12,7 +12,7 @@ sources:
   - "Estruch, R., Ros, E., Salas-Salvadó, J., et al. (2018). Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. New England Journal of Medicine, 378(25), e34. https://doi.org/10.1056/NEJMoa1800389"
   - "Guasch-Ferré, M., Hu, F. B., Martínez-González, M. A., et al. (2014). Olive oil intake and risk of cardiovascular disease and mortality in the PREDIMED Study. BMC Medicine, 12, 78. https://doi.org/10.1186/1741-7015-12-78"
   - "Covas, M. I., Nyyssönen, K., Poulsen, H. E., et al. (2006). The effect of polyphenols in olive oil on heart disease risk factors: a randomized trial. Annals of Internal Medicine, 145(5), 333–341. https://doi.org/10.7326/0003-4819-145-5-200609050-00006"
-  - "Ojeda-Rodríguez, A., et al. (2021). Higher adherence to an empirically derived Mediterranean dietary pattern is positively associated with telomere length: the SUN project. British Journal of Nutrition, 126(3), 437–446. https://doi.org/10.1017/S0007114520004274"
+  - "Ojeda-Rodríguez, A., et al. (2021). Higher adherence to an empirically derived Mediterranean dietary pattern is positively associated with telomere length: the SUN project. British Journal of Nutrition, 126, 531–540. https://doi.org/10.1017/S0007114520004274"
   - "Martínez-González, M. A., et al. (2022). Effect of olive oil consumption on cardiovascular disease, cancer, type 2 diabetes, and all-cause mortality. Clinical Nutrition, 41(12), 2659–2682. https://doi.org/10.1016/j.clnu.2022.10.001"
   - "Crous-Bou, M., Fung, T. T., Prescott, J., Julin, B., Du, M., Sun, Q., Rexrode, K. M., Hu, F. B., & De Vivo, I. (2014). Mediterranean diet and telomere length in Nurses' Health Study: population based cohort study. BMJ, 349, g6674. https://doi.org/10.1136/bmj.g6674"
   - "Toledo, E., Salas-Salvadó, J., Donat-Vargas, C., et al. (2015). Mediterranean diet and invasive breast cancer risk among women at high cardiovascular risk in the PREDIMED trial. JAMA Internal Medicine, 175(11), 1752–1760. https://doi.org/10.1001/jamainternmed.2015.4838"
@@ -124,7 +124,7 @@ SWAN 本身不是飲食介入試驗，它告訴我們的是：**更年期轉換�
 
 ## 端粒長度：地中海飲食與細胞層級的相關訊號
 
-2021 年西班牙 SUN 研究（追蹤超過 8,000 人）觀察到，高度遵循地中海飲食模式的受試者，其端粒長度（染色體末端的保護結構，與細胞老化指標直接相關）與低遵循組相比有顯著差異。端粒縮短速度的減緩——這是地中海飲食與抗衰老指標之間最直接的分子生物學相關訊號之一。PREDIMED 研究的完整設計與 7,447 人追蹤數據，可參考[PREDIMED 研究完整解析](/blog/predimed-study-complete-explainer-olive-oil-heart)。
+2021 年西班牙 SUN 研究（Ojeda-Rodríguez et al.，橫斷面分析 886 名 55 歲以上受試者，男女混合）觀察到，高度遵循地中海飲食模式的受試者，其端粒長度（染色體末端的保護結構，與細胞老化指標直接相關）與低遵循組相比有顯著差異。端粒縮短速度的減緩——這是地中海飲食與抗衰老指標之間最直接的分子生物學相關訊號之一。PREDIMED 研究的完整設計與 7,447 人追蹤數據，可參考[PREDIMED 研究完整解析](/blog/predimed-study-complete-explainer-olive-oil-heart)。
 
 ### 橄欖油在其中扮演的核心角色
 
