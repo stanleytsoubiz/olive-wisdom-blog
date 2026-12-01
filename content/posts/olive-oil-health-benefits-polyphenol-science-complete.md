@@ -21,13 +21,13 @@ readTime: 12
 focusKeyword: "橄欖油健康效益"
 sources:
   - "Estruch, R. et al. (2018). Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts. New England Journal of Medicine, 378(25):e34. https://doi.org/10.1056/NEJMoa1800389"
-  - "Guasch-Ferré, M. et al. (2022). Olive Oil Consumption and Cardiovascular Risk in U.S. Adults. Journal of the American College of Cardiology, 79(23):2280-2291. https://doi.org/10.1016/j.jacc.2021.10.041"
+  - "Guasch-Ferré, M. et al. (2022). Consumption of Olive Oil and Risk of Total and Cause-Specific Mortality Among U.S. Adults. Journal of the American College of Cardiology, 79(2):101-112. https://doi.org/10.1016/j.jacc.2021.10.041"
   - "EFSA Panel on Dietetic Products, Nutrition and Allergies (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal, 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
   - "European Commission (2012). Commission Regulation (EU) No 432/2012. https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF"
   - "Beauchamp, G.K. et al. (2005). Phytochemistry: Ibuprofen-like activity in extra-virgin olive oil. Nature, 437(7055):45-46. https://doi.org/10.1038/437045a"
   - "Cicerale, S., Lucas, L., & Keast, R. (2010). Biological activities of phenolic compounds present in virgin olive oil. International Journal of Molecular Sciences, 11(2):458-479. https://doi.org/10.3390/ijms11020458"
   - "Schwingshackl, L. et al. (2017). Olive oil in the prevention and management of type 2 diabetes mellitus: a systematic review and meta-analysis. Nutrition & Diabetes, 7(4):e262. https://doi.org/10.1038/nutd.2017.12"
-  - "Razquin, C. et al. (2010). A 3-year Mediterranean-style dietary intervention may modulate the association between adiponectin gene variants and body weight change. European Journal of Nutrition, 49(5):311-319. https://doi.org/10.1007/s00394-009-0090-z"
+  - "Razquin, C. et al. (2010). A 3-year Mediterranean-style dietary intervention may modulate the association between adiponectin gene variants and body weight change. European Journal of Nutrition, 49(5):311-319. https://doi.org/10.1007/s00394-009-0090-2"
   - "Konstantinidou, V. et al. (2010). In vivo nutrigenomic effects of virgin olive oil polyphenols within the frame of the Mediterranean diet: a randomized controlled trial. The FASEB Journal, 24(7), 2546–2557. https://doi.org/10.1096/fj.09-148452"
   - "Psaltopoulou, T. et al. (2011). Olive oil intake is inversely related to cancer prevalence: a systematic review and a meta-analysis of 13,800 patients and 23,340 controls in 19 observational studies. Lipids in Health and Disease, 10, 127. https://doi.org/10.1186/1476-511X-10-127"
   - "Salas-Salvadó, J. et al. (2011). Reduction in the Incidence of Type 2 Diabetes with the Mediterranean Diet: Results of the PREDIMED-Reus Nutrition Intervention Randomized Trial. Diabetes Care, 34(1), 14–19. https://doi.org/10.2337/dc10-1288"
@@ -35,7 +35,7 @@ sources:
   - "Martínez-Lapiscina, E.H. et al. (2013). Mediterranean diet improves cognition: the PREDIMED-NAVARRA randomised trial. Journal of Neurology, Neurosurgery & Psychiatry, 84(12):1318-1325. https://doi.org/10.1136/jnnp-2012-304792"
 faq:
   - q: "橄欖油每天要喝多少才有健康效益？"
-    a: "根據 EFSA（EU Reg 432/2012）的官方認可標準：每日攝取 20ml（約一又二分之一湯匙）的高多酚橄欖油，且該油品多酚含量須達 ≥250mg/kg（以咖啡酸當量計），其中羥基酪醇及其衍生物合計 ≥5mg，才能在歐盟合法聲稱對「保護血脂中 LDL 免受氧化」有相關。劑量是條件，油品品質是前提。我們的建議是：選購時優先確認多酚含量標示或第三方檢測報告，而非僅憑「特級初榨」標籤判斷。"
+    a: "根據 EU Reg 432/2012 的官方認可條件：每日攝取 20 克橄欖油，且每 20 克油中的羥基酪醇及其衍生物合計 ≥5mg，才能在歐盟合法聲稱對「保護血脂中 LDL 免受氧化」有相關。（坊間常引用的「總多酚 ≥250mg/kg」，是由 5mg/20g 反推的羥基酪醇衍生物約當濃度，不是法規原文的總多酚門檻。）劑量是條件，油品品質是前提。我們的建議是：選購時優先確認多酚含量標示或第三方檢測報告，而非僅憑「特級初榨」標籤判斷。"
   - q: "PREDIMED 研究的約 30% 心血管風險降低是什麼意思？"
     a: "PREDIMED 是一項於西班牙執行的大型隨機對照試驗（RCT），追蹤 7,447 名具有心血管疾病風險的受試者、歷時平均 4.8 年（NEJM 2013/2018）。研究觀察到地中海飲食加強版（每週補充 1 公升特級初榨橄欖油，供家庭使用）組別，與心血管複合終點（心肌梗塞、中風、心因性死亡）風險較低有相關，相對風險降幅為約 30%（2018 年重分析：HR 0.69，95% CI 0.53–0.91）。重要前提：這是飲食模式層面的相對風險降低，非橄欖油單一成分的孤立效果。我們的建議是：不將此數字解讀為「喝橄欖油能預防心臟病」，而是理解整體地中海飲食模式的長期加成效應。"
   - q: "Oleocanthal 真的和消炎藥有相同作用嗎？"
@@ -43,9 +43,9 @@ faq:
   - q: "橄欖油對血糖控制有幫助嗎？"
     a: "油酸（Oleic acid，佔 EVOO 脂肪酸 55–83%）與胰島素敏感性指標改善有相關，為多項系統性回顧與統合分析所觀察（Schwingshackl et al., 2017；涵蓋 29 項研究）。研究觀察到以橄欖油取代飽和脂肪或精製碳水化合物後，空腹血糖及 HbA1c 指標在特定族群中有下降趨勢。效果因整體飲食結構而異。我們的建議是：橄欖油可做為血糖管理飲食的油脂首選，但需搭配整體飲食調整，不宜單一依賴。"
   - q: "橄欖油與癌症發生率有什麼關係？"
-    a: "觀察性研究發現，較高橄欖油攝入與部分癌症（結直腸癌、乳腺癌）發生率呈負相關（Psaltopoulou et al., 2011，納入 19 項觀察性研究的系統性回顧）。但這些均為觀察性研究，目前尚無高品質 RCT 直接支持因果關係，因此「橄欖油能預防癌症」並非科學上可主張的聲稱。橄欖油多酚的體外實驗顯示抗增殖效果，但體內研究仍在進行中。"
+    a: "觀察性研究發現，較高橄欖油攝入與部分癌症（乳腺癌、消化系統癌症）發生率呈負相關（Psaltopoulou et al., 2011，納入 19 項觀察性研究的系統性回顧）。但這些均為觀察性研究，目前尚無高品質 RCT 直接支持因果關係，因此「橄欖油能預防癌症」並非科學上可主張的聲稱。橄欖油多酚的體外實驗顯示抗增殖效果，但體內研究仍在進行中。"
   - q: "橄欖油幫助體重管理的科學基礎是什麼？"
-    a: "地中海飲食（高橄欖油攝取）族群的長期體重追蹤研究（含 PREDIMED 子研究）觀察到：儘管橄欖油為高熱量食物（每毫升約 8.4 大卡），長期高攝取者的腰圍指標並未呈現上升趨勢。推測機制包含：單不飽和脂肪酸促進飽足感激素（如 GLP-1）分泌、油酸刺激 PYY 分泌延緩胃排空速度。我們的建議是：橄欖油的「健康脂肪」定位在整體熱量控制的前提下才有效，以橄欖油取代奶油或豬油而非「加法」增加總攝取量。"
+    a: "地中海飲食（高橄欖油攝取）族群的長期追蹤研究（含 PREDIMED 子研究）觀察到：儘管橄欖油為高熱量食物（每毫升約 8.4 大卡），高攝取組的體重變化並未比對照組更差；其中一項子研究（Razquin et al., 2010）顯示，地中海飲食可能調節 adiponectin 基因變異與三年體重變化的關聯（交互作用接近但未達統計顯著）。推測機制包含：單不飽和脂肪酸促進飽足感激素（如 GLP-1）分泌、油酸刺激 PYY 分泌延緩胃排空速度。我們的建議是：橄欖油的「健康脂肪」定位在整體熱量控制的前提下才有效，以橄欖油取代奶油或豬油而非「加法」增加總攝取量。"
   - q: "橄欖油對認知功能的研究現況如何？"
     a: "目前最具代表性的人體研究是 PREDIMED-NAVARRA 子試驗（Martínez-Lapiscina et al., 2013），針對 522 名受試者以 MMSE（簡易智能測驗）及語言記憶測驗評估，觀察到地中海飲食（高多酚 EVOO 組）與認知功能較佳指標有相關，控制組認知退化幅度與介入組有顯著差異。此外，JACC 2022 大型觀察研究（90,000+ 人、28 年追蹤）觀察到每日橄欖油攝取 ≥7g 與神經退化性疾病死亡率較低有相關。我們的建議是：希望透過飲食維持認知健康者，高多酚 EVOO + 整體地中海飲食模式目前是科學證據最充分的策略。"
 draft: false
@@ -55,7 +55,7 @@ qc_gate:
   auditor: PGM
 ---
 
-先給你一句話答案：**多酚是橄欖油裡的抗氧化成分，帶來苦味和喉頭的辣感。證據最穩的一句話是：每天吃 20 克多酚 ≥250 mg/kg 的特級初榨橄欖油，其中的羥基酪醇及其衍生物合計 ≥5 mg，與保護血脂免受氧化壓力有關——這是歐盟唯一認可的多酚健康聲稱。其他好處，目前多半是研究線索。**
+先給你一句話答案：**多酚是橄欖油裡的抗氧化成分，帶來苦味和喉頭的辣感。證據最穩的一句話是：每天吃 20 克特級初榨橄欖油，其中的羥基酪醇及其衍生物合計 ≥5 mg，與保護血脂免受氧化壓力有關——這是歐盟唯一認可的多酚健康聲稱。其他好處，目前多半是研究線索。**
 
 下面七個主題，每個都標了證據強度。先看標籤，再看數字。
 
@@ -65,7 +65,7 @@ qc_gate:
 
 | 問題 | 答案 |
 |---|---|
-| 歐盟唯一認可的多酚健康聲稱是什麼？ | 每天吃 20 克多酚 ≥250 mg/kg 的特級初榨橄欖油，羥基酪醇及其衍生物合計 ≥5 mg，與保護血脂免受氧化壓力有關 |
+| 歐盟唯一認可的多酚健康聲稱是什麼？ | 每天吃 20 克特級初榨橄欖油，每 20 克油中的羥基酪醇及其衍生物合計 ≥5 mg，與保護血脂免受氧化壓力有關 |
 | PREDIMED 研究的規模與結果？ | 追蹤 7,447 人、歷時 4.8 年，地中海飲食加強版與心血管複合終點風險降低約 30% 有相關 |
 | 喉頭的嗆感是什麼？ | 是 Oleocanthal 的感官訊號，研究觀察到它與 COX-1／COX-2 抑制有相關，但濃度遠低於消炎藥，不能替代藥物 |
 | 其他好處算定論嗎？ | 不算，多半是研究線索，證據強度以本文各主題的標示為準 |
@@ -91,7 +91,7 @@ PREDIMED（Prevención con Dieta Mediterránea）是一項在西班牙執行、�
 
 主要複合終點為心肌梗塞、中風或心因性死亡。
 
-研究觀察到：**地中海飲食 + 橄欖油組的心血管複合終點事件發生率，與對照組相比降低幅度約 30%（風險比 0.69，95% CI 0.53–0.91，2018 年重分析）。**（Estruch et al., NEJM 2018，https://doi.org/10.1056/NEJMoa1800389）中風次要終點的降幅較大（HR 0.61），但不能把中風的數字當成複合終點的數字。
+研究觀察到：**地中海飲食 + 橄欖油組的心血管複合終點事件發生率，與對照組相比降低幅度約 30%（風險比 0.69，95% CI 0.53–0.91，2018 年重分析）。**（Estruch et al., NEJM 2018，https://doi.org/10.1056/NEJMoa1800389）中風次要終點的降幅較大（HR 0.61，此為 2013 年原版兩介入組合併分析；2018 年修正版 EVOO 組單獨為 HR 0.65），但不能把中風的數字當成複合終點的數字。
 
 重要背景：PREDIMED 原始 2013 版論文因部分研究中心隨機化程序問題於 2018 年撤回並重新分析，重分析後心血管保護的方向性結論獲得維持，但效果量略有調整。科學界對其核心發現的信度評估仍為正面。
 
@@ -149,9 +149,10 @@ EFSA 於 2011 年審查橄欖油多酚相關健康聲稱的科學文獻（EFSA J
 
 隨後，歐盟委員會於 2012 年頒布 Regulation EU No 432/2012，正式確立以下聲稱條件：
 
-> 每日攝取量：20ml（約一又二分之一湯匙）特級初榨橄欖油
-> 多酚含量標準：≥250mg/kg（以咖啡酸當量）
-> 羥基酪醇及衍生物：合計 ≥5mg/日
+> 每日攝取量：20 克特級初榨橄欖油
+> 羥基酪醇及衍生物：每 20 克油中合計 ≥5 mg
+
+（坊間常引用的「總多酚 ≥250mg/kg（以咖啡酸當量計）」並非法規原文：250 mg/kg 是由 5 mg/20 g 反推的羥基酪醇衍生物約當濃度，法規並未訂定以咖啡酸當量計的總多酚門檻。）
 
 這是目前唯一獲歐盟監管機構正式認可的橄欖油多酚健康聲稱。台灣市售橄欖油中，符合此多酚門檻的比例估計低於 20%，因此「橄欖油有益健康」的訊息若未附帶品質條件，在科學上是不完整的。
 
@@ -196,7 +197,7 @@ Schwingshackl et al.（2017）的系統性回顧與統合分析（涵蓋 29 項�
 
 橄欖油是熱量密度極高的食物（每毫升約 8.4 大卡，每 100ml 約 840 大卡）。理論上，橄欖油攝取增加應與體重上升有相關——但長期觀察數據呈現的是相反方向。
 
-PREDIMED 三年追蹤子研究（Razquin et al., 2010，European Journal of Nutrition，https://doi.org/10.1007/s00394-009-0090-z）觀察到：地中海飲食 + 大量橄欖油組別的腰圍指標，在三年後未呈現顯著上升，與低脂對照組相比甚至有較小的腰圍增加幅度。
+PREDIMED 三年追蹤子研究（Razquin et al., 2010，European Journal of Nutrition，https://doi.org/10.1007/s00394-009-0090-2）觀察到：地中海飲食介入可能調節 adiponectin 基因變異與三年體重變化的關聯——基因型與飲食的交互作用 p 值為 0.053，接近但未達統計顯著；該研究量測的是體重變化，並未量測腰圍。
 
 推測機制：
 - **飽足感激素效應**：單不飽和脂肪酸刺激 GLP-1（升糖素樣胜肽）與 PYY（肽 YY）分泌，延長飽足感維持時間，與整體熱量攝取較低有間接相關
@@ -235,7 +236,7 @@ PREDIMED 研究在西班牙 Navarra 地區的子試驗中，針對 522 名受試
 
 七大主題之外，還有兩個研究方向常被問起，證據等級明顯較弱，獨立列出以免混淆：
 
-**癌症發生率**：Psaltopoulou 等人（2011）的系統性回顧（19 項觀察性研究、13,800 名患者與 23,340 名對照）顯示，較高橄欖油攝入與結直腸癌（OR 0.64）、乳腺癌（OR 0.68）發生率呈負相關。體外研究觀察到橄欖油多酚在多種癌細胞株中與抗增殖、促凋亡效應相關。但這些都是觀察性與體外證據，存在飲食模式與生活習慣等混淆因子，目前尚無 RCT 支持「攝取橄欖油預防癌症」的因果結論。
+**癌症發生率**：Psaltopoulou 等人（2011）的系統性回顧（19 項觀察性研究、13,800 名患者與 23,340 名對照）顯示，較高橄欖油攝入與乳腺癌（OR 約 0.64）、消化系統癌症（OR 約 0.70）發生率呈負相關。體外研究觀察到橄欖油多酚在多種癌細胞株中與抗增殖、促凋亡效應相關。但這些都是觀察性與體外證據，存在飲食模式與生活習慣等混淆因子，目前尚無 RCT 支持「攝取橄欖油預防癌症」的因果結論。
 
 **骨骼代謝**：PREDIMED 子分析（Fernández-Real et al., 2012）發現，攝取 EVOO 與骨鈣素（Osteocalcin，骨骼代謝標誌物）濃度呈正相關；動物研究則觀察到橄欖苦苷（Oleuropein）與成骨細胞活性相關。此領域研究規模較小，尚無大規模 RCT 在橄欖油攝入與骨折風險之間建立因果關係。
 
@@ -248,11 +249,11 @@ PREDIMED 研究在西班牙 Navarra 地區的子試驗中，針對 522 名受試
 | 心血管保護 | PREDIMED NEJM 2018 | 7,447 人、4.8 年、CVD 風險降低約 30% | 【強效｜大型 RCT】 |
 | 全因死亡率 | JACC 2022 | 90,000+ 人、28 年、全因死亡率降低 19% | 【強效｜大型前瞻觀察】 |
 | 抗炎效應 | Nature 2005 | Oleocanthal 與 COX-1/COX-2 抑制相關 | 【機制明確｜人體 RCT 有限】 |
-| 氧化壓力 | EFSA 2011 / EU 432/2012 | 20ml/日、≥250mg/kg 多酚、≥5mg 羥基酪醇 | 【最高監管認可】 |
+| 氧化壓力 | EFSA 2011 / EU 432/2012 | 20 克/日、每 20 克油羥基酪醇及衍生物 ≥5mg | 【最高監管認可】 |
 | 血糖調節 | Schwingshackl 統合 2017 | 29 項研究、空腹血糖及 HbA1c 較低趨勢 | 【中強效｜系統性回顧】 |
-| 體重管理 | PREDIMED 子研究 2010 | 3 年追蹤、腰圍增加幅度較小 | 【觀察性支持】 |
+| 體重管理 | PREDIMED 子研究 2010 | 3 年追蹤、體重變化與 adiponectin 基因變異的交互作用（邊緣結果） | 【觀察性支持】 |
 | 認知功能 | PREDIMED-NAVARRA 2013 + JACC 2022 | MMSE 較佳、神經退化死亡率降低 29% | 【中強效｜飲食模式 RCT】 |
-| 癌症發生率（附帶線索） | Psaltopoulou 統合 2011 | 19 項觀察性研究、結直腸癌 OR 0.64／乳腺癌 OR 0.68 | 【初步｜觀察性研究】 |
+| 癌症發生率（附帶線索） | Psaltopoulou 統合 2011 | 19 項觀察性研究、乳腺癌 OR 約 0.64／消化系統癌 OR 約 0.70 | 【初步｜觀察性研究】 |
 | 骨骼代謝（附帶線索） | Fernández-Real 2012 | EVOO 攝取與骨鈣素濃度正相關 | 【探索性｜初步研究】 |
 
 ---
@@ -262,8 +263,8 @@ PREDIMED 研究在西班牙 Navarra 地區的子試驗中，針對 522 名受試
 七大效益的前提是「高品質的橄欖油」，而高品質有明確的數字門檻。
 
 **EFSA 官方認可標準（EU Reg 432/2012）：**
-- 多酚總量：≥250mg/kg（以咖啡酸當量計）
-- 羥基酪醇及衍生物：≥5mg/20ml 日攝取量
+- 法規條件：每日攝取 20 克橄欖油，每 20 克油中羥基酪醇及衍生物合計 ≥5mg
+- 換算參考：≥5mg/20g 約當羥基酪醇衍生物濃度 250 mg/kg——此為反推值，不是法規訂定的總多酚門檻
 
 台灣市售大多數「特級初榨橄欖油」的多酚含量在 50–150mg/kg 之間（本站估計，未經系統抽查），達到 EFSA 標準的比例估計低於 20%（同上）。以下是識別高多酚 EVOO 的實用指標：
 
@@ -277,7 +278,7 @@ PREDIMED 研究在西班牙 Navarra 地區的子試驗中，針對 522 名受試
 
 今晚，切一片剛烤好的全麥麵包，倒一湯匙高多酚 EVOO——多酚含量 ≥300mg/kg 的那種，Koroneiki 或 Coratina 品種尤佳。油液落在麵包時的金綠色光澤，是葉綠素與多酚共存的視覺訊號。含一口進去，感受那股三秒後才浮現的喉頭灼感：你剛剛攝取了 Oleocanthal，那個在《Nature》2005 年研究中被指出與 Ibuprofen 有相似 COX 抑制機制的分子；你剛剛攝取了羥基酪醇，那個唯一獲得歐盟官方認可的 LDL 保護因子。
 
-每日 20ml，這個廚房習慣和 7,447 人的 RCT 數據之間，只差一瓶對的油。
+每日 20 克，這個廚房習慣和 7,447 人的 RCT 數據之間，只差一瓶對的油。
 
 ---
 

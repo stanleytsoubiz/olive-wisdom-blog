@@ -11,9 +11,9 @@ readTime: 8
 sources:
   - "Beauchamp, G.K. et al. (2005). Phytochemistry: Ibuprofen-like activity in extra-virgin olive oil. Nature, 437, 45-46. https://doi.org/10.1038/437045a"
   - "Abuznait, A.H. et al. (2013). Olive-Oil-Derived Oleocanthal Enhances β-Amyloid Clearance as a Potential Neuroprotective Mechanism against Alzheimer's Disease. ACS Chemical Neuroscience, 4(6), 973–982. https://doi.org/10.1021/cn400024q"
-  - "Scotece, M. et al. (2015). Oleocanthal inhibits catabolic and inflammatory mediators in LPS-activated human primary osteoarthritis (OA) chondrocytes. Cellular and Molecular Biology, 61(8), 130–135. https://doi.org/10.14715/cmb/2015.61.8.20"
-  - "Monti, M.C. et al. (2011). New insights on the interaction mechanism of phenolic compounds with the prostaglandin receptor EP1. Chemical Communications, 47(15), 4458–4460. https://doi.org/10.1039/c0cc05316j"
-  - "Parkinson, L. & Keast, R. (2014). Oleocanthal—A Dietary Anti-Inflammatory Agent. Nutrients, 6(1), 340–356. https://doi.org/10.3390/nu6010340"
+  - "Scotece, M. et al. (2018). Oleocanthal Inhibits Catabolic and Inflammatory Mediators in LPS-Activated Human Primary Osteoarthritis (OA) Chondrocytes Through MAPKs/NF-κB Pathways. Cellular Physiology and Biochemistry, 49, 2414–2426. https://doi.org/10.1159/000493840"
+  - "Monti, M.C. et al. (2011). New insights on the interaction mechanism between tau protein and oleocanthal, an extra-virgin olive-oil bioactive component. Food & Function, 2(7), 423–428. https://doi.org/10.1039/C1FO10064E"
+  - "Parkinson, L. & Keast, R. (2014). Oleocanthal, a phenolic derived from virgin olive oil: A review of the beneficial effects on inflammatory disease. International Journal of Molecular Sciences, 15(7), 12323–12334. https://doi.org/10.3390/ijms150712323"
 coverAlt: "橄欖油倒入玻璃碗的特寫，展現高多酚EVOO的天然辣感抗炎分子特性｜知橄生活"
 focusKeyword: "油橄欖醛抗炎"
 faq:
@@ -96,7 +96,7 @@ Oleocanthal 的意義，在此背景下變得格外深刻。它不是一種治�
 | 動物（體內） | Abuznait et al.（2013），C57BL/6 小鼠 | 放射標記 Aβ40 的清除率由 62.0% 上升至 79.9%，Aβ 分解酵素活性也上升 | 受試的是健康小鼠，未量測記憶或認知功能，不能說「改善記憶」 |
 | 人體 | 目前沒有 Oleocanthal 單一成分的認知臨床試驗 | — | 不能宣稱預防或改善阿茲海默症 |
 
-本文其餘引用也都在同一條邊界之內：Scotece et al.（2015）在人類骨關節炎軟骨細胞觀察到發炎介質受抑制，屬細胞層級；Monti et al.（2011）描述的是酚類化合物與前列腺素受體 EP1 的交互作用，屬分子機制層級；Parkinson & Keast（2014）是回顧性整理，不是新的臨床證據。換句話說，目前所有「大腦保護」的說法都停在細胞與動物層級——這正是本篇標題所說的「研究線索」，不是「已證實的功效」。
+本文其餘引用也都在同一條邊界之內：Scotece et al.（2018）在人類骨關節炎軟骨細胞觀察到發炎介質受抑制，屬細胞層級；Monti et al.（2011）描述的是 Oleocanthal 與 tau 蛋白的交互作用，屬分子機制層級；Parkinson & Keast（2014）是回顧性整理，不是新的臨床證據。換句話說，目前所有「大腦保護」的說法都停在細胞與動物層級——這正是本篇標題所說的「研究線索」，不是「已證實的功效」。
 
 ## 如何最大化你餐桌上的 Oleocanthal
 
