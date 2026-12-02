@@ -12,7 +12,7 @@
  */
 
 /** 本頁資料最後查核日期（與 /evidence 更新紀錄同步維護）。 */
-export const EVIDENCE_LAST_CHECKED = '2026-11-30';
+export const EVIDENCE_LAST_CHECKED = '2026-12-02';
 
 /** 查核節奏聲明（blueprint 2.3-3c：把「圖書館有在維護」變成可見事實）。 */
 export const EVIDENCE_CHECK_CADENCE =

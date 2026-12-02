@@ -213,7 +213,7 @@ export default function EvidencePage() {
           <SectionHead
             eyebrow="Accredited Laboratories"
             title="IOC 認可實驗室"
-            intro="IOC 認可為年度制，須具國家認可（通常 ISO/IEC 17025）並通過 IOC 能力測試，採 IOC 建議方法。化學與感官認可分開。現行名單：化學 T.21/Doc. No 13/Rev. 28、感官 T.28/Doc. No 3/Rev. 28，效期 2025-12-01 至 2026-11-30，每年更新。"
+            intro="IOC 認可為年度制，須具國家認可（通常 ISO/IEC 17025）並通過 IOC 能力測試，採 IOC 建議方法。化學與感官認可分開。現行名單：化學 T.21/Doc. No 13/Rev. 29、感官 T.28/Doc. No 3/Rev. 29，效期 2026-12-01 至 2027-11-30，每年更新。"
           />
           <div className="grid sm:grid-cols-2 gap-4">
             <article className="border border-stone-200 p-6">
@@ -241,7 +241,7 @@ export default function EvidencePage() {
             本站實務：向任何實驗室索取報告時，要求（a）報告日期所屬期間的現行 IOC 名單登載與檢驗類型，（b）ISO 17025 認可範圍涵蓋該特定方法。去年的名單不夠。
           </p>
           <p className="text-sm text-stone-500 leading-relaxed font-sans mt-3 border-l-2 border-olive-300 pl-4">
-            時效註記：現行名單（Rev. 28）效期至 2026-11-30。下一年度名單由 IOC 於 11 月會議後發布；新名單一發布，本頁即同步更新。在新名單發布前引用本頁名單時，請留意上述效期。
+            時效註記：現行名單（Rev. 29）效期至 2027-11-30。與 Rev. 28 相比，理化名單登載條目由 116 增至 124：公立進階檢驗（Type A）新增義大利海關總署三處實驗室（羅馬、熱那亞、巴勒莫）與西班牙脂肪研究所（Instituto de la Grasa，塞維亞）；加拿大食品檢驗局（CFIA）則退出公立名單。下一年度名單由 IOC 於 11 月會議後發布；新名單一發布，本頁即同步更新。
           </p>
         </div>
       </section>
@@ -448,7 +448,8 @@ export default function EvidencePage() {
           <h2 className="font-serif text-2xl font-semibold text-stone-900 mb-4">更新紀錄</h2>
           <ul className="text-sm text-stone-600 leading-relaxed font-sans space-y-2">
             <li><strong className="text-stone-800">2026-11-22</strong> — 證據圖書館建立：IOC 貿易標準 Rev. 22（2026-06）、Codex CXS 33（2024 修訂）、EFSA 多酚聲稱、PREDIMED／EPIC／哈佛世代／EUROLIVE／油橄欖苦素研究、TFDA 品名新制草案。</li>
-            <li><strong className="text-stone-800">年度覆核</strong> — IOC 標準與認可實驗室名單每年更新（現行實驗室名單效期至 2026-11-30）；TFDA 新制待二次預告與正式公告後再確認。本頁每年至少覆核一次。</li>
+            <li><strong className="text-stone-800">2026-12-02</strong> — IOC 認可實驗室名單更新至 Rev. 29：理化 T.21/Doc. No 13/Rev. 29、感官 T.28/Doc. No 3/Rev. 29，效期 2026-12-01 至 2027-11-30；理化名單條目 116 → 124，加拿大食品檢驗局退出公立名單，義大利海關總署三處實驗室等新列入。</li>
+            <li><strong className="text-stone-800">年度覆核</strong> — IOC 標準與認可實驗室名單每年更新（現行實驗室名單效期至 2027-11-30）；TFDA 新制待二次預告與正式公告後再確認。本頁每年至少覆核一次。</li>
           </ul>
           <p className="text-xs text-stone-500 leading-relaxed font-sans mt-6">
             免責聲明：本站內容為知識分享，非醫療建議；如有健康問題請諮詢醫師。標準與法規以官方最新公告為準；TFDA 新制目前仍為草案。
