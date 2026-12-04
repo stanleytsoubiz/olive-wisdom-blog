@@ -56,3 +56,75 @@ export async function insertContactMessage(input: ContactMessageInput): Promise<
     .bind(crypto.randomUUID(), input.name, input.email, input.message, now)
     .run();
 }
+
+export interface SubscribeInput {
+  email: string;
+  /** Where the signup came from, e.g. 'footer'. Recorded on the row for a
+   *  new subscriber and in the event metadata on every (re)subscription. */
+  source: string;
+  /** ISO 3166-1 alpha-2 country from the CF-IPCountry header, when known. */
+  ipCountry?: string | null;
+}
+
+export type SubscribeOutcome = 'subscribed' | 'resubscribed' | 'already_active';
+
+export interface SubscribeResult {
+  outcome: SubscribeOutcome;
+  subscriberId: string;
+}
+
+/** Record one event row for a subscriber. Metadata is a JSON string. */
+async function insertSubscriberEvent(
+  db: D1DatabaseBinding,
+  subscriberId: string,
+  eventType: string,
+  metadata: Record<string, unknown>,
+  now: string,
+): Promise<void> {
+  await db
+    .prepare(
+      'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?1, ?2, ?3, ?4, ?5)',
+    )
+    .bind(crypto.randomUUID(), subscriberId, eventType, JSON.stringify(metadata), now)
+    .run();
+}
+
+/**
+ * Idempotent subscription write (closed-loop ring 1: signup -> D1 list).
+ *
+ * - New email: insert an `active` row and a `subscribed` event.
+ * - Existing `active` email: no row change, no event — the caller still
+ *   reports success so the form behaves identically (no list enumeration).
+ * - Existing non-active email (e.g. `unsubscribed`): flip status back to
+ *   `active`, refresh source/updated_at, and record a `resubscribed` event.
+ */
+export async function subscribeEmail(input: SubscribeInput): Promise<SubscribeResult> {
+  const db = await getDB();
+  const now = new Date().toISOString();
+  const existing = await db
+    .prepare('SELECT id, status FROM subscribers WHERE email = ?1')
+    .bind(input.email)
+    .first<{ id: string; status: string | null }>();
+
+  if (existing) {
+    if (existing.status === 'active') {
+      return { outcome: 'already_active', subscriberId: existing.id };
+    }
+    await db
+      .prepare('UPDATE subscribers SET status = ?1, source = ?2, ip_country = COALESCE(?3, ip_country), updated_at = ?4 WHERE id = ?5')
+      .bind('active', input.source, input.ipCountry ?? null, now, existing.id)
+      .run();
+    await insertSubscriberEvent(db, existing.id, 'resubscribed', { source: input.source }, now);
+    return { outcome: 'resubscribed', subscriberId: existing.id };
+  }
+
+  const id = crypto.randomUUID();
+  await db
+    .prepare(
+      'INSERT INTO subscribers (id, email, tags, status, source, ip_country, created_at, updated_at) VALUES (?1, ?2, NULL, ?3, ?4, ?5, ?6, ?6)',
+    )
+    .bind(id, input.email, 'active', input.source, input.ipCountry ?? null, now)
+    .run();
+  await insertSubscriberEvent(db, id, 'subscribed', { source: input.source }, now);
+  return { outcome: 'subscribed', subscriberId: id };
+}
