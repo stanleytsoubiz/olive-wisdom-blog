@@ -3,6 +3,7 @@ import Link from 'next/link';
 import nextDynamic from 'next/dynamic';
 import ScrollHeader from '@/components/ScrollHeader';
 import BottomNav from '@/components/BottomNav';
+import SubscribeForm from '@/components/SubscribeForm';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import { Noto_Serif_TC, Noto_Sans_TC } from 'next/font/google';
 import { CATEGORY_COLUMNS } from '@/lib/categories';
@@ -254,16 +255,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               </ul>
             </div>
 
-            {/* 追蹤 — plain text link to the homepage follow section */}
+            {/* 訂閱入口 — 雙站閉環第一環（訂閱入口 → 名單入庫 D1）。
+                Replaces the old follow column: 社群/LINE 仍在籌備的說明
+                移到表單下方一行保留，不再宣稱已開通。 */}
             <div>
-              <p className="text-white font-semibold text-sm mb-3">追蹤知橄生活</p>
-              <p className="text-xs text-olive-300 mb-4 leading-relaxed">新文章公布在網站上，官方社群與 LINE 正在籌備中，歡迎常回來看看</p>
-              <Link
-                href="/#follow"
-                className="text-sm font-medium text-gold-400 hover:text-gold-300 transition-colors"
-              >
-                追蹤知橄生活 →
-              </Link>
+              <SubscribeForm />
+              <p className="text-[11px] text-olive-400 leading-relaxed mt-4">
+                官方社群與 LINE 正在籌備中，開通後會在網站公布。
+              </p>
             </div>
           </div>
 
