@@ -2,6 +2,7 @@
 title: "橄欖油和酪梨油哪一個比較好？多酚、發煙點與健康證據的完整比較"
 slug: "olive-oil-vs-avocado-oil-complete-comparison"
 date: "2026-04-29"
+updated: "2026-12-01"
 excerpt: "橄欖油跟酪梨油哪一個比較好？先講結論：日常炒菜、涼拌選高多酚特級初榨橄欖油——總多酚遠高於冷壓酪梨油，健康研究證據也多得多；只有超過 200°C 的油炸，才需要精製酪梨油的高發煙點。本文以 IOC、EFSA 與同儕審查文獻完整比較兩種油。"
 category: "science"
 author: "知橄生活研究團隊"

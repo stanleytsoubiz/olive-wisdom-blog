@@ -2,6 +2,7 @@
 title: "橄欖油真的能幫助減肥嗎？油酸、飽足感與代謝的科學解析"
 slug: "olive-oil-weight-loss-science"
 date: "2026-05-05"
+updated: "2026-12-01"
 excerpt: "橄欖油不是減肥食品，但 MUFA 與餐後飽足感荷爾蒙 GLP-1 的反應有關。PREDIMED 數據顯示地中海飲食組體重管理優於低脂組，科學解析背後機制。"
 category: "health"
 coverImage: "/images/covers/olive-oil-weight-loss-science.jpg"

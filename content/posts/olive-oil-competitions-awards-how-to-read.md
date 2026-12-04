@@ -2,6 +2,7 @@
 title: "橄欖油的金牌怎麼來的？比賽、評鑑年鑑與 IOC 的 Mario Solinas 獎，一次看懂"
 slug: "olive-oil-competitions-awards-how-to-read"
 date: "2026-11-23"
+updated: "2026-12-01"
 category: "selection"
 excerpt: "貨架上的金牌貼紙看起來都像同一種保證，背後其實是三種不同制度：IOC 主辦的官方比賽、每年更新的評鑑年鑑、行業媒體主辦的民間競賽。本文拆解三者的規則與層級差異，並說明為什麼獎屬於「特定油季的特定批次」——買油時，要對照的是採收年份。"
 author: "知橄生活研究團隊"

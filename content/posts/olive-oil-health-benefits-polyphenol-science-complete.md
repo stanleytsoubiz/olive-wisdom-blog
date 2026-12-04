@@ -2,6 +2,7 @@
 title: "橄欖油多酚有什麼幫助？PREDIMED 研究告訴你什麼"
 slug: "olive-oil-health-benefits-polyphenol-science-complete"
 date: "2026-05-07"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "science"
 tags:

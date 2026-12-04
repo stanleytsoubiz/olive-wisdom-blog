@@ -2,6 +2,7 @@
 title: "品種決定風味：Picual、Koroneiki、Frantoio，三個主要品種一次認識"
 slug: "olive-oil-varieties-picual-koroneiki-frantoio-guide"
 date: "2026-11-22"
+updated: "2026-12-03"
 category: "heritage"
 excerpt: "同一種橄欖，種在不同地方、不同品種，榨出來的油風味完全不同。就像葡萄品種決定紅酒的風格，橄欖品種決定一瓶油的個性。本文一次認識三個最主要的品種：西班牙 Picual、希臘 Koroneiki、義大利 Frantoio。"
 author: "知橄生活研究團隊"

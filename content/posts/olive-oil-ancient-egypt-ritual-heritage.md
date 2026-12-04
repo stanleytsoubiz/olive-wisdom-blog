@@ -2,6 +2,7 @@
 title: "法老的聖油：橄欖油在古埃及為什麼珍貴？"
 slug: "olive-oil-ancient-egypt-ritual-heritage"
 date: "2026-04-14"
+updated: "2026-12-01"
 category: "heritage"
 excerpt: "從圖坦卡門陵墓中出土的橄欖枝與油膏容器，到《埃伯斯紙草卷》記載的醫療配方——橄欖油在 3,000 多年前的埃及，不只是食物，更是連結生死兩界的神聖媒介。"
 coverImage: "/images/covers/olive-oil-ancient-egypt-ritual-heritage.jpg"

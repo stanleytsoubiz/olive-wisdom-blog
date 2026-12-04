@@ -2,6 +2,7 @@
 title: "送禮送橄欖油怎麼挑？先看四個看得見的品質，再決定預算"
 slug: "olive-oil-gift-guide-how-to-choose"
 date: "2026-11-22"
+updated: "2026-12-01"
 category: "guide"
 excerpt: "一瓶橄欖油當禮物，看起來體面、對方又真的會用——前提是挑對。採收年份、深色瓶、公開 CoA、合適的容量，這四件事比價位重要；再加一張用法小卡，禮物才算送到位。"
 author: "知橄生活研究團隊"

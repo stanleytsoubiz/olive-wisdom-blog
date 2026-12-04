@@ -2,6 +2,7 @@
 title: "橄欖油分類完整指南：特級初榨、初榨、精製、果渣油，IOC 官方標準一次看懂"
 slug: "olive-oil-grades-classification-complete-guide"
 date: "2026-05-01"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "guide"
 tags: ["橄欖油分類", "特級初榨橄欖油", "IOC標準"]

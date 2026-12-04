@@ -2,6 +2,7 @@
 title: "橄欖油護膚：角鯊烯真的是肌膚的仿生防護盾嗎？"
 slug: "squalene-olive-oil-skin-beauty-molecular"
 date: "2026-04-10"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "lifestyle"
 tags: ["角鯊烯", "Squalene", "護膚"]

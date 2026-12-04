@@ -2,7 +2,7 @@
 title: "PREDIMED 研究完整解析：7,447 人試驗如何理解橄欖油與心血管證據"
 slug: "predimed-study-complete-explainer-olive-oil-heart"
 date: "2026-05-01"
-updated: "2026-06-04"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "science"
 tags: ["PREDIMED研究", "地中海飲食", "心血管健康"]

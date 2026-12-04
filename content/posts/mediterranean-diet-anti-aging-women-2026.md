@@ -2,6 +2,7 @@
 title: "地中海飲食與女性抗衰老：科學實證的每日飲食策略"
 slug: "mediterranean-diet-anti-aging-women-2026"
 date: "2026-04-03"
+updated: "2026-12-01"
 category: "lifestyle"
 excerpt: "針對 35-55 歲女性族群，地中海飲食在荷爾蒙平衡、骨質保護、皮膚彈性維持等方面展現出強大的科學實證。了解如何以橄欖油為核心，建立抗衰老飲食策略。"
 coverImage: "/images/covers/mediterranean-diet-anti-aging-women-2026.jpg"

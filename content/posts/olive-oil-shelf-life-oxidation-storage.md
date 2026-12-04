@@ -2,6 +2,7 @@
 title: "橄欖油保存期限多久？未開封 18–24 個月、開封後 2–3 個月——時限與氧化判斷完整指南"
 slug: "olive-oil-shelf-life-oxidation-storage"
 date: "2026-05-01"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "guide"
 tags: ["橄欖油保存", "氧化", "保存期限"]

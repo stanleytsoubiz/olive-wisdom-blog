@@ -2,6 +2,7 @@
 title: "多酚與 SIRT1 研究怎麼看？細胞裡的開關與橄欖油的關係"
 slug: "polyphenols-sirt1-longevity-2026"
 date: "2026-04-09"
+updated: "2026-12-01"
 category: "science"
 excerpt: "研究觀察到，特級初榨橄欖油中的羥基酪醇與細胞裡的 SIRT1 蛋白活性有相關。本文用白話拆解這條路徑：哪些是細胞與動物研究的線索，哪些是人體研究的結果，以及為什麼它還不能寫成長壽保證。"
 coverImage: "/images/covers/polyphenols-sirt1-longevity-2026.jpg"

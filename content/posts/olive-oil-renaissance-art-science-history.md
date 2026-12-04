@@ -2,6 +2,7 @@
 title: "文藝復興的橄欖油：油畫用的不是它，它真正的角色是什麼？"
 slug: "olive-oil-renaissance-art-science-history"
 date: "2026-04-16"
+updated: "2026-12-01"
 category: "heritage"
 excerpt: "文藝復興的油畫用的是亞麻仁油與核桃油——橄欖油不會乾，當不了顏料。那橄欖油在那個時代到底做了什麼？答案是燈油、餐桌、護膚與藥房，還有一個意外的角色：現代脂肪化學的起點。"
 coverImage: "/images/covers/olive-oil-renaissance-art-science-history.jpg"

@@ -2,6 +2,7 @@
 title: "橄欖油可以加熱嗎？可以——發煙點 190–210°C 與氧化穩定性的科學解答"
 slug: "olive-oil-cooking-heat-stability-smoke-point"
 date: "2026-05-01"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "science"
 tags: ["發煙點", "橄欖油加熱", "烹飪油脂科學"]

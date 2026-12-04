@@ -2,7 +2,7 @@
 title: "橄欖油要放冰箱嗎？台灣與濕熱城市的保存判斷"
 slug: "olive-oil-storage-refrigerator-taiwan-guide"
 date: "2026-05-05"
-updated: "2026-06-15"
+updated: "2026-12-01"
 excerpt: "橄欖油通常不需要放冰箱，日常保存重點是陰涼、避光、密封、遠離爐火與熱源。若低溫後變白、混濁或凝固，多半是脂肪酸結晶的物理現象，不代表變質；真正要避免的是反覆冷熱、瓶口凝水、氧氣與開封後久放。"
 category: "guide"
 coverImage: "/images/covers/olive-oil-storage-refrigerator-taiwan-guide.jpg"

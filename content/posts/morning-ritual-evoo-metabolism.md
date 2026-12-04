@@ -2,6 +2,7 @@
 title: "晨飲橄欖油怎麼看：空腹一匙的證據邊界與三分鐘儀式"
 slug: "morning-ritual-evoo-metabolism"
 date: "2026-04-04"
+updated: "2026-12-01"
 category: "science"
 excerpt: "地中海百歲長者的早晨，往往從一小杯特級初榨橄欖油開始。相關研究指向 NRF2 抗氧化通路、膽汁酸分泌與餐前血糖調節等機制——但直接的人體證據有限，晨飲不是代謝開關。本文把宣稱與證據分開說清楚。"
 coverImage: "/images/covers/morning-ritual-evoo-metabolism.jpg"

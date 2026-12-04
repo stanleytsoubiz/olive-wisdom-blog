@@ -2,6 +2,7 @@
 title: "多酚衰減科學：為什麼去年的「金牌油」，今年可能只是普通烹飪油？"
 slug: "polyphenol-decay-science-2026"
 date: "2026-04-30"
+updated: "2026-12-01"
 category: "science"
 excerpt: "不談獲獎光環，我們談分子半衰期。解析特級初榨橄欖油中多酚隨時間衰減的物理過程，教你透過數據計算「真正的健康保鮮期」。"
 coverImage: "/images/covers/polyphenol-decay-science-2026.jpg"

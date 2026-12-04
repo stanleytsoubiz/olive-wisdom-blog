@@ -2,6 +2,7 @@
 title: "橄欖油的辣喉感是什麼？Oleocanthal 與喉頭那道嗆的關係"
 slug: "oleocanthal-pungency-anti-inflammation"
 date: "2026-04-06"
+updated: "2026-12-01"
 category: "science"
 excerpt: "當你吞嚥優質橄欖油時，喉嚨深處那道辛辣感不是品質缺陷，而是一個分子的信號——它的名字叫做油橄欖醛（Oleocanthal）。2005 年《自然》期刊的研究發現，它的抗炎機制與布洛芬有相似之處，但劑量與用途完全不同。"
 coverImage: "/images/covers/oleocanthal-pungency-anti-inflammation.jpg"
