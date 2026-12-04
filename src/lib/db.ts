@@ -128,3 +128,33 @@ export async function subscribeEmail(input: SubscribeInput): Promise<SubscribeRe
   await insertSubscriberEvent(db, id, 'subscribed', { source: input.source }, now);
   return { outcome: 'subscribed', subscriberId: id };
 }
+
+export type UnsubscribeOutcome = 'unsubscribed' | 'already_unsubscribed' | 'not_found';
+
+/**
+ * Unsubscribe write (closed-loop ring 5: email link -> status flip + event).
+ *
+ * The per-subscriber link carries the row's UUID as the bearer token
+ * (https://olive-wisdom.com/api/unsubscribe?id=<uuid>) — unguessable, and
+ * the only capability it grants is unsubscribing that one address.
+ * Idempotent: an already-unsubscribed row reports success without a
+ * duplicate event. Unknown ids change nothing.
+ */
+export async function unsubscribeById(subscriberId: string): Promise<UnsubscribeOutcome> {
+  const db = await getDB();
+  const now = new Date().toISOString();
+  const existing = await db
+    .prepare('SELECT id, status FROM subscribers WHERE id = ?1')
+    .bind(subscriberId)
+    .first<{ id: string; status: string | null }>();
+
+  if (!existing) return 'not_found';
+  if (existing.status === 'unsubscribed') return 'already_unsubscribed';
+
+  await db
+    .prepare('UPDATE subscribers SET status = ?1, updated_at = ?2 WHERE id = ?3')
+    .bind('unsubscribed', now, existing.id)
+    .run();
+  await insertSubscriberEvent(db, existing.id, 'unsubscribed', { via: 'email_link' }, now);
+  return 'unsubscribed';
+}
