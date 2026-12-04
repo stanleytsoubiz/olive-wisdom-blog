@@ -12,3 +12,12 @@ binding = "IMAGES"
 
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://olive-wisdom.com"
+
+# Contact-form + subscriber data, migrated from Supabase to D1 (2026-12-03).
+# TODO: database_id below is a PLACEHOLDER. Replace it with the real id once
+# the "olive-wisdom" D1 database has been created in this Cloudflare account.
+# Do not deploy with the placeholder id — wrangler will fail to bind.
+[[d1_databases]]
+binding = "DB"
+database_name = "olive-wisdom"
+database_id = "00000000-0000-0000-0000-000000000000"

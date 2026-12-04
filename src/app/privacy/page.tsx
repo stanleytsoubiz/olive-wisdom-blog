@@ -41,7 +41,7 @@ export default function PrivacyPage() {
 
         <section>
           <h2 className="font-serif text-xl font-bold text-olive-700 mb-3">3. 資料儲存與安全</h2>
-          <p>透過聯絡表單提供的資料儲存於 Supabase（PostgreSQL 資料庫，位於歐洲地區伺服器），並採用 SSL/TLS 加密傳輸。我們依據 GDPR 及台灣個人資料保護法相關規定處理您的資料。</p>
+          <p>透過聯絡表單提供的資料儲存於 Cloudflare D1 資料庫（由 Cloudflare 全球網路提供服務），並採用 SSL/TLS 加密傳輸。我們依據 GDPR 及台灣個人資料保護法相關規定處理您的資料。</p>
         </section>
 
         <section>
@@ -69,8 +69,7 @@ export default function PrivacyPage() {
           <p>本站整合以下第三方服務，其各自有獨立的隱私政策：</p>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Google Analytics（流量分析）</li>
-            <li>Cloudflare（CDN 與安全防護）</li>
-            <li>Supabase（資料庫服務）</li>
+            <li>Cloudflare（網站託管、CDN、安全防護與資料庫服務）</li>
             <li>Unsplash（圖片授權）</li>
           </ul>
         </section>

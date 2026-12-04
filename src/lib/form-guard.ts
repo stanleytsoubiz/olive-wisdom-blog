@@ -1,23 +1,22 @@
 /**
- * form-guard.ts — lightweight anti-abuse for the public forms.
+ * form-guard.ts — lightweight client-side anti-abuse for the public forms.
  *
- * The site is a static export with no server, so real Turnstile/CAPTCHA
- * verification is impossible here: Turnstile needs a server-side check of
- * the token against Cloudflare, and there is no API route to do it in
- * (that needs the OpenNext/Workers migration). Until then, the honest
- * defences available client-side are:
+ * Since 2026-12-03 the contact form posts to the same-origin /api/contact
+ * route, which re-checks the honeypot and validates every field server-side
+ * before writing to Cloudflare D1 (see src/app/api/contact/route.ts). The
+ * two client-side defences below remain as the first line:
  *
  * 1. Honeypot — a field humans never see and never fill. Bots that
  *    autofill every input reveal themselves. Flagged submissions are
  *    silently "accepted" (fake success, nothing written) so bots can't
- *    tell they were caught.
+ *    tell they were caught. The server applies the same rule.
  * 2. Throttle — one submission per form per 60s per browser, enforced
  *    via localStorage. Stops naive double-submit / replay floods and
  *    shows an honest error to a real user who taps twice.
  *
- * This does NOT stop a determined attacker with the anon key — nothing
- * client-side can. The real fix is server-side validation after the
- * OpenNext migration (Turnstile) and/or Supabase RLS tightening.
+ * A future hardening step is Cloudflare Turnstile, verified server-side in
+ * the API route; it is not required for parity with the old Supabase flow
+ * (whose public anon key let anyone bypass the form entirely).
  */
 
 /** True when the honeypot field was filled — i.e. almost certainly a bot. */
