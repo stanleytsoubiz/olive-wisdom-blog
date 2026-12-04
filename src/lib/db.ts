@@ -17,6 +17,7 @@ interface D1PreparedStatement {
   bind(...values: unknown[]): D1PreparedStatement;
   run(): Promise<{ success: boolean }>;
   first<T = Record<string, unknown>>(): Promise<T | null>;
+  all<T = Record<string, unknown>>(): Promise<{ results: T[] }>;
 }
 
 interface D1DatabaseBinding {
@@ -26,6 +27,9 @@ interface D1DatabaseBinding {
 declare global {
   interface CloudflareEnv {
     DB?: D1DatabaseBinding;
+    /** Resend sending key (Worker secret, set 2026-12-04). Read only via
+     *  getResendApiKey() — never logged, never sent to the client. */
+    RESEND_API_KEY?: string;
   }
 }
 
@@ -127,6 +131,68 @@ export async function subscribeEmail(input: SubscribeInput): Promise<SubscribeRe
     .run();
   await insertSubscriberEvent(db, id, 'subscribed', { source: input.source }, now);
   return { outcome: 'subscribed', subscriberId: id };
+}
+
+export interface SubscriberRow {
+  id: string;
+  email: string;
+  status: string | null;
+  source: string | null;
+}
+
+/** Fetch one subscriber row by id (used by the newsletter test-send guard). */
+export async function getSubscriberById(subscriberId: string): Promise<SubscriberRow | null> {
+  const db = await getDB();
+  return db
+    .prepare('SELECT id, email, status, source FROM subscribers WHERE id = ?1')
+    .bind(subscriberId)
+    .first<SubscriberRow>();
+}
+
+/** The Resend API key from the Worker secret, or null when not configured. */
+export async function getResendApiKey(): Promise<string | null> {
+  const { env } = await getCloudflareContext({ async: true });
+  return env.RESEND_API_KEY ?? null;
+}
+
+export interface TestSendRecord {
+  resendId: string;
+  issue: string;
+  sentAt: string;
+}
+
+/**
+ * The recorded test send of one issue to one subscriber, if any.
+ * Test sends are logged as `test_sent` subscriber events (ring 3 evidence
+ * and the duplicate-send guard) with the Resend message id in metadata.
+ */
+export async function findTestSend(subscriberId: string, issue: string): Promise<TestSendRecord | null> {
+  const db = await getDB();
+  const { results } = await db
+    .prepare(
+      "SELECT metadata, created_at FROM subscriber_events WHERE subscriber_id = ?1 AND event_type = 'test_sent' ORDER BY created_at ASC",
+    )
+    .bind(subscriberId)
+    .all<{ metadata: string | null; created_at: string }>();
+  for (const row of results) {
+    if (!row.metadata) continue;
+    try {
+      const meta = JSON.parse(row.metadata) as { issue?: string; resend_id?: string };
+      if (meta.issue === issue && meta.resend_id) {
+        return { resendId: meta.resend_id, issue: meta.issue, sentAt: row.created_at };
+      }
+    } catch {
+      // Skip malformed metadata rows; a later well-formed row may match.
+    }
+  }
+  return null;
+}
+
+/** Record one completed test send as a `test_sent` subscriber event. */
+export async function recordTestSend(subscriberId: string, issue: string, resendId: string): Promise<void> {
+  const db = await getDB();
+  const now = new Date().toISOString();
+  await insertSubscriberEvent(db, subscriberId, 'test_sent', { issue, resend_id: resendId, provider: 'resend' }, now);
 }
 
 export type UnsubscribeOutcome = 'unsubscribed' | 'already_unsubscribed' | 'not_found';
