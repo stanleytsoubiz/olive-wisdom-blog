@@ -12,3 +12,12 @@ binding = "IMAGES"
 
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://olive-wisdom.com"
+
+# Contact-form + subscriber data, migrated from Supabase to D1 (2026-12-03).
+# Database "olive-wisdom" created 2026-12-04 (region WNAM); schema applied and
+# Supabase data imported + reconciled (subscribers 8, contact_messages 1,
+# subscriber_events 1, article_views 1).
+[[d1_databases]]
+binding = "DB"
+database_name = "olive-wisdom"
+database_id = "5240b0a7-867e-4696-8550-d0f0bad3a9de"

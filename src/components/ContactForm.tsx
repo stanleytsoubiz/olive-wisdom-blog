@@ -3,9 +3,6 @@
 import { useState } from 'react';
 import { isHoneypotFilled, checkThrottle } from '@/lib/form-guard';
 
-const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || '';
-const SUPABASE_ANON = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || '';
-
 export default function ContactForm() {
   const [form, setForm] = useState({ name: '', email: '', message: '' });
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -29,24 +26,21 @@ export default function ContactForm() {
     }
     setStatus('loading');
     try {
-      const res = await fetch(`${SUPABASE_URL}/rest/v1/contact_messages`, {
+      // Same-origin API route; the server validates again and writes to
+      // Cloudflare D1 (see src/app/api/contact/route.ts). The honeypot value
+      // rides along so the server can apply the same fake-success rule.
+      const res = await fetch('/api/contact/', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'apikey': SUPABASE_ANON,
-          'Authorization': `Bearer ${SUPABASE_ANON}`,
-          'Prefer': 'return=minimal',
-        },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           name: form.name.trim(),
           email: form.email.trim().toLowerCase(),
           message: form.message.trim(),
-          submitted_at: new Date().toISOString(),
-          read: false,
+          website,
         }),
       });
 
-      if (res.ok || res.status === 201 || res.status === 204) {
+      if (res.ok) {
         setStatus('success');
         setMsg('感謝您的訊息！我們將在 2 個工作天內回覆您。');
         setForm({ name: '', email: '', message: '' });
