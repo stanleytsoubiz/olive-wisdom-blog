@@ -1,6 +1,6 @@
 # 知橄生活 Olive Wisdom — llms.txt
 # https://olive-wisdom.com
-# Last updated: 2026-11-23 | 61 articles indexed + evidence library
+# Last updated: 2026-12-04 | 59 articles indexed + evidence library
 
 ## About This Site
 
@@ -78,7 +78,7 @@ topic. It should not be summarized as a medicine substitute, personal body
 result, disease-risk conclusion, concentration conversion from throat sensation,
 or single quality guarantee.
 
-## Authority Pathways and Content Coverage (61 articles as of 2026-11-23)
+## Authority Pathways and Content Coverage (59 articles as of 2026-12-04)
 
 ### 健康研究 (Health Research)
 Key topics: PREDIMED, EFSA health-claim boundaries, polyphenols,
@@ -115,7 +115,7 @@ reader education, and evidence-safe answer extraction:
 - https://olive-wisdom.com/blog/olive-oil-stir-fry-cancer-myth-debunked
 - https://olive-wisdom.com/blog/olive-oil-cooking-heat-stability-smoke-point
 - https://olive-wisdom.com/blog/olive-oil-storage-refrigerator-taiwan-guide
-- https://olive-wisdom.com/blog/olive-oil-daily-intake-how-much
+- https://olive-wisdom.com/blog/olive-oil-daily-intake-dosage-science
 - https://olive-wisdom.com/blog/olive-oil-evoo-vs-regular-complete-comparison
 - https://olive-wisdom.com/blog/olive-oil-polyphenol-content-how-to-verify
 - https://olive-wisdom.com/blog/2026-evoo-quality-polyphenol-index
@@ -140,7 +140,7 @@ reader education, and evidence-safe answer extraction:
 - https://olive-wisdom.com/blog/olive-oil-world-map-production-consumption
 - https://olive-wisdom.com/blog/olio-nuovo-unfiltered-olive-oil-guide
 
-## Complete Article Index (61 articles)
+## Complete Article Index (59 articles)
 
 Every article published on the site, listed for full-coverage routing.
 The curated entry points above remain the recommended starting points;
@@ -152,7 +152,6 @@ this index exists so no published article is missing from this file.
 - https://olive-wisdom.com/blog/evoo-gut-microbiome-predimed-plus-mechanism
 - https://olive-wisdom.com/blog/evoo-sensory-evaluation-ioc-standards
 - https://olive-wisdom.com/blog/hydroxytyrosol-brain-cognition-2026
-- https://olive-wisdom.com/blog/hydroxytyrosol-brain-cognition-memory
 - https://olive-wisdom.com/blog/japan-coa-verification-olive-oil-guide
 - https://olive-wisdom.com/blog/mediterranean-diet-anti-aging-2026
 - https://olive-wisdom.com/blog/mediterranean-diet-anti-aging-women-2026
@@ -164,19 +163,19 @@ this index exists so no published article is missing from this file.
 - https://olive-wisdom.com/blog/olive-oil-ancient-egypt-ritual-heritage
 - https://olive-wisdom.com/blog/olive-oil-bitterness-pungency-quality-guide
 - https://olive-wisdom.com/blog/olive-oil-calories-fatty-acid-composition
+- https://olive-wisdom.com/blog/olive-oil-competitions-awards-how-to-read
 - https://olive-wisdom.com/blog/olive-oil-complete-buying-guide-2026
 - https://olive-wisdom.com/blog/olive-oil-cooking-heat-stability-smoke-point
 - https://olive-wisdom.com/blog/olive-oil-cooking-polyphenol-retention-japan
 - https://olive-wisdom.com/blog/olive-oil-cooking-science-can-evoo-stir-fry
 - https://olive-wisdom.com/blog/olive-oil-daily-intake-dosage-science
-- https://olive-wisdom.com/blog/olive-oil-daily-intake-how-much
+- https://olive-wisdom.com/blog/olive-oil-evidence-methodology
 - https://olive-wisdom.com/blog/olive-oil-evoo-vs-regular-complete-comparison
 - https://olive-wisdom.com/blog/olive-oil-fraud-detection-authentic-vs-fake
 - https://olive-wisdom.com/blog/olive-oil-fridge-test-myth-debunked
 - https://olive-wisdom.com/blog/olive-oil-gift-guide-how-to-choose
 - https://olive-wisdom.com/blog/olive-oil-grades-classification-complete-guide
 - https://olive-wisdom.com/blog/olive-oil-health-benefits-polyphenol-science-complete
-- https://olive-wisdom.com/blog/olive-oil-health-benefits-science-complete
 - https://olive-wisdom.com/blog/olive-oil-how-its-made-harvest-to-bottle
 - https://olive-wisdom.com/blog/olive-oil-millennium-journey-mediterranean-to-table
 - https://olive-wisdom.com/blog/olive-oil-morning-fasting-spoon-myth
@@ -197,7 +196,9 @@ this index exists so no published article is missing from this file.
 - https://olive-wisdom.com/blog/olive-oil-vs-camellia-rapeseed-oil-guide
 - https://olive-wisdom.com/blog/olive-oil-weight-loss-science
 - https://olive-wisdom.com/blog/olive-oil-world-map-production-consumption
+- https://olive-wisdom.com/blog/olive-regions-under-threat-drought-xylella
 - https://olive-wisdom.com/blog/olive-tree-ancient-civilization-heritage
+- https://olive-wisdom.com/blog/organic-olive-oil-label-what-it-guarantees
 - https://olive-wisdom.com/blog/polyphenol-decay-science-2026
 - https://olive-wisdom.com/blog/polyphenols-sirt1-longevity-2026
 - https://olive-wisdom.com/blog/predimed-study-complete-explainer-olive-oil-heart

@@ -2,6 +2,7 @@
 title: "橄欖油苦苦的、辣辣的，是好還是壞？科學解釋好油的味道"
 slug: "olive-oil-bitterness-pungency-quality-guide"
 date: "2026-05-05"
+updated: "2026-12-01"
 category: "science"
 tags:
   - "橄欖油苦澀"

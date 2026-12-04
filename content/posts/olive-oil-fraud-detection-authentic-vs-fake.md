@@ -2,6 +2,7 @@
 title: "橄欖油真偽怎麼鑑別？CoA、採收年份與五層防禦"
 slug: "olive-oil-fraud-detection-authentic-vs-fake"
 date: "2026-04-11"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "selection"
 tags: ["橄欖油真偽", "摻假油", "選購防坑"]

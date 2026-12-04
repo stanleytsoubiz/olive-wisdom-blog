@@ -2,6 +2,7 @@
 title: "橄欖油怎麼運遍羅馬帝國？雙耳瓶、港口與泰斯塔喬山的貿易故事"
 slug: "olive-oil-silk-road-trade-history"
 date: "2026-04-15"
+updated: "2026-12-01"
 category: "heritage"
 excerpt: "羅馬帝國用標準化的雙耳陶罐，把西班牙的橄欖油成船運進羅馬，一百多年間堆出一座陶罐山。橄欖油的大宗貿易在地中海世界內部；它往東到印度的旅程真實存在，規模卻小得多。這篇把兩個尺度分開說清楚。"
 coverImage: "/images/covers/olive-oil-silk-road-trade-history.jpg"

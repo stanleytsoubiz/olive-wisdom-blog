@@ -2,6 +2,7 @@
 title: "橄欖油產地巡禮：安達盧西亞、克里特、托斯卡尼三地對照怎麼讀"
 slug: "olive-oil-terroir-tour-andalusia-crete-tuscany"
 date: "2026-11-22"
+updated: "2026-12-03"
 category: "heritage"
 excerpt: "產地巡禮篇：三瓶油並排對照——安達盧西亞、克里特、托斯卡尼的風味地圖、跨產地對照表與品飲線索。風土原理在原理篇講，本篇帶你逐地對照著讀：先認產地認證，再看採收年份。"
 author: "知橄生活研究團隊"

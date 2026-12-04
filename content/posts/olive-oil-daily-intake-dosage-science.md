@@ -2,6 +2,7 @@
 title: "每天吃多少橄欖油？EFSA、PREDIMED 與三個劑量框架"
 slug: "olive-oil-daily-intake-dosage-science"
 date: "2026-05-01"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "health"
 tags: ["橄欖油攝取量", "地中海飲食", "每日劑量"]

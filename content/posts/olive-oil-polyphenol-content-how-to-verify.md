@@ -2,6 +2,7 @@
 title: "橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試"
 slug: "olive-oil-polyphenol-content-how-to-verify"
 date: "2026-04-11"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "selection"
 tags: ["多酚含量", "橄欖油選購", "EFSA認證"]

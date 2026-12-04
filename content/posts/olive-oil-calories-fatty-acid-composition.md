@@ -2,6 +2,7 @@
 title: "橄欖油熱量多少？一湯匙約 119 大卡——脂肪酸組成與每日用量完整計算"
 slug: "olive-oil-calories-fatty-acid-composition"
 date: "2026-05-05"
+updated: "2026-12-01"
 excerpt: "橄欖油熱量一次算清：一湯匙（15ml）約 119 大卡、每 100ml 約 800 大卡，一天用 30–45ml 約 240–360 大卡。熱量與其他植物油相同，差別在油酸（MUFA）與多酚。附用量換算表與每日熱量計算框架，數據源自 USDA 與 IOC。"
 category: "health"
 coverImage: "/images/covers/olive-oil-calories-fatty-acid-composition.jpg"

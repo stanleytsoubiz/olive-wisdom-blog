@@ -2,6 +2,7 @@
 title: "橄欖樹與古代文明：從神話、競技到一棵活了幾千年的老樹"
 slug: "olive-tree-ancient-civilization-heritage"
 date: "2026-04-08"
+updated: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "heritage"
 tags: ["橄欖文明", "地中海歷史", "古希臘"]

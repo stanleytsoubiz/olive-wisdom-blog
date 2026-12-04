@@ -2,6 +2,7 @@
 title: "地中海飲食實踐手冊：都市生活裡，多酚怎麼吃夠？"
 slug: "mediterranean-diet-anti-aging-2026"
 date: "2026-04-29"
+updated: "2026-12-01"
 excerpt: "地中海飲食不僅僅是關於橄欖油。本手冊教你如何在高節奏都市生活中，透過數據化的飲食管理，把研究觀察到與端粒保護相關的飲食模式帶進每天的廚房。"
 category: "lifestyle"
 author: "知橄生活研究團隊"

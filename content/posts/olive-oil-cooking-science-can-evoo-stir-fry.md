@@ -2,6 +2,7 @@
 title: "橄欖油料理全科學：特級初榨到底能不能炒菜？"
 slug: "olive-oil-cooking-science-can-evoo-stir-fry"
 date: "2026-05-04"
+updated: "2026-12-01"
 excerpt: "台灣廚房最常見的問題：特級初榨橄欖油（EVOO）可以炒菜嗎？發煙點會不會太低？本文用 IOC 數據與燃燒化學，給你一個不會被行銷話術混淆的科學答案。"
 category: "lifestyle"
 coverImage: "/images/covers/olive-oil-cooking-science-can-evoo-stir-fry.jpg"

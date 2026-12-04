@@ -2,6 +2,7 @@
 title: "地中海橄欖產區的雙重警訊：乾旱減產與 Xylella 病害，正在改寫產區版圖"
 slug: "olive-regions-under-threat-drought-xylella"
 date: "2026-11-23"
+updated: "2026-12-01"
 category: "heritage"
 excerpt: "西班牙的橄欖油產量曾在一年之間減少約 55%，義大利普利亞的老橄欖樹則因 Xylella 細菌成片枯死。本文用 IOC 最終統計與 EFSA 科學意見，拆解這兩個警訊的數字、成因，以及它們如何一步步改寫地中海的橄欖版圖。"
 author: "知橄生活研究團隊"

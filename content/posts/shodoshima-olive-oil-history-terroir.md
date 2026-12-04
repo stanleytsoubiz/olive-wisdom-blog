@@ -2,6 +2,7 @@
 title: "小豆島橄欖118年：日本唯一成功的風土實驗，究竟有何不同？"
 slug: "shodoshima-olive-oil-history-terroir"
 date: "2026-05-08"
+updated: "2026-12-03"
 category: "heritage"
 excerpt: "1908年，日本政府在三縣同時試驗橄欖栽培，只有小豆島成功。118年後，香川縣橄欖收穫量達 373.7 公噸、佔全日本 84.6%（2022 年香川縣官方統計），島上生產商並在 NYIOOC 國際競賽具名獲獎。深入解析小豆島的風土、品種與品質密碼。"
 coverImage: "/images/covers/shodoshima-olive-oil-history-terroir.jpg"

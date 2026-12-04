@@ -2,6 +2,7 @@
 title: "特級初榨橄欖油和一般橄欖油到底差在哪裡？IOC 標準全解析"
 slug: "olive-oil-evoo-vs-regular-complete-comparison"
 date: "2026-05-05"
+updated: "2026-12-01"
 category: "guide"
 tags: ["特級初榨橄欖油", "橄欖油分級", "IOC標準", "選購指南", "EVOO"]
 excerpt: "EVOO 和一般橄欖油差多少？從 IOC 法定酸度、過氧化值到多酚含量，一篇全解析台灣市場常見標示疑問。"
