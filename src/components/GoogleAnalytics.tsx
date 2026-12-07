@@ -199,6 +199,17 @@ export default function GoogleAnalytics() {
               });
             }
           });
+
+          // ── 6. Page Not Found (404) ───────────────────────────────────
+          // Fired once by NotFoundTracker on the custom 404 page so 404
+          // traffic is measurable in GA4 (batch2, 2026-12-07).
+          document.addEventListener('olive:not-found', function(e) {
+            gtag('event', 'page_not_found', {
+              event_category: 'error',
+              page_path: e.detail && e.detail.page_path ? e.detail.page_path : window.location.pathname,
+              page_location: e.detail && e.detail.page_location ? e.detail.page_location : window.location.href,
+            });
+          });
         `}
       </Script>
     </>
@@ -219,4 +230,14 @@ export function trackSubscribe(source: string) {
 export function trackSearch(query: string) {
   if (typeof window === 'undefined') return;
   document.dispatchEvent(new CustomEvent('olive:search', { detail: { query } }));
+}
+
+// ── Helper: fire page_not_found event (custom 404 page only) ─────────────────
+export function trackPageNotFound() {
+  if (typeof window === 'undefined') return;
+  document.dispatchEvent(
+    new CustomEvent('olive:not-found', {
+      detail: { page_path: window.location.pathname, page_location: window.location.href },
+    })
+  );
 }
