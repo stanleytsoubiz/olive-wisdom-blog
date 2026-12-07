@@ -35,7 +35,7 @@ export default function MethodologyPage() {
           <h2 className="font-serif text-xl font-bold text-olive-700 mb-3">2. 來源層級：誰說的，決定能信幾分</h2>
           <p>本站引用資料時，依以下層級決定權重，文章中的數字與聲稱必須能回溯到第一、二層：</p>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li><strong>第一層——國際標準與監管機構</strong>：國際橄欖理事會（IOC）標準與感官評鑑方法、食品法典委員會（Codex Alimentarius）規格、歐洲食品安全局（EFSA）健康聲稱意見、歐盟法規，以及台灣食品藥物管理署（TFDA）的標示規範。</li>
+            <li><strong>第一層——國際標準與監管機構</strong>：國際橄欖理事會（IOC）標準與感官評鑑方法、食品法典委員會（Codex Alimentarius）規格、歐洲食品安全局（EFSA）健康聲稱意見、歐盟法規，以及台灣食品藥物管理署（TFDA）的標示規範（台灣市場法規，本站涉及台灣標示議題時引用）。</li>
             <li><strong>第二層——同儕審查研究</strong>：發表於學術期刊、經同儕審查的原始研究。引用時標明第一作者、期刊、年份與 DOI 或公開連結。</li>
             <li><strong>第三層——產業資料與媒體報導</strong>：僅作背景脈絡使用；引用時明確標示「引自」，並同時附上可得的原始文獻連結。維基百科不作為最終資料來源。</li>
           </ul>

@@ -185,10 +185,10 @@ export default function AboutPage() {
             <h2 className="font-serif text-3xl font-bold text-olive-800 mb-6">為什麼是知橄生活？</h2>
             <div className="space-y-4 text-gray-600 leading-relaxed">
               <p>
-                橄欖油的世界，充斥著行銷話術與知識斷層。我們的讀者——35 歲以上、重視健康品質、願意深入理解的知性人士——值得更好的資訊環境。
+                橄欖油的世界，充斥著行銷話術與知識斷層。我們的讀者——35 歲以上、分布在台灣、香港、星馬與世界各地，為自己和家人的餐桌把關的華人女性——值得更好的資訊環境。
               </p>
               <p>
-                知橄生活不是另一個「10 個橄欖油好處」的清單部落格。我們是一個知識深潛基地，帶你了解羥基酪醇與 Nrf2 通路這類機制研究能說到哪裡、不能說到哪裡——這種層次的知識。
+                知橄生活不是另一個「10 個橄欖油好處」的清單部落格。我們是一個知識深潛基地，帶你把「油酸不酸、嗆不嗆」這些餐桌上的疑問，一路追到羥基酪醇與 Nrf2 通路這類機制研究能說到哪裡、不能說到哪裡。
               </p>
               <p>
                 每一篇文章，都錨定在可追溯的學術文獻上；每一個健康聲稱，都需要 PREDIMED、哈佛醫學院、EFSA 的研究數據支撐。
@@ -200,7 +200,7 @@ export default function AboutPage() {
             <div className="space-y-5">
               {[
                 { icon: 'flask', title: '科學嚴謹', desc: '每個主張必須可溯源至學術文獻（PREDIMED、哈佛、EFSA、IOC）' },
-                { icon: 'pen', title: '知性優雅', desc: '語言如散文，不像說明書；如導師，不像廣告' },
+                { icon: 'pen', title: '知性優雅', desc: '語言如散文，不像說明書；像懂行的朋友提醒你，不像廣告推銷你' },
                 { icon: 'home', title: '生活美學', desc: '將知識轉化為可實踐的生活儀式感' },
               ].map((item) => (
                 <div key={item.title} className="flex gap-4">
