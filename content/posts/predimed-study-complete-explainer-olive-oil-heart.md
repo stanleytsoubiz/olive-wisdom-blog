@@ -180,6 +180,8 @@ PREDIMED 並未直接把多酚當作單一介入因子來測試。較謹慎的�
 
 **PREDIMED-PLUS**（2013 年啟動）：在 PREDIMED 基礎上加入熱量限制和體力活動干預，追蹤超過 6800 名受試者，目前仍在進行中。
 
+PREDIMED-Plus 近年還長出一條腸道菌的支線：2026 年發表於《Microbiome》的子研究追蹤其中 656 名受試者兩年，比較初榨與一般橄欖油的攝取，與腸道菌相多樣性、認知變化之間的關聯——這正是原始 PREDIMED 沒有量測的面向。這項子研究的設計、數字與證據邊界，我們整理在[橄欖油腸道菌與認知變化的 PREDIMED-Plus 機制解析](/blog/evoo-gut-microbiome-predimed-plus-mechanism)；它的性質是觀察性分析，不能替 PREDIMED 本身加上因果註腳。
+
 **系統性回顧與薈萃分析**：Schwingshackl 等（2014）的薈萃分析納入 32 項前瞻性研究，確認橄欖油攝入量與心血管事件和全因死亡率呈負相關。
 
 **亞洲與全球華人讀者的適用性**：目前尚缺乏直接針對華人族群的大型同等規模 RCT，因此應避免把 PREDIMED 結論簡化成單一食材的保證效果。更合理的應用方式，是把研究放回完整飲食模式中理解：EVOO 作為主要油脂來源，與蔬菜、豆類、魚類、堅果、全穀物和較少精製食品共同作用。關於如何在都市生活中實踐地中海飲食，可參考[女性健康老化與地中海飲食怎麼看？把橄欖油放回長期餐桌](/blog/mediterranean-diet-anti-aging-women-2026)。PREDIMED 研究所涵蓋的健康研究脈絡，則可參考[橄欖油多酚有什麼幫助？PREDIMED 研究告訴你什麼](/blog/olive-oil-health-benefits-polyphenol-science-complete)。
