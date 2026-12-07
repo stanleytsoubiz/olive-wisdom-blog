@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { isHoneypotFilled, checkThrottle } from '@/lib/form-guard';
+import { trackSubscribe } from '@/components/GoogleAnalytics';
 
 /**
  * SubscribeForm — 頁尾訂閱入口（雙站閉環第一環：訂閱入口 → 名單入庫 D1）。
@@ -42,6 +43,10 @@ export default function SubscribeForm() {
         body: JSON.stringify({ email: email.trim().toLowerCase(), source: 'footer', website }),
       });
       if (res.ok) {
+        // GA4 conversion event (generate_lead via the olive:subscribe
+        // listener in GoogleAnalytics.tsx). Only on a real server-confirmed
+        // success — the honeypot fake-success path above must not fire it.
+        trackSubscribe('footer');
         setStatus('success');
         setMsg('已加入訂閱名單，謝謝你。');
         setEmail('');
