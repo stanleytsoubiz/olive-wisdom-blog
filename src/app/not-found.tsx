@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import NotFoundTracker from '@/components/NotFoundTracker';
 
 export const metadata: Metadata = {
   title: '頁面不存在',
@@ -10,6 +11,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-olive-50 px-6">
+      <NotFoundTracker />
       <div className="max-w-lg text-center">
         {/* Icon — brand olive mark as SVG (emoji retired site-wide) */}
         <div className="mb-6 flex justify-center select-none" aria-hidden="true">
