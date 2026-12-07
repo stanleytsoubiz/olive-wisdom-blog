@@ -39,9 +39,15 @@ export default function robots(): MetadataRoute.Robots {
         userAgent: 'anthropic-ai',
         allow: '/',
       },
+      // CCBot allowed (Stanley approved 2026-12-06) to maximise AI corpus
+      // coverage via Common Crawl, consistent with the crawlers above.
+      {
+        userAgent: 'CCBot',
+        allow: '/',
+      },
       // Mass training scrapers — block to protect original research value
       {
-        userAgent: ['CCBot', 'Omgilibot', 'FacebookBot'],
+        userAgent: ['Omgilibot', 'FacebookBot'],
         disallow: '/',
       },
     ],
