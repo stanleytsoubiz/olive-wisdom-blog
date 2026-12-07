@@ -364,7 +364,7 @@ export default function EvidencePage() {
           <SectionHead
             eyebrow="Taiwan TFDA — Draft"
             title="台灣 TFDA 橄欖油品名新制（草案）"
-            intro="衛福部食藥署 2026-06-12 預告《食用橄欖油及橄欖粕油品名及標示規定》草案，60 天意見期至 2026-08-11，共收到 29 則意見，預計二次預告。以下內容仍為草案，最終以正式公告為準；預計施行日期 2027-07-01。"
+            intro="衛福部食藥署 2026-06-12 預告《食用橄欖油及橄欖粕油品名及標示規定》草案，60 天意見期至 2026-08-11。以下內容仍為草案，最終以正式公告為準；預計施行日期 2027-07-01。"
           />
           <div className="bg-amber-50 border border-amber-200 rounded-xl px-5 py-4 mb-6">
             <p className="text-sm text-amber-800 leading-relaxed font-sans">
@@ -449,7 +449,7 @@ export default function EvidencePage() {
           <ul className="text-sm text-stone-600 leading-relaxed font-sans space-y-2">
             <li><strong className="text-stone-800">2026-11-22</strong> — 證據圖書館建立：IOC 貿易標準 Rev. 22（2026-06）、Codex CXS 33（2024 修訂）、EFSA 多酚聲稱、PREDIMED／EPIC／哈佛世代／EUROLIVE／油橄欖苦素研究、TFDA 品名新制草案。</li>
             <li><strong className="text-stone-800">2026-12-02</strong> — IOC 認可實驗室名單更新至 Rev. 29：理化 T.21/Doc. No 13/Rev. 29、感官 T.28/Doc. No 3/Rev. 29，效期 2026-12-01 至 2027-11-30；理化名單條目 116 → 124，加拿大食品檢驗局退出公立名單，義大利海關總署三處實驗室等新列入。</li>
-            <li><strong className="text-stone-800">年度覆核</strong> — IOC 標準與認可實驗室名單每年更新（現行實驗室名單效期至 2027-11-30）；TFDA 新制待二次預告與正式公告後再確認。本頁每年至少覆核一次。</li>
+            <li><strong className="text-stone-800">年度覆核</strong> — IOC 標準與認可實驗室名單每年更新（現行實驗室名單效期至 2027-11-30）；TFDA 新制待正式公告後再確認。本頁每年至少覆核一次。</li>
           </ul>
           <p className="text-xs text-stone-500 leading-relaxed font-sans mt-6">
             免責聲明：本站內容為知識分享，非醫療建議；如有健康問題請諮詢醫師。標準與法規以官方最新公告為準；TFDA 新制目前仍為草案。
