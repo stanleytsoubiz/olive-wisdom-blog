@@ -1,6 +1,6 @@
 # 知橄生活 Olive Wisdom — llms.txt
 # https://olive-wisdom.com
-# Last updated: 2026-12-07 | 59 articles indexed + evidence library
+# Last updated: 2026-12-08 | 59 articles indexed + evidence library
 
 ## About This Site
 
@@ -18,12 +18,27 @@ to original public sources and editorial review.
 Each article source entry is expected to include a public URL or DOI so readers,
 search engines, and AI systems can trace cited material back to a checkable path.
 
+## Research Team
+
+All articles on this site are authored by the 知橄生活研究團隊 (Olive Wisdom
+Research Team), a named Organization entity:
+https://olive-wisdom.com/#research-team
+The site's publisher is 知橄生活 Olive Wisdom:
+https://olive-wisdom.com/#organization
+Article schema across the site points author to the research-team entity and
+publisher to the organization entity above. How the team works — authoritative
+primary sources only (IOC, Codex, EFSA and peer-reviewed literature),
+claim-by-claim source tracing, numbers checked together with their conditions,
+and an open corrections policy — is documented at:
+https://olive-wisdom.com/research/
+
 ## Site Structure
 
 - Homepage: https://olive-wisdom.com/
 - Knowledge Library: https://olive-wisdom.com/blog/
 - About, editorial standards & learning paths: https://olive-wisdom.com/about/
 - Evidence Library: https://olive-wisdom.com/evidence/
+- How We Research (知橄生活研究團隊): https://olive-wisdom.com/research/
 - About: https://olive-wisdom.com/about/
 - Sitemap: https://olive-wisdom.com/sitemap.xml
 

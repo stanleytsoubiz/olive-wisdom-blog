@@ -100,6 +100,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
+              '@id': 'https://olive-wisdom.com/#organization',
               name: '知橄生活 Olive Wisdom',
               alternateName: ['Olive Wisdom', '知橄生活'],
               url: 'https://olive-wisdom.com',
@@ -109,7 +110,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               sameAs: ['https://olive-wisdom.com', 'https://olive-wisdom.com/about'],
               publishingPrinciples: 'https://olive-wisdom.com/about#editorial-standards',
               ethicsPolicy: 'https://olive-wisdom.com/about#editorial-standards',
-              correctionsPolicy: 'https://olive-wisdom.com/about#editorial-standards',
+              correctionsPolicy: 'https://olive-wisdom.com/research',
+              department: { '@id': 'https://olive-wisdom.com/#research-team' },
             }),
           }}
         />
@@ -273,6 +275,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               <div className="flex flex-wrap gap-4 justify-center sm:justify-end">
                 <Link href="/about#editorial-standards" className="hover:text-white transition-colors">編輯標準</Link>
                 <Link href="/methodology" className="hover:text-white transition-colors">實測方法論</Link>
+                <Link href="/research" className="hover:text-white transition-colors">我們如何研究</Link>
                 <Link href="/disclosure" className="hover:text-white transition-colors">揭露政策</Link>
                 <Link href="/sponsorship" className="hover:text-white transition-colors">贊助政策</Link>
                 <Link href="/screening" className="hover:text-white transition-colors">篩選框架</Link>

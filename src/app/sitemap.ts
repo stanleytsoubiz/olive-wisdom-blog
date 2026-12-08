@@ -14,6 +14,7 @@ const STATIC_PAGE_DATES: Record<string, string> = {
   '/terms': '2026-11-22',
   '/contact': '2026-06-04',
   '/methodology': '2026-11-26',
+  '/research': '2026-12-08',
   '/disclosure': '2026-11-26',
   '/sponsorship': '2026-11-26',
   '/screening': '2026-11-26',
@@ -91,6 +92,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     {
       url: canonicalUrl('/methodology'),
       lastModified: new Date(STATIC_PAGE_DATES['/methodology']),
+      changeFrequency: 'monthly',
+      priority: 0.6,
+    },
+    {
+      url: canonicalUrl('/research'),
+      lastModified: new Date(STATIC_PAGE_DATES['/research']),
       changeFrequency: 'monthly',
       priority: 0.6,
     },
