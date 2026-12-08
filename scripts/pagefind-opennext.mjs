@@ -30,11 +30,47 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.join(__dirname, '..');
 
-// Expected indexed pages = number of articles (61 as of 2026-11-23).
+// Expected indexed pages = number of articles (59 as of 2026-12-07).
 // This is a build guard, not a magic number: keep it in sync with the
 // article count. `scripts/build-posts-data.mjs` prints the count on
 // every build — if it changes, update this number in the same commit.
 const EXPECTED_PAGES = 59;
+
+// llms.txt guard (AEO standard T2, 2026-12-08): public/llms.txt is the
+// single source of truth and its "Complete Article Index" must cover
+// exactly the published articles in content/posts — no missing article,
+// no unpublished draft. A new/removed article must update llms.txt in
+// the SAME PR (same discipline as EXPECTED_PAGES above); otherwise the
+// build fails here instead of silently drifting from the live index.
+function checkLlms() {
+  const postsDir = path.join(projectRoot, 'content', 'posts');
+  const postSlugs = fs
+    .readdirSync(postsDir)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => f.replace(/\.md$/, ''))
+    .sort();
+  const llmsPath = path.join(projectRoot, 'public', 'llms.txt');
+  if (!fs.existsSync(llmsPath)) fail(`llms.txt not found: ${llmsPath}`);
+  const llms = fs.readFileSync(llmsPath, 'utf8');
+  const idx = llms.indexOf('## Complete Article Index');
+  if (idx === -1) fail('public/llms.txt has no "## Complete Article Index" section');
+  const section = llms.slice(idx);
+  const llmsSlugs = [
+    ...new Set(
+      [...section.matchAll(/olive-wisdom\.com\/blog\/([a-z0-9-]+)\//g)].map((m) => m[1]),
+    ),
+  ].sort();
+  const missing = postSlugs.filter((s) => !llmsSlugs.includes(s));
+  const extra = llmsSlugs.filter((s) => !postSlugs.includes(s));
+  if (missing.length || extra.length) {
+    fail(
+      `llms.txt Complete Article Index out of sync with content/posts — ` +
+        `missing: [${missing.join(', ')}], not published: [${extra.join(', ')}]. ` +
+        'Update public/llms.txt in the same PR as the article change.',
+    );
+  }
+  console.log(`[pagefind-opennext] ✓ llms.txt index covers all ${postSlugs.length} articles`);
+}
 
 const appDir = path.join(projectRoot, '.next', 'server', 'app');
 const outDir = path.join(projectRoot, '.open-next', 'assets', 'pagefind');
@@ -58,6 +94,7 @@ function collectHtmlFiles(dir, base = dir) {
 }
 
 function main() {
+  checkLlms();
   if (!fs.existsSync(appDir)) {
     fail(`prerendered app directory not found: ${appDir} — run the Next.js build first.`);
   }
