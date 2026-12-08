@@ -8,6 +8,7 @@ import { formatPostDate } from '@/lib/format';
 import PodcastHomeSection from '@/components/PodcastHomeSection';
 import SearchBar from '@/components/SearchBar';
 import { EVIDENCE_LAST_CHECKED } from '@/lib/evidence';
+import { researchTeamEntity, publisherEntity, ORGANIZATION_ID } from '@/lib/entity';
 import type { Metadata } from 'next';
 
 export const dynamic = 'force-static';
@@ -90,13 +91,14 @@ export default async function HomePage() {
         name: '知橄生活 Olive Wisdom', url: 'https://olive-wisdom.com/blog',
         description: '橄欖油科學、地中海美學、健康飲食智慧的深度知識庫',
         inLanguage: 'zh-TW',
-        author: { '@type': 'Organization', name: '知橄生活研究團隊', url: 'https://olive-wisdom.com/about' },
-        publisher: { '@type': 'Organization', name: '知橄生活 Olive Wisdom', url: 'https://olive-wisdom.com' },
+        author: researchTeamEntity,
+        publisher: publisherEntity,
         blogPost: latestPosts.map((p) => ({
           '@type': 'BlogPosting', headline: p.title, description: p.excerpt,
           url: `https://olive-wisdom.com/blog/${p.slug}`, datePublished: p.date,
           image: p.coverImage, inLanguage: 'zh-TW', keywords: (p.tags || []).join(', '),
-          author: { '@type': 'Organization', name: p.author || '知橄生活研究團隊' },
+          author: { '@id': researchTeamEntity['@id'] },
+          publisher: { '@id': ORGANIZATION_ID },
         })),
       }) }} />
       {/* ItemList Schema — AI-extractable article index */}

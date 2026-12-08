@@ -128,6 +128,7 @@ export default function AboutPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': ['Organization', 'NewsMediaOrganization'],
+            '@id': 'https://olive-wisdom.com/#organization',
             name: '知橄生活 Olive Wisdom',
             alternateName: ['Olive Wisdom', 'Olive Wisdom Blog', '知橄生活'],
             url: 'https://olive-wisdom.com',

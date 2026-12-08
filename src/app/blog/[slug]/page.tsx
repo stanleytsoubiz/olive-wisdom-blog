@@ -17,6 +17,7 @@ import PodcastSlot from '@/components/PodcastSlot';
 import PodcastTimestamps from '@/components/PodcastTimestamps';
 import { getEpisode } from '@/lib/podcast';
 import { getCoverStyle, getCoverSeriesLabel, getCoverSourceLabel } from '@/lib/covers';
+import { researchTeamEntity, publisherEntity } from '@/lib/entity';
 
 // Perf (2026-11-26 tranche): the two interaction-only widgets on the
 // article page are code-split out of the initial bundle. Both still
@@ -349,17 +350,8 @@ export default async function BlogPostPage({ params }: Props) {
             },
             datePublished: post.date,
             dateModified: post.updated || post.date,
-            author: {
-              '@type': 'Organization',
-              name: post.author || '知橄生活研究團隊',
-              url: 'https://olive-wisdom.com/about',
-            },
-            publisher: {
-              '@type': 'Organization',
-              name: '知橄生活 Olive Wisdom',
-              url: 'https://olive-wisdom.com',
-              logo: { '@type': 'ImageObject', url: 'https://olive-wisdom.com/icon-512.png' },
-            },
+            author: researchTeamEntity,
+            publisher: publisherEntity,
             url: `https://olive-wisdom.com/blog/${slug}`,
             mainEntityOfPage: { '@type': 'WebPage', '@id': `https://olive-wisdom.com/blog/${slug}` },
             inLanguage: 'zh-TW',
