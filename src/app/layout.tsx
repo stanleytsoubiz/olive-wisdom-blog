@@ -5,7 +5,7 @@ import ScrollHeader from '@/components/ScrollHeader';
 import BottomNav from '@/components/BottomNav';
 import SubscribeForm from '@/components/SubscribeForm';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
-import { Noto_Serif_TC, Noto_Sans_TC } from 'next/font/google';
+import localFont from 'next/font/local';
 import { CATEGORY_COLUMNS } from '@/lib/categories';
 import './globals.css';
 
@@ -15,18 +15,35 @@ import './globals.css';
 // off the critical path on every page.
 const MobileMenu = nextDynamic(() => import('@/components/MobileMenu'));
 
-const notoSerifTC = Noto_Serif_TC({
-  subsets: ['latin'],
-  weight: ['400', '600', '700'],
+// Self-hosted subsets (2026-12-09, CWV fix): next/font/google emitted two
+// ~309 KB @font-face stylesheets (325 unicode-range slices per family) that
+// blocked first paint on every page. These local subsets are built from the
+// full variable fonts, subset to the characters the site actually renders
+// (see scripts/check-font-coverage.py; regenerate when coverage warns).
+// preload is off on purpose: the woff2 files must not compete with the
+// hero image / CSS on the critical path; display:swap paints text first.
+const notoSerifTC = localFont({
+  src: [
+    { path: '../assets/fonts/noto-serif-400.woff2', weight: '400', style: 'normal' },
+    { path: '../assets/fonts/noto-serif-600.woff2', weight: '600', style: 'normal' },
+    { path: '../assets/fonts/noto-serif-700.woff2', weight: '700', style: 'normal' },
+  ],
   variable: '--font-serif',
   display: 'swap',
+  preload: false,
+  fallback: ['Songti TC', 'PMingLiU', 'serif'],
 });
 
-const notoSansTC = Noto_Sans_TC({
-  subsets: ['latin'],
-  weight: ['400', '500', '700'],
+const notoSansTC = localFont({
+  src: [
+    { path: '../assets/fonts/noto-sans-400.woff2', weight: '400', style: 'normal' },
+    { path: '../assets/fonts/noto-sans-500.woff2', weight: '500', style: 'normal' },
+    { path: '../assets/fonts/noto-sans-700.woff2', weight: '700', style: 'normal' },
+  ],
   variable: '--font-sans',
   display: 'swap',
+  preload: false,
+  fallback: ['PingFang TC', 'Microsoft JhengHei', 'sans-serif'],
 });
 
 export const metadata: Metadata = {
