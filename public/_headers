@@ -59,4 +59,7 @@
 
 /
   Cache-Control: no-cache, no-store, must-revalidate
-  Link: </hero-grove.webp>; rel=preload; as=image; type="image/webp"
+  # Hero preload is emitted in-page (responsive AVIF srcset, fetchpriority=high).
+  # The former Link preload of the raw /hero-grove.webp master was removed
+  # 2026-12-09: it fetched a 133 KB file the page never displays (the hero
+  # renders from tuned static variants), competing with the real LCP image.

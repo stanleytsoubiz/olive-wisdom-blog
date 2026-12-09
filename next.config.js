@@ -75,6 +75,10 @@ const nextConfig = {
       { protocol: 'https', hostname: 'bnotescoffee.com' },
     ],
     formats: ['image/avif', 'image/webp'],
+    // Note (verified live 2026-12-09): Next 16 coerces any `quality` prop not
+    // in `images.qualities` (default [75]) to 75 — a quality={90} hero was
+    // silently served at q75. Set `qualities` explicitly before relying on
+    // a non-75 quality anywhere.
     minimumCacheTTL: 86400,
     // Wave 1: Next's default deviceSizes run to 3840, so the hero and
     // covers were requested at w=3840 regardless of display size.
