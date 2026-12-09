@@ -312,7 +312,6 @@ export default async function HomePage() {
                       alt={featuredPost.title} fill
                       className="object-cover group-hover:scale-[1.03] transition-transform duration-700 ease-out"
                       sizes="(max-width: 768px) 100vw, 55vw"
-                      priority
                     />
                   </div>
                   {/* Text panel — no border box, use left separator line on md+ */}
