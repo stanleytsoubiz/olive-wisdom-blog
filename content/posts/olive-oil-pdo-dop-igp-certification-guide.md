@@ -3,6 +3,7 @@ title: "PDO、DOP、IGP：超市貨架上那三個縮寫，保護的是產地，
 slug: "olive-oil-pdo-dop-igp-certification-guide"
 date: "2026-05-04"
 updated: "2026-12-01"
+lastChecked: "2026-12-01"
 excerpt: "歐盟地理認證保護的是橄欖油的來源真實性，不是多酚含量。一瓶 PDO 橄欖油可以多酚極低，一瓶無任何認證的小農油可以多酚極高——這個差異，攸關你每天的健康投資是否落空。"
 category: "selection"
 author: "知橄生活研究團隊"

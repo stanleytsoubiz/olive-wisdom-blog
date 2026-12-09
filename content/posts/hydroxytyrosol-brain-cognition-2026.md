@@ -3,6 +3,7 @@ title: "羥基酪醇與腦健康研究怎麼看？先分清細胞研究與人體
 slug: "hydroxytyrosol-brain-cognition-2026"
 date: "2026-04-28"
 updated: "2026-12-01"
+lastChecked: "2026-12-01"
 excerpt: "深入探討特級初榨橄欖油中的核心成分——羥基酪醇 (Hydroxytyrosol)，及其在神經科學研究中對記憶力與認知健康的保護作用。"
 category: "science"
 coverImage: "/images/covers/hydroxytyrosol-brain-cognition-2026.jpg"

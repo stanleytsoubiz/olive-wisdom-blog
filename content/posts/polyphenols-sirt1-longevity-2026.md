@@ -2,7 +2,8 @@
 title: "多酚與 SIRT1 研究怎麼看？細胞裡的開關與橄欖油的關係"
 slug: "polyphenols-sirt1-longevity-2026"
 date: "2026-04-09"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 category: "science"
 excerpt: "研究觀察到，特級初榨橄欖油中的羥基酪醇與細胞裡的 SIRT1 蛋白活性有相關。本文用白話拆解這條路徑：哪些是細胞與動物研究的線索，哪些是人體研究的結果，以及為什麼它還不能寫成長壽保證。"
 coverImage: "/images/covers/polyphenols-sirt1-longevity-2026.jpg"
@@ -82,7 +83,7 @@ SIRT1（Sirtuin 1）是一種 NAD+ 依賴性的去乙醯化酶（Deacetylase，�
 
 2013 年發表於《新英格蘭醫學期刊》（NEJM）的 PREDIMED 研究，追蹤 7,447 名心血管高風險者長達 4.8 年。地中海飲食＋EVOO 補充組與心血管事件較低風險約 **30%** 有相關（整體飲食模式的結果，非單一油品效果）——這個數字在 2013 年震撼了全球醫學界，也是後續所有「橄欖油與長壽」研究的引用起點。
 
-關於 PREDIMED 的完整設計、數據與 2018 年因隨機分組瑕疵而修正再發表的歷程，可參考[PREDIMED 研究完整解析](/blog/predimed-study-complete-explainer-olive-oil-heart)。
+關於 PREDIMED 的完整設計、數據與 2018 年因隨機分組瑕疵而修正再發表的歷程，可參考[PREDIMED 研究完整解析](/blog/predimed-study-complete-explainer-olive-oil-heart)。把橄欖油放回整體飲食模式的日常實踐方式，見[地中海飲食實踐手冊](/blog/mediterranean-diet-anti-aging-2026/)。
 
 ## 如何選擇真正含有「對話分子」的油
 

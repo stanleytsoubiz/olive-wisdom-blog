@@ -3,6 +3,7 @@ title: "橄欖油的風土密碼：為什麼西班牙、希臘與義大利的同
 slug: "olive-oil-terroir-spain-greece-italy"
 date: "2026-04-07"
 updated: "2026-12-03"
+lastChecked: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "heritage"
 tags: ["產地風土", "Terroir", "西班牙橄欖油"]

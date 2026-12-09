@@ -2,7 +2,8 @@
 title: "橄欖油炒菜會致癌嗎？把油煙、反覆加熱與日常火候分開看"
 slug: "olive-oil-stir-fry-cancer-myth-debunked"
 date: "2026-05-05"
-updated: "2026-06-04"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 excerpt: "橄欖油炒菜會不會致癌，不能只用一張發煙點表或一句轉傳訊息回答。真正需要分開看的，是日常中火料理、高溫油煙、反覆加熱、通風條件與油品劣化。"
 category: "lifestyle"
 coverImage: "/images/covers/olive-oil-stir-fry-cancer-myth-debunked.jpg"
@@ -151,6 +152,8 @@ Casal 等人的深炸研究提醒，反覆加熱會讓品質指標逐步變差�
 若想把保存、炒菜、用量與 CoA 放在同一套學習路徑中，可回到[學習路徑](/about#learning-paths)的料理生活與品質判斷路徑。這樣讀，會比單獨記一張發煙點表更接近日常廚房的真實判斷。
 
 ---
+
+### 本文引用的研究與資料來源
 
 **參考文獻**
 

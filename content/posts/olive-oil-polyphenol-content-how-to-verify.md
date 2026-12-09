@@ -2,7 +2,8 @@
 title: "橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試"
 slug: "olive-oil-polyphenol-content-how-to-verify"
 date: "2026-04-11"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-09"
 author: "知橄生活研究團隊"
 category: "selection"
 tags: ["多酚含量", "橄欖油選購", "EFSA認證"]
@@ -33,7 +34,7 @@ qc_gate:
   auditor: PGM
 ---
 
-先給你一句話答案：**沒有 CoA 也能判斷——看品種、看採收年份、看苦辣味；有 CoA 先看羥基酪醇及其衍生物含量，對照 EFSA 健康聲稱條件（每天 20 克油、羥基酪醇及其衍生物合計 ≥5 mg；250 mg/kg 是衍生物的約當濃度，不是總多酚 TPC 門檻）。數字沒有檢測方法與日期背書，就只是文案。**
+先給你一句話答案：**沒有 CoA 也能判斷——看品種、看採收年份、看苦辣味。有 CoA 先看羥基酪醇及其衍生物含量，對照 EFSA 健康聲稱條件（每天 20 克油、羥基酪醇及其衍生物合計 ≥5 mg；250 mg/kg 是衍生物的約當濃度，不是總多酚 TPC 門檻）。數字沒有檢測方法與日期背書，就只是文案。**
 
 讀者 N 上週站在台北 City Super 進口食品區，手機傳來一張照片：兩瓶並排在貨架上的義大利 EVOO，左邊 NT$420、瓶身標示「Premium Cold Pressed Extra Virgin」，右邊 NT$1,180、瓶頸貼著一張小卡寫著「TPC: 487 mg/kg, Hydroxytyrosol: 23 mg/kg」。「兩瓶差快三倍，瓶身上的字看起來都很高級——我怎麼知道哪瓶是真的？」她問。
 

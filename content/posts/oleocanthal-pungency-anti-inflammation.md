@@ -2,7 +2,8 @@
 title: "橄欖油的辣喉感是什麼？Oleocanthal 與喉頭那道嗆的關係"
 slug: "oleocanthal-pungency-anti-inflammation"
 date: "2026-04-06"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 category: "science"
 excerpt: "當你吞嚥優質橄欖油時，喉嚨深處那道辛辣感不是品質缺陷，而是一個分子的信號——它的名字叫做油橄欖醛（Oleocanthal）。2005 年《自然》期刊的研究發現，它的抗炎機制與布洛芬有相似之處，但劑量與用途完全不同。"
 coverImage: "/images/covers/oleocanthal-pungency-anti-inflammation.jpg"
@@ -29,7 +30,7 @@ draft: false
 
 ---
 
-## 快速答案
+## 快速答案：辣喉感與 Oleocanthal 的重點
 
 | 問題 | 答案 |
 |---|---|
@@ -114,7 +115,7 @@ Oleocanthal 的作用路徑與布洛芬幾乎相同，但由於它來自食物�
 - 冷盤淋油（上桌前澆淋）
 - 低溫拌炒（140°C 以下）
 
-### 搭配增效
+### 搭配槲皮素食物一起吃
 橄欖油多酚與富含槲皮素（Quercetin）的食物（如洋蔥、蘋果）一起吃，是地中海飲食常見的搭配。
 
 **如果只記得一件事：每日空腹那一茶匙的嗆感是否仍然清晰，比任何標籤文字更能即時反映這瓶油的 Oleocanthal 現況——它是你自己的感官 CoA。**

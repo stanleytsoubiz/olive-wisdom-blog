@@ -2,7 +2,8 @@
 title: "橄欖油多酚有什麼幫助？PREDIMED 研究告訴你什麼"
 slug: "olive-oil-health-benefits-polyphenol-science-complete"
 date: "2026-05-07"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "science"
 tags:
@@ -96,7 +97,7 @@ PREDIMED（Prevención con Dieta Mediterránea）是一項在西班牙執行、�
 
 重要背景：PREDIMED 原始 2013 版論文因部分研究中心隨機化程序問題於 2018 年撤回並重新分析，重分析後心血管保護的方向性結論獲得維持，但效果量略有調整。科學界對其核心發現的信度評估仍為正面。
 
-### 機制線索
+### 心血管效益背後的機制線索
 
 研究觀察到橄欖油多酚與以下心血管指標有相關：
 - LDL 氧化指標降低（羥基酪醇機制，獲 EFSA 官方認可）
@@ -132,7 +133,7 @@ PREDIMED（Prevención con Dieta Mediterránea）是一項在西班牙執行、�
 
 研究觀察到 Oleocanthal 在體外實驗中與 COX-1 及 COX-2（前列腺素合成酶，人體炎症信號的關鍵酵素）抑制有相關，其抑制機制與 Ibuprofen 在結構層面有相似性（Beauchamp et al., Nature 2005，https://doi.org/10.1038/437045a）。
 
-### 量化視角
+### Oleocanthal 含量的量化推算
 
 高品質特級初榨橄欖油中 Oleocanthal 含量，文獻整理約為 50–200 mg/kg（概略範圍），視品種（Koroneiki、Picual、Coratina 通常含量較高）、採收時機（青熟期偏高）及儲存條件而異。每日攝取 50ml 高多酚 EVOO，粗略推算約可攝取 5–10mg Oleocanthal（推算值，非實測）——遠低於消炎藥劑量，但研究認為長期累積效應可能具有慢性炎症調節意義。關於多酚含量如何隨時間衰減，以及如何在日常使用中最大程度保留 Oleocanthal，可參考[多酚衰減科學](/blog/polyphenol-decay-science-2026)。
 
@@ -221,7 +222,7 @@ PREDIMED 研究在西班牙 Navarra 地區的子試驗中，針對 522 名受試
 
 前述 JACC 2022 研究（90,000+ 人、28 年）觀察到，每日橄欖油攝取 ≥7g 與神經退化性疾病死亡率降低 29% 有相關——這是目前橄欖油認知健康研究中，樣本量最大的觀察性數據之一。
 
-### 機制推測
+### 認知效益背後的機制推測
 
 研究觀察到橄欖油多酚與以下神經相關指標有相關：
 - 血腦屏障完整性指標（Hydroxytyrosol 的小分子穿透特性）

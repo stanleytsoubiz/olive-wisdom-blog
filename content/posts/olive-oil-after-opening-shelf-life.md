@@ -2,6 +2,8 @@
 title: "橄欖油開封後可以放多久？避免氧化的黃金保存法則"
 slug: "olive-oil-after-opening-shelf-life"
 date: "2026-05-05"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 excerpt: "橄欖油開封後可以放多久？先講結論：本站建議 2–3 個月內用完（炎熱氣候約 2 個月）；放常溫可以，但要陰涼避光、遠離爐台。本文以儲存研究說明氧化如何發生、容量怎麼選，並教你用氣味與喉頭嗆感判斷油是否已經氧化。"
 category: "guide"
 coverImage: "/images/covers/olive-oil-after-opening-shelf-life.jpg"
@@ -54,7 +56,7 @@ draft: false
 
 ---
 
-## 快速答案
+## 快速答案：開封後 2–3 個月內用完
 
 | 問題 | 答案 |
 |---|---|

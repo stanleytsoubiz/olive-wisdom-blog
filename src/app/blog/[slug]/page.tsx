@@ -488,6 +488,17 @@ export default async function BlogPostPage({ params }: Props) {
                 <span>更新於 {formatPostDate(post.updated, true)}</span>
               </>
             )}
+            {/* B1 最後查核標記 (canon 附錄 A / 根基 S6 配套): the date is the
+                article's real fact-check record (full-site audit day or the
+                completion date of its latest fact correction). Articles
+                without a check record carry no lastChecked and show no
+                marker — never backfilled with today's date. */}
+            {post.lastChecked && (
+              <>
+                <span className="text-stone-300">|</span>
+                <span>最後查核：{formatPostDate(post.lastChecked, true)}</span>
+              </>
+            )}
             {(post.category === 'science' || post.category === 'health') && (
               <span className="inline-flex items-center gap-1 text-[11px] bg-olive-50 text-olive-700 px-2.5 py-1 rounded-full font-medium border border-olive-200">
                 Olive Dr. 科學審閱

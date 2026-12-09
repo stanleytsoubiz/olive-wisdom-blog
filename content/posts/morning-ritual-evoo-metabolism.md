@@ -2,7 +2,8 @@
 title: "晨飲橄欖油怎麼看：空腹一匙的證據邊界與三分鐘儀式"
 slug: "morning-ritual-evoo-metabolism"
 date: "2026-04-04"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 category: "science"
 excerpt: "地中海百歲長者的早晨，往往從一小杯特級初榨橄欖油開始。相關研究指向 NRF2 抗氧化通路、膽汁酸分泌與餐前血糖調節等機制——但直接的人體證據有限，晨飲不是代謝開關。本文把宣稱與證據分開說清楚。"
 coverImage: "/images/covers/morning-ritual-evoo-metabolism.jpg"
@@ -39,7 +40,7 @@ draft: false
 
 ---
 
-## 快速答案
+## 快速答案：晨飲的證據與起始劑量
 
 | 問題 | 答案 |
 |---|---|
@@ -86,11 +87,11 @@ NRF2（Nuclear Factor Erythroid 2-Related Factor 2）是細胞抗氧化防禦系
 
 ## 三分鐘晨間儀式指南
 
-### 必備條件
+### 必備條件：高多酚特級初榨橄欖油
 
 你需要的，就是一瓶**高多酚特級初榨橄欖油**，多酚含量 ≥250mg/kg，採收後 18 個月內（瓶身標示生產年份）。
 
-### 執行步驟
+### 執行步驟：三分鐘晨間儀式流程
 
 **步驟一（30秒）：醒來後靜候 10 分鐘**
 讓身體自然甦醒，不要立刻飲用。起床後先喝 200ml 溫水，讓胃黏膜輕度潤濕。
@@ -119,7 +120,7 @@ NRF2（Nuclear Factor Erythroid 2-Related Factor 2）是細胞抗氧化防禦系
 
 ---
 
-## 注意事項
+## 注意事項：哪些人先諮詢醫師
 
 以下族群請在嘗試前諮詢醫師：
 
