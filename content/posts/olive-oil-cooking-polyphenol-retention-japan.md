@@ -2,7 +2,8 @@
 title: "橄欖油炒菜，多酚還剩多少？從日本家庭廚房看加熱後的保留率"
 slug: "olive-oil-cooking-polyphenol-retention-japan"
 date: "2026-05-06"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-09"
 category: "lifestyle"
 excerpt: "170°C 家用快炒後，橄欖油總多酚約剩 25%；120°C 約剩 60%（Lozano-Castellón et al. 2020）。決定流失的是溫度，不是時間——選高多酚的油出發、控制溫度，炒完殘留的多酚依然可觀。"
 coverImage: "/images/covers/olive-oil-cooking-polyphenol-retention-japan-v2.jpg"
@@ -39,7 +40,7 @@ draft: false
 
 # 橄欖油炒菜，多酚還剩多少？從日本家庭廚房看加熱後的保留率
 
-**一句話答案：橄欖油炒菜後多酚不會歸零——120°C 家用快炒約保留 60% 總多酚、170°C 約保留 25%（Lozano-Castellón et al. 2020）；決定流失幅度的是溫度，不是多炒幾分鐘。**
+**一句話答案：橄欖油炒菜後多酚不會歸零。120°C 家用快炒約保留 60% 總多酚、170°C 約保留 25%（Lozano-Castellón et al. 2020）；決定流失幅度的是溫度，不是多炒幾分鐘。**
 
 ## 橄欖油炒菜，多酚還剩多少？先看結論
 

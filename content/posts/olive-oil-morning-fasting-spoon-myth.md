@@ -3,6 +3,7 @@ title: "早上空腹喝一匙橄欖油，真的比較好嗎？先算熱量，再
 slug: "olive-oil-morning-fasting-spoon-myth"
 date: "2026-11-22"
 updated: "2026-12-09"
+lastChecked: "2026-12-01"
 category: "guide"
 excerpt: "TikTok 上「早上空腹喝一匙橄欖油」的影片越傳越廣，連名人都在喝。沒有證據說空腹喝比隨餐吃更好；重點不是什麼時候喝，是每天吃多少、吃的是不是新鮮的好油。"
 author: "知橄生活研究團隊"

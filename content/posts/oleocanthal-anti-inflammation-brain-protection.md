@@ -2,7 +2,8 @@
 title: "Oleocanthal 與大腦研究怎麼看？喉頭的嗆感與神經保護線索"
 slug: "oleocanthal-anti-inflammation-brain-protection"
 date: "2026-04-05"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "science"
 tags: ["油橄欖醛", "Oleocanthal", "抗炎"]
@@ -32,7 +33,7 @@ draft: false
 
 ---
 
-## 快速答案
+## 快速答案：Oleocanthal 與大腦研究的重點
 
 | 問題 | 答案 |
 |---|---|

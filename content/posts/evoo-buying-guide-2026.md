@@ -3,6 +3,7 @@ title: "2026 特級初榨橄欖油選購完全指南：從 IOC 標準到台灣�
 slug: "evoo-buying-guide-2026"
 date: "2026-05-06"
 updated: "2026-12-01"
+lastChecked: "2026-12-01"
 excerpt: "用 IOC 標準選橄欖油，從酸值、PDO認證、採收年份到CoA文件，完整教你看懂油瓶標籤，避開台灣市場常見陷阱。"
 coverImage: "/images/covers/evoo-buying-guide-2026.jpg"
 category: "selection"

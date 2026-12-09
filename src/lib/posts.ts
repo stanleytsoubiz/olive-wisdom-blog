@@ -20,6 +20,7 @@ export interface PostFrontmatter {
   slug: string;
   date: string;
   updated?: string;
+  lastChecked?: string;
   category: string;
   excerpt: string;
   coverImage: string;

@@ -2,7 +2,8 @@
 title: "橄欖油料理全科學：特級初榨到底能不能炒菜？"
 slug: "olive-oil-cooking-science-can-evoo-stir-fry"
 date: "2026-05-04"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-09"
 excerpt: "台灣廚房最常見的問題：特級初榨橄欖油（EVOO）可以炒菜嗎？發煙點會不會太低？本文用 IOC 數據與燃燒化學，給你一個不會被行銷話術混淆的科學答案。"
 category: "lifestyle"
 coverImage: "/images/covers/olive-oil-cooking-science-can-evoo-stir-fry.jpg"
@@ -37,7 +38,7 @@ draft: false
 
 答案比你想像的更有科學層次——不是非黑即白。
 
-先給你一句話答案：**日常中火炒菜（160–190°C）可以直接用 EVOO——發煙點夠用，多酚的抗氧化保護反而讓它比許多高發煙點精製油更穩定；超過 200°C 的大火爆炒或長時間油炸，改用精製橄欖油，別浪費高多酚 EVOO。**
+先給你一句話答案：**日常中火炒菜（160–190°C）可以直接用 EVOO。發煙點夠用，多酚的抗氧化保護反而讓它比許多高發煙點精製油更穩定；超過 200°C 的大火爆炒或長時間油炸，改用精製橄欖油，別浪費高多酚 EVOO。**
 
 ## 快速答案：特級初榨橄欖油能不能炒菜？
 

@@ -2,7 +2,8 @@
 title: "橄欖油苦苦的、辣辣的，是好還是壞？科學解釋好油的味道"
 slug: "olive-oil-bitterness-pungency-quality-guide"
 date: "2026-05-05"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-01"
 category: "science"
 tags:
   - "橄欖油苦澀"
@@ -92,7 +93,7 @@ qc_gate:
 
 Oleocanthal 的濃度在不同橄欖油之間差異顯著。Cicerale 等人的研究進一步確認，Oleocanthal 在口腔引發的刺激感強度，與其在體外實驗中展現的抗炎活性呈劑量依賴關係——感官訊號越強，代表生物活性越高（Cicerale et al., 2010，DOI: 10.3390/ijms11020458）。
 
-一個感官訊號，直接對應一個生物活性標記。這是橄欖油的苦辣感不能忽視的原因。
+一個感官訊號，直接對應一個生物活性標記。這是橄欖油的苦辣感不能忽視的原因。辣喉感本身是什麼，另見[橄欖油的辣喉感是什麼](/blog/oleocanthal-pungency-anti-inflammation/)。
 
 ---
 

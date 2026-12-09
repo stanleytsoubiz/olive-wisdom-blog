@@ -3,6 +3,7 @@ title: "IOC 感官評鑑全解析：果香、苦味、辣感，鼻尖三秒鐘�
 slug: "evoo-sensory-evaluation-ioc-standards"
 date: "2026-04-29"
 updated: "2026-12-01"
+lastChecked: "2026-12-01"
 author: "知橄生活研究團隊"
 category: "selection"
 tags: ["IOC感官評鑑", "特級初榨", "品油技術"]

@@ -2,7 +2,8 @@
 title: "2026 橄欖油品質指數：多酚分級怎麼看？四個等級與 CoA 判讀"
 slug: "2026-evoo-quality-polyphenol-index"
 date: "2026-04-27"
-updated: "2026-12-01"
+updated: "2026-12-09"
+lastChecked: "2026-12-09"
 category: "science"
 excerpt: "不談口感，我們談數據。解析 2026 年新產季歐盟與 IOC 標準下的高多酚橄欖油趨勢，教你讀懂鑑定報告中的羥基酪醇 (Hydroxytyrosol) 數值。"
 coverImage: "/images/covers/2026-evoo-quality-polyphenol-index.jpg"
@@ -29,11 +30,11 @@ faq:
 draft: false
 ---
 
+先給你一句話答案：**「特級初榨」只看酸值與感官，不看多酚。想買高多酚油，看 CoA 上的羥基酪醇衍生物與 TPC 數字與採收日期——EFSA 聲稱條件是每 20 g 油含羥基酪醇及其衍生物 ≥5 mg（換算約 250 mg/kg，量的是衍生物、不是總酚）[EFSA 聲稱條件](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF)，數字沒有 CoA 背書就只是文案。**
+
 讀者 K 上週傳來一張照片：兩瓶並排在台北信義區某高級超市的義大利 EVOO，左邊那瓶 NT$480、標籤印著「特級初榨．冷壓．高品質」，右邊那瓶 NT$1,380、瓶頸貼著一張小卡寫「TPC: 542 mg/kg, Hydroxytyrosol: 28 mg/kg, Harvest: 2025/10」。「差快三倍價錢，差別到底在哪？」她問。
 
 倒一茶匙左邊那瓶在白瓷小碟上——金黃色油液在碟底攤平成圓，鼻子湊近只有淡淡的油脂味，含一口入嘴，順順滑下，喉頭沒有任何反應。再倒一茶匙右邊那瓶——金綠色油液在碟底凝住一瞬，青草氣與朝鮮薊的微苦從碟緣升起，含一口入嘴，三秒後喉頭後段那股微微的灼熱浮現，緊接著鼻腔上方一道辛辣感往外撲。
-
-先給你一句話答案：**「特級初榨」只看酸值與感官，不看多酚。想買高多酚油，看 CoA 上的羥基酪醇衍生物與 TPC 數字與採收日期——EFSA 聲稱條件是每 20 g 油含羥基酪醇及其衍生物 ≥5 mg（換算約 250 mg/kg，量的是衍生物、不是總酚）[EFSA 聲稱條件](https://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2012:136:0001:0040:en:PDF)，數字沒有 CoA 背書就只是文案。**
 
 那道辛辣，就是答案。它不是品牌話術，它是 542 mg/kg 多酚分子在你口腔黏膜上的真實對話——而 IOC 法定的「特級初榨」標準，從來不要求這道對話必須發生。
 
