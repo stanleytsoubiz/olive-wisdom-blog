@@ -2,7 +2,7 @@
 title: "台灣 2027-07-01 起，橄欖油品名怎麼看？6 個法定品名一次看懂"
 slug: "tfda-olive-oil-labelling-reform-2027-guide"
 date: "2026-11-22"
-updated: "2026-12-01"
+updated: "2026-12-09"
 category: "guide"
 excerpt: "台灣 2027 年 7 月 1 日起，橄欖油將有 6 個法定品名，粕油不能再叫橄欖油。本文一次講清楚這 6 個名字的意思、酸值上限、對你買油的三個影響，以及現在還是草案、哪些事還沒定。"
 author: "知橄生活研究團隊"
@@ -112,7 +112,7 @@ coverAlt: "放大鏡旁的空白標籤橄欖油瓶"
 
 換句話說，台灣新制不是發明一套新標準，而是把國際通用的名字寫進本地法規。這對你有一個實際好處：你在任何地方買油，判斷方法都一樣。先看品名，再看酸值與 CoA 檢驗報告。
 
-CoA（Certificate of Analysis，品質分析報告）是針對特定批次的油，由第三方實驗室出具的化學檢測報告，像油的成績單。完整讀法見本站〈橄欖油 CoA 怎麼看？用五個數字判斷一瓶油的真實品質〉。
+CoA（Certificate of Analysis，品質分析報告）是針對特定批次的油，由第三方實驗室出具的化學檢測報告，像油的成績單。完整讀法見本站[橄欖油 CoA 完整判讀指南](/blog/coa-complete-reading-guide-olive-oil)。
 
 ---
 
@@ -137,7 +137,7 @@ CoA（Certificate of Analysis，品質分析報告）是針對特定批次的油
 3. **看瓶子與產地。** 深色瓶或鐵罐擋光；產地要寫「種在哪、榨在哪」，不只是「裝在哪」。
 4. **找 CoA。** 掃瓶身 QR Code 或上品牌官網找批次號碼，確認報告對得上你手上的批次，數字落在標準內。
 
-完整的真偽檢查方法，見本站[橄欖油真偽鑑別](/blog/olive-oil-fraud-detection-authentic-vs-fake)。
+六個品名背後的等級定義與化學門檻，見[橄欖油等級分類完整指南](/blog/olive-oil-grades-classification-complete-guide)。完整的真偽檢查方法，見本站[橄欖油真偽鑑別](/blog/olive-oil-fraud-detection-authentic-vs-fake)。
 
 ---
 

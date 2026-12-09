@@ -558,7 +558,7 @@ export default async function BlogPostPage({ params }: Props) {
         {post.faq && post.faq.length > 0 && (
           <div className="mt-12 pt-8 border-t border-olive-100">
             <h2 className="text-xl font-bold text-olive-800 mb-6 tracking-tight">
-              常見問題
+              常見問題與解答
             </h2>
             <div className="space-y-3">
               {post.faq.map((item, i) => (
@@ -587,7 +587,7 @@ export default async function BlogPostPage({ params }: Props) {
         {post.sources && post.sources.length > 0 && (
           <div className="mt-12 pt-8 border-t border-olive-100">
             <h3 className="text-sm font-sans font-semibold text-stone-500 tracking-[0.2em] uppercase mb-4">
-              參考文獻
+              參考文獻與出處
             </h3>
             <ol className="space-y-2">
               {post.sources.map((src, i) => (
@@ -606,7 +606,7 @@ export default async function BlogPostPage({ params }: Props) {
         {post.updated && post.updated !== post.date && (
           <div className="mt-12 pt-8 border-t border-olive-100">
             <h3 className="text-sm font-sans font-semibold text-stone-500 tracking-[0.2em] uppercase mb-4">
-              修訂紀錄
+              本文修訂紀錄
             </h3>
             <ul className="text-sm text-stone-500 font-sans space-y-1">
               <li>

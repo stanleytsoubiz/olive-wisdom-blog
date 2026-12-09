@@ -2,7 +2,7 @@
 title: "橄欖油 CoA 怎麼看？用五個數字判斷一瓶油的真實品質"
 slug: "coa-complete-reading-guide-olive-oil"
 date: "2026-05-07"
-updated: "2026-12-01"
+updated: "2026-12-09"
 category: "science"
 excerpt: "一份 CoA 報告，能把橄欖油的品質宣稱轉成可查核數字。這篇文章用酸值、過氧化值、K232/K270、多酚與批次日期，教你讀懂一瓶油的真實品質邊界。"
 coverImage: "/images/covers/coa-complete-reading-guide-olive-oil.jpg"
@@ -74,6 +74,8 @@ CoA 的價值不在於把每個數字都拿來排高低，而是把行銷說法�
 | K232 / K270 | 看深層氧化痕跡 | 是否接近 IOC 上限 | 異常時再追查來源與製程 |
 | 多酚 TPC / Biophenols | 看感官、活性與研究條件線索 | 數值、方法、日期 | 不可單獨等同健康結果 |
 | 批次與日期 | 看報告是否對得上 | 批次、採收、分析日期 | 舊報告不能代表新批次 |
+
+### 依使用情境判讀：先看哪個數字
 
 不同讀者不必用同一種深度閱讀 CoA。把它當成一張決策地圖，會比把每個數字拿來排高低更實用：
 
@@ -249,7 +251,7 @@ CoA 是你讀懂紙上語言的工具。手心的溫度，是最終的感官驗�
 
 本文依據國際橄欖油官方標準、歐盟公開法規、同儕審查文獻與可查核資料整理。知橄生活的編輯目標，是用透明來源與清楚判斷框架，協助讀者理解橄欖油品質，而不是用個人意見或單一市場話術替代證據。
 
-## 來源
+## 資料來源與查核基準
 
 1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/
 
