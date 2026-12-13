@@ -13,7 +13,7 @@ readTime: 12
 tags: ["CoA", "特級初榨", "品質驗證", "選購指南", "酸值", "多酚"]
 sources:
   - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
-  - "Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. Journal of Chromatography A, 881, 131–148."
+  - "Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor constituents in vegetable oils. Journal of Chromatography A, 881, 131–148."
   - "Bendini, A. et al. (2007). Molecules, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679"
   - "European Commission Regulation (EU) No 1348/2013. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R1348"
   - "Boskou, D. (Ed.) (2006). Olive Oil: Chemistry and Technology, 2nd ed. AOCS Press."
@@ -206,7 +206,7 @@ CoA 上一定會有一組批次號碼（Lot Number 或 Batch Number）。打開�
 
 **步驟三：確認分析日期的合理性**
 
-CoA 的分析日期通常應在採收後三個月內。地中海橄欖油的主要採收期是每年十月至十二月。如果你在 2026 年五月收到一份分析日期為 2024 年九月的報告，這份報告描述的已經是兩年前的油，與你手上這瓶的實際品質可能毫無關聯。
+本站建議：CoA 的分析日期通常以採收後三個月內為準。地中海橄欖油的主要採收期是每年十月至十二月。如果你在 2026 年五月收到一份分析日期為 2024 年九月的報告，這份報告描述的已經是兩年前的油，與你手上這瓶的實際品質可能毫無關聯。
 
 如果你想更系統地了解這套驗證邏輯如何在實際市場中運作，[日本橄欖油 CoA 怎麼看？從小豆島、批次到透明度學習](/blog/japan-coa-verification-olive-oil-guide)提供了一個亞洲同儕市場的參照，重點是學習如何把採收、批次、CoA、保存與感官放在同一條透明度鏈上。這套「先驗證、再採信」的順序，來自我們公開的證據分級方法：哪些主張算證據、哪些只能當線索，完整說明見[我們如何判讀橄欖油的證據](/blog/olive-oil-evidence-methodology)。
 
@@ -256,7 +256,7 @@ CoA 是你讀懂紙上語言的工具。手心的溫度，是最終的感官驗�
 
 1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/
 
-2. Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor and trace components in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148.（原稿所附 DOI 經 Crossref 與 doi.org 複核無法解析，已移除；書目依期刊卷期與頁碼核對。）
+2. Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor constituents in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148.（原稿所附 DOI 經 Crossref 與 doi.org 複核無法解析，已移除；書目依期刊卷期與頁碼核對。）
 
 3. Bendini, A., Cerretani, L., Carrasco-Pancorbo, A., Gómez-Caravaca, A. M., Segura-Carretero, A., Fernández-Gutiérrez, A., & Lercker, G. (2007). Phenolic molecules in virgin olive oils: a survey of their sensory properties, health effects, antioxidant activity and analytical methods. *Molecules*, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679
 
