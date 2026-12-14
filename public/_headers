@@ -38,6 +38,11 @@
 /*.webp
   Cache-Control: public, max-age=31536000, immutable
 
+# AVIF 靜態 variant（hero 預產圖等）比照其他圖片格式 immutable；
+# 2026-12-14 補：此前未涵蓋 .avif，live 實測為 max-age=0, must-revalidate
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+
 /*.png
   Cache-Control: public, max-age=31536000, immutable
 
