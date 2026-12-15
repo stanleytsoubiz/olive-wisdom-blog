@@ -24,6 +24,10 @@
  *      frontmatter on every build) and public/data/images.json (TRACKED —
  *      scripts/build.mjs backs it up before this step and restores it after
  *      the build, so the working tree is never left dirty).
+ *   4. Generates responsive cover variants (<name>-640/-828/-1152 in
+ *      WebP + AVIF) from the JPG masters for the article page's static
+ *      <picture> srcset — see the variant block in main() below
+ *      (added 2026-12-14, cover LCP wave).
  *
  * The 7 newest articles use remote Unsplash covers (no local file) and are
  * untouched. Unreferenced JPGs on disk are reported and left alone — never
@@ -122,6 +126,48 @@ async function main() {
     converted += 1;
     console.log(`[optimize-covers] ${name}: ${Math.round(srcStat.size / 1024)} KB -> ${Math.round(info.size / 1024)} KB webp`);
   }
+
+  // ── Responsive variants for the article-page cover <picture> ──────
+  // The article template renders the cover as a static <picture> with
+  // srcset (the homepage-hero pattern), because the static-export build
+  // has no image optimiser and next/image there emits a single-size
+  // <img>. Widths track the article cover container (max-w-6xl =
+  // 1152px): 640 / 828 / 1152, in WebP (site convention q82) and AVIF
+  // (q65). Generated from the committed JPG masters (1408w), build-time
+  // only, with the same incremental rule as the twins above: a variant
+  // newer than its JPG master is skipped. The 1200w .webp twin stays
+  // the <img> fallback src and the card/OG source — unchanged.
+  const VARIANT_WIDTHS = [640, 828, 1152];
+  const AVIF_QUALITY = 65;
+  let variantsMade = 0;
+  let variantsSkipped = 0;
+  let variantBytes = 0;
+  for (const name of [...refs].sort()) {
+    const src = path.join(coversDir, name);
+    const base = name.slice(0, -4);
+    const srcStat = fs.statSync(src);
+    for (const w of VARIANT_WIDTHS) {
+      for (const fmt of ['webp', 'avif']) {
+        const dst = path.join(coversDir, `${base}-${w}.${fmt}`);
+        if (fs.existsSync(dst) && fs.statSync(dst).mtimeMs >= srcStat.mtimeMs) {
+          variantsSkipped += 1;
+          variantBytes += fs.statSync(dst).size;
+          continue;
+        }
+        const pipeline = sharp(src).resize({ width: w, withoutEnlargement: true });
+        const info = fmt === 'webp'
+          ? await pipeline.webp({ quality: QUALITY }).toFile(dst)
+          : await pipeline.avif({ quality: AVIF_QUALITY }).toFile(dst);
+        variantsMade += 1;
+        variantBytes += info.size;
+      }
+    }
+  }
+  console.log(
+    `[optimize-covers] variants: ${variantsMade} generated, ${variantsSkipped} up to date ` +
+    `(${refs.size} covers × ${VARIANT_WIDTHS.length} widths × webp+avif; ` +
+    `${(variantBytes / 1024 / 1024).toFixed(2)} MB total on disk)`,
+  );
 
   const rewrittenPosts = rewriteJpgToWebp(postsJsonPath);
   const rewrittenImages = rewriteJpgToWebp(imagesJsonPath);

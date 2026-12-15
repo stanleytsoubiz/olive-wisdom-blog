@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import Image from 'next/image';
 import { Suspense } from 'react';
 import { getAllPosts } from '@/lib/posts';
 import { getImages, getHeroImage } from '@/lib/images';
@@ -67,11 +66,25 @@ export default async function BlogPage() {
       }) }} />
       {/* Header — Kinfolk editorial masthead */}
       <section className="relative h-64 md:h-80 overflow-hidden">
-        <Image
-          src={blogHero.url}
-          alt={blogHero.alt || '知橄生活知識庫 — 橄欖油科學與地中海美學'}
-          fill className="object-cover object-center" priority unoptimized
-        />
+        {/* Hero renders from pre-generated local variants (public/blog-hero-*.avif|webp),
+            same pattern as the homepage hero: images.json hero.blog.url pointed at a
+            remote 2752×1536 PNG master (7.3 MB, served unoptimized — the /blog LCP).
+            The master is now self-hosted as /blog-hero.webp (1920w) and this <picture>
+            serves 828/1280/1920 AVIF+WebP variants; alt still comes from images.json.
+            If hero.blog.url is ever changed in images.json, regenerate these variants
+            to match — the homepage hero carries the same coupling. */}
+        <link rel="preload" as="image" type="image/avif" fetchPriority="high"
+          imageSrcSet="/blog-hero-828.avif 828w, /blog-hero-1280.avif 1280w, /blog-hero-1920.avif 1920w"
+          imageSizes="100vw" />
+        <picture>
+          <source type="image/avif"
+            srcSet="/blog-hero-828.avif 828w, /blog-hero-1280.avif 1280w, /blog-hero-1920.avif 1920w"
+            sizes="100vw" />
+          <img src="/blog-hero-1920.webp" alt={blogHero.alt || '知橄生活知識庫 — 橄欖油科學與地中海美學'}
+            fetchPriority="high" loading="eager" decoding="async"
+            srcSet="/blog-hero-828.webp 828w, /blog-hero-1280.webp 1280w, /blog-hero-1920.webp 1920w"
+            sizes="100vw" className="absolute inset-0 h-full w-full object-cover object-center" />
+        </picture>
         {/* Bottom-up gradient only — same pattern as homepage hero */}
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-black/10" />
         {/* Top decorative line */}
