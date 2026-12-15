@@ -3,7 +3,6 @@ import Link from 'next/link';
 import nextDynamic from 'next/dynamic';
 import ScrollHeader from '@/components/ScrollHeader';
 import BottomNav from '@/components/BottomNav';
-import SubscribeForm from '@/components/SubscribeForm';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
 import localFont from 'next/font/local';
 import { CATEGORY_COLUMNS } from '@/lib/categories';
@@ -274,11 +273,17 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               </ul>
             </div>
 
-            {/* 訂閱入口 — 雙站閉環第一環（訂閱入口 → 名單入庫 D1）。
-                Replaces the old follow column: 社群/LINE 仍在籌備的說明
-                移到表單下方一行保留，不再宣稱已開通。 */}
+            {/* 訂閱入口 — 2026-12-15 暫停下架：原表單送出即直入 active、
+                無 DOI 與 Turnstile 前置防禦，不符藍圖 G1 定版架構
+                （防禦前置五層）。待 G1 整套建成並驗證後才重啟；
+                查證與處置紀錄見 goals/olive-wisdom-com/hidden_files/
+                訂閱表單鏈路查證-2026-12-15.md。後端 /api/subscribe
+                同步停收（503），名單資料全數保留不刪。 */}
             <div>
-              <SubscribeForm />
+              <p className="text-white font-semibold text-sm mb-3">訂閱知橄判讀信</p>
+              <p className="text-xs text-olive-300 leading-relaxed">
+                電子報正在籌備中，正式開放訂閱後會在網站公布。
+              </p>
               <p className="text-[11px] text-olive-400 leading-relaxed mt-4">
                 官方社群與 LINE 正在籌備中，開通後會在網站公布。
               </p>

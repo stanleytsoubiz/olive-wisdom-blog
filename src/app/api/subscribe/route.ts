@@ -22,7 +22,21 @@ const EMAIL_MAX = 254;
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const ALLOWED_SOURCES = new Set(['footer', 'article', 'test']);
 
+/**
+ * PAUSED 2026-12-15 — signups closed. The live form wrote straight to
+ * `active` with no DOI and no Turnstile-first defence, which does not meet
+ * the blueprint G1 standard (five-layer defence). The footer form is
+ * removed and this endpoint refuses all posts (503, nothing written) until
+ * the capture layer is rebuilt to G1 and verified end to end. Existing
+ * subscriber rows are untouched. Restart = remove the flag below.
+ * Record: goals/olive-wisdom-com/hidden_files/訂閱表單鏈路查證-2026-12-15.md
+ */
+const SUBSCRIBE_PAUSED = true;
+
 export async function POST(request: Request) {
+  if (SUBSCRIBE_PAUSED) {
+    return NextResponse.json({ error: 'unavailable' }, { status: 503 });
+  }
   let body: unknown;
   try {
     body = await request.json();
