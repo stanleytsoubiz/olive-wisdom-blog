@@ -30,11 +30,11 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const projectRoot = path.join(__dirname, '..');
 
-// Expected indexed pages = number of articles (59 as of 2026-12-07).
+// Expected indexed pages = number of articles (62 as of 2026-12-15).
 // This is a build guard, not a magic number: keep it in sync with the
 // article count. `scripts/build-posts-data.mjs` prints the count on
 // every build — if it changes, update this number in the same commit.
-const EXPECTED_PAGES = 59;
+const EXPECTED_PAGES = 62;
 
 // llms.txt guard (AEO standard T2, 2026-12-08): public/llms.txt is the
 // single source of truth and its "Complete Article Index" must cover
