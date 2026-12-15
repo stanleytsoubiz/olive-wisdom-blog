@@ -500,6 +500,30 @@
       "source": "google_imagen4",
       "generated_at": "2026-11-25",
       "quality_score": 9
+    },
+    "evoo-blood-sugar-diabetes-predimed-guide": {
+      "url": "/images/covers/evoo-blood-sugar-diabetes-predimed-guide.jpg",
+      "alt": "橄欖油壺旁的全穀麵包、番茄與葉菜地中海早餐",
+      "source": "google_imagen4",
+      "generated_at": "2026-12-15",
+      "quality_score": 9,
+      "prompt": "glass cruet of golden olive oil beside Mediterranean breakfast plate with whole-grain bread, tomatoes and leafy greens, morning window light"
+    },
+    "olive-oil-vs-coconut-oil-complete-comparison": {
+      "url": "/images/covers/olive-oil-vs-coconut-oil-complete-comparison.jpg",
+      "alt": "剖半的椰子、橄欖油瓶與新鮮橄欖枝並置",
+      "source": "google_imagen4",
+      "generated_at": "2026-12-15",
+      "quality_score": 9,
+      "prompt": "halved coconut, dark glass bottle of olive oil and fresh green olive branch side by side on light stone, bright daylight"
+    },
+    "olive-leaf-extract-hydroxytyrosol-supplements-guide": {
+      "url": "/images/covers/olive-leaf-extract-hydroxytyrosol-supplements-guide.jpg",
+      "alt": "橄欖葉、無標籤的琥珀色滴管瓶與素色膠囊",
+      "source": "google_imagen4",
+      "generated_at": "2026-12-15",
+      "quality_score": 9,
+      "prompt": "olive leaves, unlabelled amber dropper bottle and plain capsules on linen, olive oil bottle blurred in background, soft daylight"
     }
   },
   "fallback": {

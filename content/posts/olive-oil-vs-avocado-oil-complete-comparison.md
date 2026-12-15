@@ -236,6 +236,8 @@ draft: false
 
 明天早上炒青菜時，倒一湯匙看一眼。讓那股喉嚨後段的灼熱感告訴你，這瓶油的多酚還在工作。
 
+另一種常被拿來和橄欖油比較的熱門油是椰子油——它的飽和脂肪占比與 LDL 試驗證據，方向和酪梨油完全不同，見[橄欖油 vs 椰子油完整比較](/blog/olive-oil-vs-coconut-oil-complete-comparison)。
+
 橄欖油七大健康功效的完整科學文獻，可參考[橄欖油多酚有什麼幫助？PREDIMED 研究告訴你什麼](/blog/olive-oil-health-benefits-polyphenol-science-complete)。選購具有多酚驗證的優質 EVOO，可參考[橄欖油選購完全指南 2026：從超市到莊園油，五步驟自己判斷](/blog/olive-oil-complete-buying-guide-2026)。
 
 ---
