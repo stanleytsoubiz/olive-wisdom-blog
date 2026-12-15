@@ -1,6 +1,6 @@
 # 知橄生活 Olive Wisdom — llms.txt
 # https://olive-wisdom.com
-# Last updated: 2026-12-08 | 59 articles indexed + evidence library
+# Last updated: 2026-12-15 | 62 articles indexed + evidence library
 
 ## About This Site
 
