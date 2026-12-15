@@ -287,6 +287,26 @@ export default async function BlogPostPage({ params }: Props) {
   const coverStyle = getCoverStyle(post.category);
   const coverSeriesLabel = getCoverSeriesLabel(post.category);
   const coverSourceLabel = getCoverSourceLabel(imagesData.posts[slug]?.source);
+  // Responsive cover variants (2026-12-14 cover LCP wave): local covers
+  // get build-time variants (<base>-640/-828/-1152 .avif/.webp, produced
+  // by scripts/optimize-covers-build.mjs) and render as a static
+  // <picture> — the homepage-hero pattern — so BOTH build targets serve
+  // a right-sized AVIF/WebP: the static export has no image optimiser
+  // (next/image there emits one 1200w file for every viewport), and on
+  // the Worker build this removes the per-request optimiser hop for the
+  // article LCP element. Remote covers (Unsplash fallback) keep the
+  // next/image path below. Widths track the cover container
+  // (max-w-6xl = 1152px); the 1200w .webp twin stays the <img> src.
+  const coverBase = coverImageUrl?.match(
+    /^(\/images\/covers\/[A-Za-z0-9_.\-]+?)\.(?:jpg|webp)$/,
+  )?.[1];
+  const COVER_SIZES = '(max-width: 1152px) 100vw, 1152px';
+  const coverAvifSrcSet = coverBase
+    ? `${coverBase}-640.avif 640w, ${coverBase}-828.avif 828w, ${coverBase}-1152.avif 1152w`
+    : undefined;
+  const coverWebpSrcSet = coverBase
+    ? `${coverBase}-640.webp 640w, ${coverBase}-828.webp 828w, ${coverBase}-1152.webp 1152w`
+    : undefined;
   const catInfo = CATEGORY_MAP[post.category] ?? { label: post.category, badgeClass: 'bg-gray-100 text-gray-700', accentColor: 'text-olive-600' };
 
   // Next article on the same learning path (shown in its own box above
@@ -446,14 +466,32 @@ export default async function BlogPostPage({ params }: Props) {
       {coverImageUrl && (
         <figure className="bg-stone-100 mt-4 mx-auto max-w-6xl">
           <div className="relative w-full aspect-[1408/768] overflow-hidden">
-            <Image
-              src={coverImageUrl}
-              alt={post.coverAlt || `${post.title} — 知橄生活 Olive Wisdom`}
-              fill
-              className="object-cover"
-              sizes="(max-width: 1152px) 100vw, 1152px"
-              priority
-            />
+            {coverBase ? (
+              <>
+                <link rel="preload" as="image" type="image/avif" fetchPriority="high"
+                  imageSrcSet={coverAvifSrcSet} imageSizes={COVER_SIZES} />
+                <picture>
+                  <source type="image/avif" srcSet={coverAvifSrcSet} sizes={COVER_SIZES} />
+                  <img
+                    src={`${coverBase}.webp`}
+                    srcSet={coverWebpSrcSet}
+                    sizes={COVER_SIZES}
+                    alt={post.coverAlt || `${post.title} — 知橄生活 Olive Wisdom`}
+                    fetchPriority="high" loading="eager" decoding="async"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                </picture>
+              </>
+            ) : (
+              <Image
+                src={coverImageUrl}
+                alt={post.coverAlt || `${post.title} — 知橄生活 Olive Wisdom`}
+                fill
+                className="object-cover"
+                sizes={COVER_SIZES}
+                priority
+              />
+            )}
             {/* Cover series chip (blueprint 3.4): CSS-only series mark,
                 identical treatment on every cover */}
             {coverSeriesLabel && (
