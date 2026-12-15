@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
@@ -161,11 +160,25 @@ export default function AboutPage() {
       />
       {/* Hero */}
       <section className="relative h-64 md:h-80 overflow-hidden">
-        <Image
-          src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1600&auto=format&fit=crop&q=80"
-          alt="知橄生活 — 關於我們"
-          fill className="object-cover" priority unoptimized
-        />
+        {/* Hero renders from pre-generated local variants (public/about-hero-*.avif|webp),
+            same pattern as the /blog hero (PR #145): this band previously loaded a remote
+            Unsplash w=1600 JPEG (300,968 B) with priority+unoptimized and no srcset, so
+            mobile downloaded the full file. The same photo is now self-hosted as
+            /about-hero.webp (1920w master) and this <picture> serves 828/1280/1920
+            AVIF+WebP variants; alt and layout unchanged. If the hero photo is ever
+            replaced, regenerate these variants to match. */}
+        <link rel="preload" as="image" type="image/avif" fetchPriority="high"
+          imageSrcSet="/about-hero-828.avif 828w, /about-hero-1280.avif 1280w, /about-hero-1920.avif 1920w"
+          imageSizes="100vw" />
+        <picture>
+          <source type="image/avif"
+            srcSet="/about-hero-828.avif 828w, /about-hero-1280.avif 1280w, /about-hero-1920.avif 1920w"
+            sizes="100vw" />
+          <img src="/about-hero-1920.webp" alt="知橄生活 — 關於我們"
+            fetchPriority="high" loading="eager" decoding="async"
+            srcSet="/about-hero-828.webp 828w, /about-hero-1280.webp 1280w, /about-hero-1920.webp 1920w"
+            sizes="100vw" className="absolute inset-0 h-full w-full object-cover" />
+        </picture>
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
         <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-gold-400/40 to-transparent" />
         {/* Bottom-anchored */}

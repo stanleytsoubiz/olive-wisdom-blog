@@ -56,18 +56,18 @@ const FALLBACK_IMAGES: ImagesData = {
       alt: '知橄生活 — 地中海橄欖園晨光，以科學與美學精煉健康時光',
     },
     blog: {
-      url: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1920&auto=format&fit=crop&q=80',
+      url: '/blog-hero.webp',
       alt: '橄欖油知識庫',
     },
     about: {
-      url: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1920&auto=format&fit=crop&q=80',
+      url: '/about-hero.webp',
       alt: '關於知橄生活',
     },
   },
   posts: {},
   fallback: {
-    post: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1200&auto=format&fit=crop&q=80',
-    hero: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1920&auto=format&fit=crop&q=80',
+    post: '/hero-grove.webp',
+    hero: '/hero-grove.webp',
   },
 };
 

@@ -103,9 +103,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />
         <meta name="theme-color" content="#4a5824" />
-        {/* Preconnect for performance */}
-        <link rel="preconnect" href="https://images.unsplash.com" />
-        <link rel="dns-prefetch" href="https://images.unsplash.com" />
+        {/* No remote-image preconnect: every rendered image is self-hosted
+            (homepage/blog/about heroes are local <picture> variants, covers
+            are local files) since the 2026-12-14 remote-image cleanup. */}
         {/* next/font handles Google Fonts preconnect automatically */}
         {/* hero 圖只在首頁使用（首頁以靜態 variant + in-page preload 自行
             處理，見 src/app/page.tsx）。先前在此全站 preload 會讓每篇文章頁

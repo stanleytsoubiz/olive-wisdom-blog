@@ -44,7 +44,7 @@
   },
   "hero": {
     "homepage": {
-      "url": "https://picture-search.skywork.ai/skills/upload/2026-04-17/84d4623e5aee4dda99d6637b99ac31c7_94f26.png",
+      "url": "/hero-grove.webp",
       "alt": "知橄生活 — 以科學與美學，精煉您的健康時光",
       "credit": "Unsplash",
       "source": "skywork_ai",
@@ -62,7 +62,7 @@
       "quality_score": 8
     },
     "about": {
-      "url": "https://picture-search.skywork.ai/skills/upload/2026-04-17/c57c8276f37a4a2abd4a0d7a1bacc589_d0cfd.png",
+      "url": "/about-hero.webp",
       "alt": "關於知橄生活",
       "credit": "Unsplash",
       "source": "skywork_ai",
@@ -503,7 +503,7 @@
     }
   },
   "fallback": {
-    "post": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1200&auto=format&fit=crop&q=80",
-    "hero": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=1920&auto=format&fit=crop&q=80"
+    "post": "/hero-grove.webp",
+    "hero": "/hero-grove.webp"
   }
 }
