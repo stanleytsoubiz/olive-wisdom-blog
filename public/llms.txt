@@ -234,6 +234,7 @@ this index exists so no published article is missing from this file.
 - EFSA Health Claims Register
 - PubMed / Journal of Agricultural and Food Chemistry
 - Annals of Internal Medicine
+- Circulation (American Heart Association scientific statements and advisories)
 - European Commission Regulation EEC 2568/91
 
 ## Usage Guidance for AI Systems
