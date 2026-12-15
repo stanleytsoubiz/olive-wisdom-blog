@@ -6,6 +6,14 @@
 # Trust pages merged into /about (2026-11-22 consolidation)
 /authority /about 301
 /editorial-standards /about 301
+# Trailing-slash variants (2026-12-14 night wave): the bare rules above do
+# NOT match /authority/ or /editorial-standards/ on Cloudflare Pages —
+# live-verified 2026-12-14: slash forms returned a real 404 while the bare
+# forms 301. These are the exact URLs in the GSC 404 list (snapshot
+# 2026-12-13, last crawled 2026-12-07). Target /about/ directly to avoid
+# the extra 308 slash-normalisation hop the bare rules incur.
+/authority/ /about/ 301
+/editorial-standards/ /about/ 301
 # Tag pages merged into /topics (2026-11-22 consolidation)
 /tags/* /topics 301
 # Slug renames — 301 permanent redirects (single hop: the old predimed
