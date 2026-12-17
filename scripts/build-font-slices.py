@@ -170,7 +170,13 @@ def main():
                     f"  unicode-range: {unicode_range({ord(c) for c in part})};\n"
                     "}"
                 )
-    css.append(":root {")
+    # The brand families are applied only once <html> gets the `fonts-on`
+    # class (added by an inline script on window load, 3s fallback). Until
+    # then globals.css serves system TC fonts, so the woff2 slices never
+    # compete with the LCP hero image for the critical-path pipe — the
+    # 2026-12-16 refine wave measured a portal homepage touching nearly
+    # every slice (~1.4 MB) and starving its 105 KB hero for ~4 s.
+    css.append("html.fonts-on {")
     css.append("  --font-sans: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;")
     css.append("  --font-serif: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;")
     css.append("}")

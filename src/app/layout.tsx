@@ -80,10 +80,19 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />
         <meta name="theme-color" content="#4a5824" />
+        {/* Deferred brand fonts (2026-12-16 refine wave): flip `fonts-on`
+            on window load (3s fallback) so the Noto woff2 slices download
+            only after the LCP-critical window. See globals.css :root and
+            src/assets/fonts/fonts-slices.css. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "addEventListener('load',function(){document.documentElement.classList.add('fonts-on')},{once:true});setTimeout(function(){document.documentElement.classList.add('fonts-on')},3000);",
+          }}
+        />
         {/* No remote-image preconnect: every rendered image is self-hosted
             (homepage/blog/about heroes are local <picture> variants, covers
             are local files) since the 2026-12-14 remote-image cleanup. */}
-        {/* next/font handles Google Fonts preconnect automatically */}
         {/* hero 圖只在首頁使用（首頁以靜態 variant + in-page preload 自行
             處理，見 src/app/page.tsx）。先前在此全站 preload 會讓每篇文章頁
             都以 high priority 搶下載首頁圖、與文章封面競速，拖慢文章頁

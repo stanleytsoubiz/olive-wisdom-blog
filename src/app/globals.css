@@ -8,6 +8,13 @@
   --ink:           #2C2416;
   --muted:         #6B5E4E;
   --surface:       #FAF8F4;
+  /* Brand fonts load deferred (2026-12-16 refine wave): until <html> gets
+     the `fonts-on` class (window load / 3s fallback), text renders in the
+     reader's system TC fonts so the woff2 slices never compete with the
+     LCP hero image. fonts-slices.css overrides these two variables under
+     html.fonts-on. */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --font-serif: 'Songti TC', 'PMingLiU', 'Songti SC', serif;
 }
 
 /* ── Design language spec (world-class blueprint ch.3, Phase A 定版) ──
