@@ -49,7 +49,7 @@ export default function SubscribeForm() {
     let cancelled = false;
     (async () => {
       try {
-        const res = await fetch('/api/subscribe-config', { cache: 'no-store' });
+        const res = await fetch('/api/subscribe-config/', { cache: 'no-store' });
         const cfg = (await res.json()) as { enabled?: boolean; turnstileSiteKey?: string | null };
         if (cancelled) return;
         if (!cfg.enabled || !cfg.turnstileSiteKey) {
@@ -150,8 +150,10 @@ export default function SubscribeForm() {
     }
   };
 
-  // Not configured (or config failed): the pre-G1 holding notice.
-  if (enabled === false) {
+  // Not configured, config failed, or still loading: the pre-G1 holding
+  // notice. The form renders ONLY after the config confirms a Turnstile
+  // site key — never before its bot defence is known to be in place.
+  if (enabled !== true) {
     return (
       <div>
         <p className="text-white font-semibold text-sm mb-3">訂閱知橄判讀信</p>
