@@ -2,14 +2,14 @@
 title: "橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試"
 slug: "olive-oil-polyphenol-content-how-to-verify"
 date: "2026-04-11"
-updated: "2026-12-09"
-lastChecked: "2026-12-09"
+updated: "2026-12-16"
+lastChecked: "2026-12-16"
 author: "知橄生活研究團隊"
 category: "selection"
 tags: ["多酚含量", "橄欖油選購", "EFSA認證"]
 excerpt: "EFSA 認可的多酚健康聲稱，條件是每天攝取 20 克油、其中的羥基酪醇及其衍生物合計 ≥5 mg。但多數橄欖油標籤根本不標示多酚含量。這篇文章教你用三個方法，在沒有數據的情況下做出有依據的選擇。"
 coverImage: "/images/covers/olive-oil-polyphenol-content-how-to-verify.jpg"
-readTime: 8
+readTime: 9
 sources:
   - "EFSA (2011). Scientific Opinion on the substantiation of health claims related to polyphenols in olive oil. EFSA Journal 9(4):2033. https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2011.2033"
   - "Boskou, D. (Ed.). (2015). Olive and Olive Oil Bioactive Constituents. AOCS Press. https://www.sciencedirect.com/book/edited-volume/9781630670412/olive-and-olive-oil-bioactive-constituents"
@@ -151,6 +151,24 @@ EFSA 那一句「每日 5mg 羥基酪醇」不是醫師的處方，是你每天�
 - [多酚與 SIRT1 研究怎麼看？細胞裡的開關與橄欖油的關係](/blog/polyphenols-sirt1-longevity-2026)
 - [羥基酪醇與腦健康研究怎麼看？先分清細胞研究與人體研究](/blog/hydroxytyrosol-brain-cognition-2026)
 - [2026 特級初榨橄欖油選購完全指南：從 IOC 標準到台灣超市實戰](/blog/evoo-buying-guide-2026)
+
+
+## 本站彙編：八品種多酚定版對照與三數字判讀應用
+
+先把選油時最常查的品種範圍一次彙整（本站定版的市場抽測常見範圍、非官方數據；判斷仍以 CoA 為準）：
+
+| 品種 | 總多酚常見範圍（mg/kg） | 貨架判讀 |
+|:---|:---|:---|
+| Coratina | 500–800 | 高多酚潛力；苦辣強烈屬正常 |
+| Picholine | 500–800 | 高多酚潛力；批次差異大 |
+| Koroneiki | 350–800 | 早摘常見高值；嗆感明顯 |
+| Picual | 250–550 | 穩定性佳，烹調與冷用皆宜 |
+| Frantoio | 250–500 | 中高多酚，風味平衡 |
+| Arbosana | 150–300 | 中低多酚，風味柔和 |
+| Leccino | 150–300 | 中低多酚，常見於混調 |
+| Arbequina | 100–300 | 溫和入門款，多酚天花板較低 |
+
+判讀應用（本站框架）：拿到一瓶油時依序對三個數字——①羥基酪醇及其衍生物：對照 EFSA 條件（每 20 g 油 ≥5 mg、約當濃度約 250 mg/kg，指衍生物、不是總多酚）；②TPC 總多酚：用上表看它落在該品種範圍的哪一段，判斷價格是否相稱；③採收年份：距今 ≤12 個月才值得用當季多酚數字評估，超過 18 個月先按衰減打折。三個數字有任一缺失，就退回感官篩選（苦味＋吞嚥後 3–5 秒的喉頭嗆感），並把這瓶油的多酚宣稱視為未驗證。
 
 ## 一句話總結
 

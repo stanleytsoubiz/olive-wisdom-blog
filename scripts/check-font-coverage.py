@@ -77,8 +77,14 @@ def main() -> int:
     chars = site_chars() - KNOWN_FALLBACK
     missing_any = set()
     for family in ("sans", "serif"):
-        ref = os.path.join(ROOT, f"src/assets/fonts/noto-{family}-400.woff2")
-        covered = cmap(ref)
+        # Since 2026-12-16 the fonts ship as unicode-range slices; coverage
+        # is the union of every slice of the family (all weights share the
+        # same partition sets).
+        covered = set()
+        for ref in glob.glob(
+            os.path.join(ROOT, f"src/assets/fonts/slices/noto-{family}-*-p*.woff2")
+        ):
+            covered |= cmap(ref)
         missing = {c for c in chars if ord(c) not in covered}
         print(f"{family}: site chars={len(chars)} missing={len(missing)}")
         missing_any |= missing

@@ -2,14 +2,14 @@
 title: "橄欖油的風土密碼：為什麼西班牙、希臘與義大利的同種橄欖，能孕育出截然不同的靈魂？"
 slug: "olive-oil-terroir-spain-greece-italy"
 date: "2026-04-07"
-updated: "2026-12-03"
-lastChecked: "2026-12-01"
+updated: "2026-12-16"
+lastChecked: "2026-12-16"
 author: "知橄生活研究團隊"
 category: "heritage"
 tags: ["產地風土", "Terroir", "西班牙橄欖油"]
 excerpt: "法國人用「風土（Terroir）」解釋為何同一品種的葡萄，在不同土地上能釀出截然不同的靈魂。橄欖油的世界，同樣適用這個哲學。一位知性品飲者，必須理解產地才能真正讀懂一瓶油。"
 coverImage: "/images/covers/olive-oil-terroir-spain-greece-italy.jpg"
-readTime: 7
+readTime: 8
 sources:
   - "International Olive Council (IOC). World Olive Oil Figures 2024-2025."
   - "Servili, M., Sordini, B., Esposto, S., Urbani, S., Veneziani, G., Di Maio, I., Selvaggini, R., & Taticchi, A. (2014). Biological activities of phenolic compounds of extra virgin olive oil. Antioxidants, 3(1), 1–23. https://doi.org/10.3390/antiox3010001"
@@ -25,6 +25,10 @@ faq:
     a: "歐盟 PDO（Protected Designation of Origin，原產地名稱保護）認證要求橄欖的生長、採收和榨油必須全部在指定地理區域內完成，且需符合該區域的傳統品種和生產方式。例如「Kalamata PDO」確保油產於希臘墨西尼亞地區、以 Koroneiki 為主要品種；「Toscano IGP」確保義大利托斯卡尼傳統品種和冷榨工藝。購買 PDO 標示是保障風土真實性的最可靠公開認證。"
   - q: "為什麼希臘橄欖油的品質往往被低估？"
     a: "希臘長期是「隱形冠軍」：人均橄欖油消費長期居全球前列，Koroneiki 品種的多酚含量在常見品種中偏高，但品牌建設和國際行銷長期落後於義大利和西班牙。歷史上，大量希臘散裝橄欖油被義大利廠商進口、調配後以義大利品牌出口，賺取高額品牌溢價。近年希臘小農品牌崛起（如 Gaea、Iliada），在 NYIOOC 等國際競賽中屢獲獎項，能見度正在提升。"
+  - q: "同一個品種種在不同產區，味道真的會不一樣嗎？"
+    a: "會，這正是風土的作用位置。品種決定多酚與風味的天花板，氣候、土壤與海拔決定實際落點：例如托斯卡尼的石灰岩加黏土混合土（Galestro）讓橄欖樹深扎根、承受水分壓力，果實傾向累積更多抗氧化多酚；安達魯西亞夏季日間高溫常達 38°C 以上，與克里特島的海風調節，也會造成脂肪酸比例與多酚濃度的差異。所以同一品種跨產區仍會出現風味差異，但預測一瓶油風味時，品種名稱仍比產地國名更準，產區資訊用來做第二層修正。"
+  - q: "西班牙橄欖油產量真的佔全球一半嗎？"
+    a: "以長期平均看，西班牙約生產全球 45% 的橄欖油（IOC 統計），安達魯西亞的哈恩省（Jaén）是全球最密集的產區；豐年產量可達約 150 萬噸。但這是長期平均、不是每年保證：乾旱年份（例如 2022/23 年度）產量會大幅下滑，全球占比也隨之變動。引用產量數字時要連同年份一起看，單一年度的極端值不能代表產區的常態地位。"
 draft: false
 ---
 
@@ -132,6 +136,19 @@ draft: false
 
 
 ---
+
+
+## 本站彙編：三大產區關鍵數據對照
+
+| 項目 | 西班牙 | 希臘 | 義大利 |
+|:---|:---|:---|:---|
+| 主力品種 | Picual、Arbequina | Koroneiki | 500 多個品種（Frantoio、Coratina、Leccino 等） |
+| 代表品種多酚常見範圍 | Picual 250–550 mg/kg | Koroneiki 350–800 mg/kg | Coratina 500–800 mg/kg |
+| 脂肪酸特徵 | Picual 油酸約 75–80%，穩定性高 | 以多酚與嗆感見長 | 依品種差異極大 |
+| 產量／消費特徵 | 長期平均約佔全球產量 45% | 人均年消費約 12–15 kg，長期居全球前列 | PDO／PGI 認證數全球最多（超過 40 個） |
+| 風味關鍵詞 | 青番茄、青草、黑胡椒尾韻 | 朝鮮薊、苦杏仁、強烈喉嗆 | 從溫和圓潤到強烈辛辣，光譜最寬 |
+
+（多酚範圍為本站定版的市場抽測常見範圍、非官方數據；產量與消費數字依 IOC 年報年份波動，個別批次與年度仍以原始統計與 CoA 為準。）
 
 ## 一句話總結
 

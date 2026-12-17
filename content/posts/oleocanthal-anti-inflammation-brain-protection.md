@@ -2,14 +2,14 @@
 title: "Oleocanthal 與大腦研究怎麼看？喉頭的嗆感與神經保護線索"
 slug: "oleocanthal-anti-inflammation-brain-protection"
 date: "2026-04-05"
-updated: "2026-12-09"
-lastChecked: "2026-12-01"
+updated: "2026-12-16"
+lastChecked: "2026-12-16"
 author: "知橄生活研究團隊"
 category: "science"
 tags: ["油橄欖醛", "Oleocanthal", "抗炎"]
 excerpt: "當你吞嚥優質橄欖油時，喉嚨深處那道辛辣感不是品質缺陷，而是油橄欖醛（Oleocanthal）正在作用的信號。本文整理 2005 年《自然》期刊的發現與後續動物研究，分清哪些是細胞與動物研究的線索，哪些還沒有人體證據。"
 coverImage: "/images/covers/oleocanthal-anti-inflammation-brain-protection.jpg"
-readTime: 8
+readTime: 9
 sources:
   - "Beauchamp, G.K. et al. (2005). Phytochemistry: Ibuprofen-like activity in extra-virgin olive oil. Nature, 437, 45-46. https://doi.org/10.1038/437045a"
   - "Peyrot des Gachons, C. et al. (2011). Unusual pungency from extra-virgin olive oil is attributable to restricted spatial expression of the receptor of oleocanthal. Journal of Neuroscience, 31(3), 999–1009. https://doi.org/10.1523/JNEUROSCI.1374-10.2011 (PMID: 21248124)"
@@ -26,6 +26,10 @@ faq:
     a: "最直接的指標是喉嚨感官反應：吞嚥後 3-5 秒，喉嚨後部出現辛辣刺激感（俗稱「嗆感」）即為 Oleocanthal 的標誌性反應。品油師以「咳嗽次數」評估濃度：一咳為中等，二至三咳為高濃度。化學上，可要求廠商提供 CoA 報告中的 Oleocanthal 含量（以 mg/kg 標示）。單一 Oleocanthal 的數字要看 CoA 的檢測項目；實務上先看總多酚是否 ≥250 mg/kg，再看嗆感。"
   - q: "Oleocanthal 能預防阿茲海默症嗎？"
     a: "現有研究顯示正向關聯，但尚無確定性結論。2013 年《ACS Chemical Neuroscience》的研究（Abuznait et al.）在細胞實驗中觀察到 Oleocanthal 能上調血腦屏障的 Aβ 轉運蛋白，在小鼠實驗中觀察到 Aβ 清除率上升——但該研究沒有量測記憶或認知功能，不能說「動物實驗顯示記憶改善」。目前沒有人體臨床試驗證明 Oleocanthal 對認知或阿茲海默症的效果，不宜宣稱其具有預防疾病的直接功效。"
+  - q: "細胞研究用的 Oleocanthal 劑量，和每天吃油差多少？"
+    a: "差距很大，這是判讀這類新聞的第一課。飲食層面：Beauchamp et al.（2005, Nature）估算，每日 50 g 高多酚 EVOO、含 Oleocanthal 最高約 200 µg/ml、吸收率以 60–90% 計，攝取量最高約 9 mg，約當成人布洛芬止痛建議劑量的 10%。實驗層面：Abuznait et al.（2013）的細胞與小鼠實驗是把萃取的 Oleocanthal 直接給予細胞與動物，並量到放射標記 Aβ40 清除率由 62.0% 上升至 79.9%——實驗劑量與給予方式都不是日常吃油能複製的，兩組數字不可直接換算成人體效果。"
+  - q: "Oleocanthal 加熱後還在嗎？冷壓為什麼重要？"
+    a: "Oleocanthal 對熱與加工方式敏感：低溫機械萃取（冷萃標示門檻為 27°C 以下）有助於保留它，高溫或化學溶劑萃取會大量破壞。日常使用上，高多酚油以冷用為主——拌沙拉、淋在煮好的食物上——最能保留嗆感所代表的成分；長時間高溫加熱會加速多酚降解。若一瓶油開瓶時嗆感清晰、幾個月後完全消失，通常代表多酚已隨時間與保存條件衰減，而不是油品真偽改變；真偽判斷仍要看 CoA 與標籤。"
 draft: false
 ---
 
@@ -135,6 +139,17 @@ Oleocanthal 告訴我們：三千年前地中海人的日常食物，已在無�
 
 
 ---
+
+
+## 本站彙編：Oleocanthal 關鍵數字對照
+
+| 數字 | 出處 | 說明 |
+|:---|:---|:---|
+| 每 50 g 高多酚 EVOO 的 Oleocanthal 約當 10% 成人布洛芬劑量 | Beauchamp et al. 2005, Nature 437:45–46 | 以含量最高約 200 µg/ml、吸收 60–90% 估算，攝取最高約 9 mg；是劑量類比，不是藥效等同，也不能取代藥物 |
+| Aβ40 清除率 62.0% → 79.9% | Abuznait et al. 2013, ACS Chem Neurosci 4(6):973–982 | C57BL/6 健康小鼠的腦部流出指數量測；未量測記憶或認知功能 |
+| 嗆感出現時間約吞嚥後 3–5 秒 | 本文感官判讀整理（Peyrot des Gachons et al. 2011, J Neurosci 的 TRPA1 受體研究為機制背景） | 品油師以咳嗽次數作濃度的感官參考；感官是線索，定量仍以 CoA 為準 |
+
+本站判讀：三個數字分屬三種證據——劑量類比（人體攝取估算）、動物機制（清除率）、感官線索（嗆感）。引用任何一個時，都要連同它的證據層級一起說，不能把動物清除率寫成人體的腦部效果。
 
 ## 一句話總結
 

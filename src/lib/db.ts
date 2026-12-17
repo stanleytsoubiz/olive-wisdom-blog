@@ -30,6 +30,12 @@ declare global {
     /** Resend sending key (Worker secret, set 2026-12-04). Read only via
      *  getResendApiKey() — never logged, never sent to the client. */
     RESEND_API_KEY?: string;
+    /** Turnstile secret key (Worker secret, G1 layer 1). Server-side only. */
+    TURNSTILE_SECRET_KEY?: string;
+    /** Turnstile site key (public by design; served via /api/subscribe-config). */
+    TURNSTILE_SITE_KEY?: string;
+    /** Resend webhook signing secret (whsec_…, Worker secret, G1 layer 5). */
+    RESEND_WEBHOOK_SECRET?: string;
   }
 }
 
@@ -223,4 +229,206 @@ export async function unsubscribeById(subscriberId: string): Promise<Unsubscribe
     .run();
   await insertSubscriberEvent(db, existing.id, 'unsubscribed', { via: 'email_link' }, now);
   return 'unsubscribed';
+}
+
+// ── DOI (double opt-in) — G1 five-layer capture defence (2026-12-16) ──────
+//
+// Mirrors the proven BNotes architecture on this site's D1 schema:
+// a subscribe attempt never writes `active` directly. It creates (or
+// refreshes) a `pending` row with a single-use confirm token (7-day
+// expiry); only GET /api/confirm?token=… flips the row to `active`.
+// All confirmation sends funnel through src/lib/confirm-send.ts, which
+// enforces the global caps (layer 4) before calling Resend.
+
+export interface PendingSubscriberRow {
+  id: string;
+  email: string;
+  status: string | null;
+  confirmToken: string;
+  isResubscribe: boolean;
+}
+
+export type PendingOutcome =
+  | { kind: 'created' | 'refreshed'; row: PendingSubscriberRow }
+  | { kind: 'already_active' }
+  | { kind: 'silent' };
+
+const CONFIRM_TTL_MS = 7 * 24 * 60 * 60 * 1000;
+
+/** Create or refresh the pending row for an email (BNotes state machine):
+ *  unknown → pending; pending → token rotated; unsubscribed → pending again
+ *  (flagged resubscribe); active → no-op; suppressed/quarantined → silent
+ *  no-op (the route answers the generic message either way). */
+export async function createOrRefreshPendingSubscriber(input: {
+  email: string;
+  source?: string;
+  ipCountry?: string | null;
+}): Promise<PendingOutcome> {
+  const db = await getDB();
+  const now = new Date();
+  const nowIso = now.toISOString();
+  const token = crypto.randomUUID();
+  const expiresIso = new Date(now.getTime() + CONFIRM_TTL_MS).toISOString();
+
+  const existing = await db
+    .prepare('SELECT id, email, status FROM subscribers WHERE email = ?1')
+    .bind(input.email)
+    .first<{ id: string; email: string; status: string | null }>();
+
+  if (!existing) {
+    const id = crypto.randomUUID();
+    await db
+      .prepare(
+        `INSERT INTO subscribers
+           (id, email, tags, status, source, ip_country, created_at, updated_at,
+            confirm_token, confirm_expires_at, unsubscribe_token)
+         VALUES (?1, ?2, NULL, 'pending', ?3, ?4, ?5, ?5, ?6, ?7, ?8)`,
+      )
+      .bind(id, input.email, input.source ?? 'footer', input.ipCountry ?? null, nowIso, token, expiresIso, crypto.randomUUID())
+      .run();
+    await insertSubscriberEvent(db, id, 'pending_created', { source: input.source ?? 'footer' }, nowIso);
+    return {
+      kind: 'created',
+      row: { id, email: input.email, status: 'pending', confirmToken: token, isResubscribe: false },
+    };
+  }
+
+  if (existing.status === 'active') return { kind: 'already_active' };
+  if (existing.status === 'suppressed' || existing.status === 'quarantined') return { kind: 'silent' };
+
+  const isResubscribe = existing.status === 'unsubscribed';
+  await db
+    .prepare(
+      `UPDATE subscribers
+         SET status = 'pending', confirm_token = ?1, confirm_expires_at = ?2,
+             unsubscribe_token = COALESCE(unsubscribe_token, ?3), updated_at = ?4
+       WHERE id = ?5`,
+    )
+    .bind(token, expiresIso, crypto.randomUUID(), nowIso, existing.id)
+    .run();
+  await insertSubscriberEvent(
+    db,
+    existing.id,
+    isResubscribe ? 'pending_created' : 'confirmation_resent',
+    isResubscribe ? { resubscribe: true } : { token_rotated: true },
+    nowIso,
+  );
+  return {
+    kind: isResubscribe ? 'created' : 'refreshed',
+    row: { id: existing.id, email: existing.email, status: 'pending', confirmToken: token, isResubscribe },
+  };
+}
+
+export type ConfirmOutcome =
+  | { kind: 'confirmed'; id: string; email: string; isResubscribe: boolean }
+  | { kind: 'already_active'; id: string; email: string }
+  | { kind: 'expired' }
+  | { kind: 'not_found' };
+
+/** Consume a confirm token: pending + unexpired → active, token cleared.
+ *  A resubscribe is recognised by a prior `unsubscribed` event on the row. */
+export async function confirmSubscriberByToken(token: string): Promise<ConfirmOutcome> {
+  const db = await getDB();
+  const nowIso = new Date().toISOString();
+  const row = await db
+    .prepare(
+      'SELECT id, email, status, confirm_expires_at FROM subscribers WHERE confirm_token = ?1',
+    )
+    .bind(token)
+    .first<{ id: string; email: string; status: string | null; confirm_expires_at: string | null }>();
+  if (!row) return { kind: 'not_found' };
+  if (row.status === 'active') return { kind: 'already_active', id: row.id, email: row.email };
+  if (row.status !== 'pending') return { kind: 'not_found' };
+  if (row.confirm_expires_at && row.confirm_expires_at < nowIso) return { kind: 'expired' };
+
+  await db
+    .prepare(
+      "UPDATE subscribers SET status = 'active', confirm_token = NULL, confirm_expires_at = NULL, updated_at = ?1 WHERE id = ?2",
+    )
+    .bind(nowIso, row.id)
+    .run();
+  const prior = await db
+    .prepare(
+      "SELECT id FROM subscriber_events WHERE subscriber_id = ?1 AND event_type = 'unsubscribed' LIMIT 1",
+    )
+    .bind(row.id)
+    .first<{ id: string }>();
+  const isResubscribe = Boolean(prior);
+  await insertSubscriberEvent(db, row.id, 'confirmed', isResubscribe ? { resubscribe: true } : {}, nowIso);
+  return { kind: 'confirmed', id: row.id, email: row.email, isResubscribe };
+}
+
+/** Count events of the given types since an ISO timestamp (cap checks). */
+export async function countSubscriberEventsSince(types: string[], sinceIso: string): Promise<number> {
+  const db = await getDB();
+  const placeholders = types.map((_, i) => `?${i + 1}`).join(', ');
+  const row = await db
+    .prepare(
+      `SELECT COUNT(*) AS c FROM subscriber_events WHERE event_type IN (${placeholders}) AND created_at >= ?${types.length + 1}`,
+    )
+    .bind(...types, sinceIso)
+    .first<{ c: number }>();
+  return row?.c ?? 0;
+}
+
+/** Latest confirmation-send timestamp for one subscriber (resend cooldown). */
+export async function lastConfirmationSentAt(subscriberId: string): Promise<string | null> {
+  const db = await getDB();
+  const row = await db
+    .prepare(
+      "SELECT created_at FROM subscriber_events WHERE subscriber_id = ?1 AND event_type = 'confirmation_sent' ORDER BY created_at DESC LIMIT 1",
+    )
+    .bind(subscriberId)
+    .first<{ created_at: string }>();
+  return row?.created_at ?? null;
+}
+
+/** Record an event on a subscriber row (thin wrapper over the internal helper). */
+export async function recordSubscriberEvent(
+  subscriberId: string,
+  eventType: string,
+  metadata: Record<string, unknown>,
+): Promise<void> {
+  const db = await getDB();
+  await insertSubscriberEvent(db, subscriberId, eventType, metadata, new Date().toISOString());
+}
+
+/** Webhook suppression (G1 layer 5): a bounced/complained address is marked
+ *  `suppressed` so no future send targets it. Unknown addresses are a no-op. */
+export async function suppressSubscriberByEmail(
+  email: string,
+  reason: 'bounced' | 'complained',
+  metadata: Record<string, unknown>,
+): Promise<boolean> {
+  const db = await getDB();
+  const nowIso = new Date().toISOString();
+  const row = await db
+    .prepare('SELECT id, status FROM subscribers WHERE email = ?1')
+    .bind(email)
+    .first<{ id: string; status: string | null }>();
+  if (!row) return false;
+  if (row.status !== 'suppressed') {
+    await db
+      .prepare("UPDATE subscribers SET status = 'suppressed', updated_at = ?1 WHERE id = ?2")
+      .bind(nowIso, row.id)
+      .run();
+  }
+  await insertSubscriberEvent(db, row.id, 'suppressed', { reason, ...metadata }, nowIso);
+  return true;
+}
+
+/** Worker-secret getters for the G1 layers (values never leave the server). */
+export async function getTurnstileSecretKey(): Promise<string | null> {
+  const { env } = await getCloudflareContext({ async: true });
+  return env.TURNSTILE_SECRET_KEY ?? null;
+}
+
+export async function getTurnstileSiteKey(): Promise<string | null> {
+  const { env } = await getCloudflareContext({ async: true });
+  return env.TURNSTILE_SITE_KEY ?? null;
+}
+
+export async function getResendWebhookSecret(): Promise<string | null> {
+  const { env } = await getCloudflareContext({ async: true });
+  return env.RESEND_WEBHOOK_SECRET ?? null;
 }
