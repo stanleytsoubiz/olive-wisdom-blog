@@ -1,6 +1,6 @@
 # 知橄生活 Olive Wisdom — llms.txt
 # https://olive-wisdom.com
-# Last updated: 2026-12-15 | 62 articles indexed + evidence library
+# Last updated: 2026-12-16 | 66 articles indexed + evidence library
 
 ## About This Site
 
@@ -93,7 +93,7 @@ topic. It should not be summarized as a medicine substitute, personal body
 result, disease-risk conclusion, concentration conversion from throat sensation,
 or single quality guarantee.
 
-## Authority Pathways and Content Coverage (62 articles as of 2026-12-15)
+## Authority Pathways and Content Coverage (66 articles as of 2026-12-16)
 
 ### 健康研究 (Health Research)
 Key topics: PREDIMED, EFSA health-claim boundaries, polyphenols,
@@ -158,7 +158,7 @@ reader education, and evidence-safe answer extraction:
 - https://olive-wisdom.com/blog/olive-oil-world-map-production-consumption/
 - https://olive-wisdom.com/blog/olio-nuovo-unfiltered-olive-oil-guide/
 
-## Complete Article Index (62 articles)
+## Complete Article Index (66 articles)
 
 Every article published on the site, listed for full-coverage routing.
 The curated entry points above remain the recommended starting points;
@@ -199,6 +199,10 @@ this index exists so no published article is missing from this file.
 - https://olive-wisdom.com/blog/olive-oil-how-its-made-harvest-to-bottle/
 - https://olive-wisdom.com/blog/olive-oil-millennium-journey-mediterranean-to-table/
 - https://olive-wisdom.com/blog/olive-oil-morning-fasting-spoon-myth/
+- https://olive-wisdom.com/blog/drinking-olive-oil-risks-who-should-be-careful/
+- https://olive-wisdom.com/blog/best-olive-oil-for-drinking-raw-guide/
+- https://olive-wisdom.com/blog/olive-oil-lemon-drink-benefits-fact-check/
+- https://olive-wisdom.com/blog/olive-oil-oil-pulling-evidence-check/
 - https://olive-wisdom.com/blog/olive-oil-pdo-dop-igp-certification-guide/
 - https://olive-wisdom.com/blog/olive-oil-polyphenol-content-how-to-verify/
 - https://olive-wisdom.com/blog/olive-oil-polyphenol-tiers-250-500-1000/

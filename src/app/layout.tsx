@@ -4,9 +4,10 @@ import nextDynamic from 'next/dynamic';
 import ScrollHeader from '@/components/ScrollHeader';
 import BottomNav from '@/components/BottomNav';
 import GoogleAnalytics from '@/components/GoogleAnalytics';
-import localFont from 'next/font/local';
+import SubscribeForm from '@/components/SubscribeForm';
 import { CATEGORY_COLUMNS } from '@/lib/categories';
 import './globals.css';
+import '../assets/fonts/fonts-slices.css';
 
 // Perf (2026-11-26 tranche): MobileMenu is interaction-only (a hamburger
 // button + a portal overlay shown on tap). Code-split it out of the
@@ -14,36 +15,13 @@ import './globals.css';
 // off the critical path on every page.
 const MobileMenu = nextDynamic(() => import('@/components/MobileMenu'));
 
-// Self-hosted subsets (2026-12-09, CWV fix): next/font/google emitted two
-// ~309 KB @font-face stylesheets (325 unicode-range slices per family) that
-// blocked first paint on every page. These local subsets are built from the
-// full variable fonts, subset to the characters the site actually renders
-// (see scripts/check-font-coverage.py; regenerate when coverage warns).
-// preload is off on purpose: the woff2 files must not compete with the
-// hero image / CSS on the critical path; display:swap paints text first.
-const notoSerifTC = localFont({
-  src: [
-    { path: '../assets/fonts/noto-serif-400.woff2', weight: '400', style: 'normal' },
-    { path: '../assets/fonts/noto-serif-600.woff2', weight: '600', style: 'normal' },
-    { path: '../assets/fonts/noto-serif-700.woff2', weight: '700', style: 'normal' },
-  ],
-  variable: '--font-serif',
-  display: 'swap',
-  preload: false,
-  fallback: ['Songti TC', 'PMingLiU', 'serif'],
-});
-
-const notoSansTC = localFont({
-  src: [
-    { path: '../assets/fonts/noto-sans-400.woff2', weight: '400', style: 'normal' },
-    { path: '../assets/fonts/noto-sans-500.woff2', weight: '500', style: 'normal' },
-    { path: '../assets/fonts/noto-sans-700.woff2', weight: '700', style: 'normal' },
-  ],
-  variable: '--font-sans',
-  display: 'swap',
-  preload: false,
-  fallback: ['PingFang TC', 'Microsoft JhengHei', 'sans-serif'],
-});
+// Self-hosted font slices (2026-12-16, full-gap refine wave; supersedes the
+// 2026-12-09 monolith subsets): each weight is split by corpus frequency
+// into unicode-range slices (scripts/build-font-slices.py), so a page only
+// downloads the ~75-100 KB slices its own text touches instead of a whole
+// 344-469 KB subset file. fonts-slices.css carries the @font-face rules and
+// the --font-sans / --font-serif variables; display:swap paints text first
+// and nothing is preloaded, so fonts stay off the LCP critical path.
 
 export const metadata: Metadata = {
   title: {
@@ -96,7 +74,7 @@ const NAV_LINKS = [
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="zh-TW" className={`${notoSerifTC.variable} ${notoSansTC.variable}`}>
+    <html lang="zh-TW">
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -133,7 +111,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         />
       </head>
       <GoogleAnalytics />
-      <body className={`bg-[#FAF8F4] text-[#2C2416] font-sans antialiased min-h-screen flex flex-col ${notoSerifTC.variable} ${notoSansTC.variable}`}>
+      <body className="bg-[#FAF8F4] text-[#2C2416] font-sans antialiased min-h-screen flex flex-col">
         {/* Skip link (a11y): visually hidden until keyboard focus */}
         <a
           href="#main-content"
@@ -273,17 +251,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               </ul>
             </div>
 
-            {/* 訂閱入口 — 2026-12-15 暫停下架：原表單送出即直入 active、
-                無 DOI 與 Turnstile 前置防禦，不符藍圖 G1 定版架構
-                （防禦前置五層）。待 G1 整套建成並驗證後才重啟；
-                查證與處置紀錄見 goals/olive-wisdom-com/hidden_files/
-                訂閱表單鏈路查證-2026-12-15.md。後端 /api/subscribe
-                同步停收（503），名單資料全數保留不刪。 */}
+            {/* 訂閱入口 — G1 五層防禦重建（2026-12-16）：SubscribeForm 自帶
+                設定閘門，未設定 Turnstile site key 時自動渲染籌備中公告，
+                設定完成且五層 live 驗證通過後才顯示真正的訂閱表單。
+                沿革：2026-12-15 因無 DOI/Turnstile 直入 active 而下架；
+                查證紀錄見 goals/olive-wisdom-com/hidden_files/
+                訂閱表單鏈路查證-2026-12-15.md。 */}
             <div>
-              <p className="text-white font-semibold text-sm mb-3">訂閱知橄判讀信</p>
-              <p className="text-xs text-olive-300 leading-relaxed">
-                電子報正在籌備中，正式開放訂閱後會在網站公布。
-              </p>
+              <SubscribeForm />
               <p className="text-[11px] text-olive-400 leading-relaxed mt-4">
                 官方社群與 LINE 正在籌備中，開通後會在網站公布。
               </p>

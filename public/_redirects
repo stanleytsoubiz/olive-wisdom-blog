@@ -4,8 +4,8 @@
 # reappears). Keep this rule so old shared links don't 404.
 /posts/* /blog/:splat 301
 # Trust pages merged into /about (2026-11-22 consolidation)
-/authority /about 301
-/editorial-standards /about 301
+/authority /about/ 301
+/editorial-standards /about/ 301
 # Trailing-slash variants (2026-12-14 night wave): the bare rules above do
 # NOT match /authority/ or /editorial-standards/ on Cloudflare Pages —
 # live-verified 2026-12-14: slash forms returned a real 404 while the bare
@@ -15,7 +15,7 @@
 /authority/ /about/ 301
 /editorial-standards/ /about/ 301
 # Tag pages merged into /topics (2026-11-22 consolidation)
-/tags/* /topics 301
+/tags/* /topics/ 301
 # Slug renames — 301 permanent redirects (single hop: the old predimed
 # slug goes straight to /blog/, not via its trailing-slash variant)
 /blog/predimed-study-explained /blog/ 301
