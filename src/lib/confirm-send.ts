@@ -100,7 +100,7 @@ export async function sendConfirmationEmail(row: PendingSubscriberRow): Promise<
     return { sent: false, capped: true };
   }
 
-  const confirmUrl = `${SITE}/api/confirm?token=${encodeURIComponent(row.confirmToken)}`;
+  const confirmUrl = `${SITE}/api/confirm/?token=${encodeURIComponent(row.confirmToken)}`;
   const { subject, html, text } = confirmationEmail(confirmUrl);
 
   let resendId: string | null = null;
@@ -138,7 +138,7 @@ export async function sendConfirmationEmail(row: PendingSubscriberRow): Promise<
 export async function sendWelcomeEmail(subscriber: { id: string; email: string }): Promise<void> {
   const apiKey = await getResendApiKey();
   if (!apiKey) return;
-  const unsubscribeUrl = `${SITE}/api/unsubscribe?id=${subscriber.id}`;
+  const unsubscribeUrl = `${SITE}/api/unsubscribe/?id=${subscriber.id}`;
   const coaUrl = `${SITE}/blog/coa-complete-reading-guide-olive-oil/`;
   const subject = '歡迎加入知橄生活：先從一張檢驗報告讀起';
   const text = [
