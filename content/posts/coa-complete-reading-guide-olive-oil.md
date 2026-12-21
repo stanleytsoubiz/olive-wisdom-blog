@@ -12,7 +12,7 @@ author: "知橄生活研究團隊"
 readTime: 14
 tags: ["CoA", "特級初榨", "品質驗證", "選購指南", "酸值", "多酚"]
 sources:
-  - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/"
+  - "IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards-and-methods/"
   - "Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor constituents in vegetable oils. Journal of Chromatography A, 881, 131–148."
   - "Bendini, A. et al. (2007). Molecules, vol. 12, no. 8, pp. 1679–1719. DOI: https://doi.org/10.3390/12081679"
   - "European Commission Regulation (EU) No 1348/2013. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32013R1348"
@@ -120,7 +120,7 @@ CoA 不應只是品牌自己整理的一張漂亮表格。較具公信力的 CoA
 
 ### 酸值：特級初榨的條件，與數字的陷阱
 
-根據[國際橄欖油理事會（International Olive Council，IOC）貿易標準（COI/T.15/NC No 3/Rev. 22）](https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/)，特級初榨橄欖油（Extra Virgin Olive Oil，EVOO）的游離酸度上限為 **≤0.8%**。這是進入「特級初榨」等級的基本條件之一。
+根據[國際橄欖油理事會（International Olive Council，IOC）貿易標準（COI/T.15/NC No 3/Rev. 22）](https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards-and-methods/)，特級初榨橄欖油（Extra Virgin Olive Oil，EVOO）的游離酸度上限為 **≤0.8%**。這是進入「特級初榨」等級的基本條件之一。
 
 用生活語言來說，酸值不是在測「酸不酸」，而是在看橄欖果從採收到壓榨之間有沒有受傷、拖太久或處理不當。它比較像新鮮度與處理品質的警示燈。
 
@@ -285,7 +285,7 @@ CoA 是你讀懂紙上語言的工具。手心的溫度，是最終的感官驗�
 
 ## 資料來源與查核基準
 
-1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards/
+1. IOC Trade Standard COI/T.15/NC No. 3/Rev. 22, 2026. International Olive Council. https://www.internationaloliveoil.org/what-we-do/chemistry-standardisation-unit/standards-and-methods/
 
 2. Cert, A., Moreda, W., & Pérez-Camino, M. C. (2000). Chromatographic analysis of minor constituents in vegetable oils. *Journal of Chromatography A*, vol. 881, pp. 131–148.（原稿所附 DOI 經 Crossref 與 doi.org 複核無法解析，已移除；書目依期刊卷期與頁碼核對。）
 

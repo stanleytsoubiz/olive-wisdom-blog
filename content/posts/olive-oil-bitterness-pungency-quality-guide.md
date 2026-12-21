@@ -84,6 +84,8 @@ qc_gate:
 
 **換句話說，「溫和口感」不代表高品質——IOC 把苦味和辣感列為正面屬性，恰好是因為它們直接對應多酚含量，而非加工精緻程度。**
 
+這套先分清味覺與觸覺、再談強度的判讀邏輯，在咖啡世界也有對照版本：[咖啡的苦與澀怎麼分，BNotes 有一套對照判讀法](https://bnotescoffee.com/articles/coffee-bitterness-taste-training-guide)。
+
 ---
 
 ## Oleocanthal：那口刺激感背後的分子
