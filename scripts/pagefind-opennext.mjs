@@ -34,7 +34,7 @@ const projectRoot = path.join(__dirname, '..');
 // This is a build guard, not a magic number: keep it in sync with the
 // article count. `scripts/build-posts-data.mjs` prints the count on
 // every build — if it changes, update this number in the same commit.
-const EXPECTED_PAGES = 66;
+const EXPECTED_PAGES = 68;
 
 // llms.txt guard (AEO standard T2, 2026-12-08): public/llms.txt is the
 // single source of truth and its "Complete Article Index" must cover
