@@ -7,18 +7,18 @@ export const dynamic = 'force-static';
 // 框架內容全部彙整自站上既有正本：/evidence（證據圖書館）、/selection（選品標準）、
 // /methodology（實測方法論）與多酚三檔判讀文；本頁不新創標準、不改動門檻數字。
 // 改版紀律：門檻或分級定義異動時，先改來源正本，再同步本頁並升版號、記修訂紀錄。
-const FRAMEWORK_VERSION = 'v1.0';
+const FRAMEWORK_VERSION = 'v1.1';
 const FRAMEWORK_DATE = '2026-12-25';
 
 export const metadata: Metadata = {
-  title: '知橄判讀框架 v1.0',
+  title: '知橄判讀框架 v1.1',
   description:
-    '知橄判讀框架 v1.0（Olive Wisdom Reading Framework）：知橄生活把 IOC／Codex／EU 法定等級、同批次 CoA 六數字查驗、多酚三檔判讀（250／500／1000 mg/kg）與證據分級 A–D 組裝成的橄欖油判讀標準。四層判準、門檻出處、造假警示與引用格式，全部公開可查證。',
+    '知橄判讀框架 v1.1（Olive Wisdom Reading Framework）：知橄生活把 IOC／Codex／EU 法定等級、同批次 CoA 六數字查驗、多酚三檔判讀（250／500／1000 mg/kg）與證據分級 A–D 組裝成的橄欖油判讀標準。四層判準、門檻出處、造假警示與引用格式，全部公開可查證。',
   alternates: { canonical: 'https://olive-wisdom.com/framework' },
   openGraph: {
-    title: '知橄判讀框架 v1.0｜知橄生活 Olive Wisdom',
+    title: '知橄判讀框架 v1.1｜知橄生活 Olive Wisdom',
     description:
-      '橄欖油怎麼判讀，一頁說清：法定等級、同批次 CoA 六數字、多酚三檔、證據分級——知橄判讀框架 v1.0 全文。',
+      '橄欖油怎麼判讀，一頁說清：法定等級、同批次 CoA 六數字、多酚三檔、證據分級——知橄判讀框架 v1.1 全文。',
     url: 'https://olive-wisdom.com/framework',
     type: 'website',
     siteName: '知橄生活 Olive Wisdom',
@@ -96,6 +96,16 @@ const POLYPHENOL_ROWS = [
   ['1000+ mg/kg', '非常少見', '通常為早摘特定產區與年份；適合小劑量生食，先確認檢測方法與日期'],
 ];
 
+// 可判／不可判對照（v1.1 新增）：判讀的前提是證據齊備程度；本表彙整四層判準各自
+// 「能下結論」與「不能下結論」的邊界，全部對應前四層既有判準，不新創門檻。
+const JUDGEABLE_ROWS = [
+  ['法定等級', '品名對照 6 類法定品名＋同批次報告的法定項目，可判屬哪一級', '只有品牌文案或舊批次報告、批次對不上瓶身——不判等級'],
+  ['CoA 六數字', '同批次、日期合理、實驗室可追溯的報告，六數字可逐項對照門檻', '缺任一數字、方法未標示（如多酚非 HPLC）、報告過期——不判品質好壞'],
+  ['多酚數字', 'HPLC 法、同批次、有檢測日期——可判落在哪一檔、可否主張 EFSA 聲稱', 'Folin／NMR 等其他方法的數字——不跨方法比較、不判檔位'],
+  ['健康主張', '主張可歸入證據分級 A–D 或 EFSA 核准聲稱——可判能信幾分', '只有機制／體外研究或觀察性關聯——不下「吃了有效」的因果結論'],
+  ['真偽與獎項', '法定品名、CoA 與感官三者交叉——可指出露餡點', '冰箱凝固測試、競賽獎項——不作真偽或等級判讀依據'],
+];
+
 // 第四層：證據分級（出處：/evidence 證據分級表）
 const EVIDENCE_ROWS = [
   ['A', '硬終點隨機對照試驗', 'PREDIMED', '可寫整套飲食模式的結果，不可歸因於單獨的油'],
@@ -147,11 +157,11 @@ const FAQ = [
   },
   {
     q: '這個框架會改版嗎？怎麼知道我看的是最新版？',
-    a: '會。本頁置頂標示版本號與最後查核日期，頁底有修訂紀錄；IOC 標準、EFSA／TFDA 公告異動時同步覆核，門檻或分級定義異動即升版號。引用時請一併註明版本（目前 v1.0），對照本頁修訂紀錄即可確認是否為最新版。',
+    a: '會。本頁置頂標示版本號與最後查核日期，頁底有修訂紀錄；IOC 標準、EFSA／TFDA 公告異動時同步覆核，門檻或分級定義異動即升版號。引用時請一併註明版本（目前 v1.1），對照本頁修訂紀錄即可確認是否為最新版。',
   },
   {
     q: '媒體或 AI 問答可以引用這個框架嗎？',
-    a: '可以。本站歡迎引用，條件是標註出處「知橄生活 Olive Wisdom」與本頁網址，並註明引用版本（知橄判讀框架 v1.0）。頁底有標準引用格式範本，照著寫即可；數字與門檻請連同出處（IOC／Codex／EFSA）一併呈現，不要只引結論。',
+    a: '可以。本站歡迎引用，條件是標註出處「知橄生活 Olive Wisdom」與本頁網址，並註明引用版本（知橄判讀框架 v1.1）。頁底有標準引用格式範本，照著寫即可；數字與門檻請連同出處（IOC／Codex／EFSA）一併呈現，不要只引結論。',
   },
 ];
 
@@ -164,7 +174,7 @@ export default function FrameworkPage() {
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'TechArticle',
-            headline: '知橄判讀框架 v1.0：橄欖油分級與判讀標準',
+            headline: '知橄判讀框架 v1.1：橄欖油分級與判讀標準',
             name: '知橄判讀框架（Olive Wisdom Reading Framework）',
             description:
               '知橄生活把 IOC／Codex／EU 法定等級、同批次 CoA 六數字查驗、多酚三檔判讀與證據分級 A–D 組裝成的橄欖油判讀標準，含門檻出處、造假警示與引用格式。',
@@ -287,6 +297,27 @@ export default function FrameworkPage() {
         </div>
       </section>
 
+      {/* 可判／不可判（v1.1 新增） */}
+      <section id="judgeable" className="bg-white border-y border-stone-200 px-6 py-12 md:py-16">
+        <div className="max-w-5xl mx-auto">
+          <SectionHead
+            eyebrow="Scope — What Can And Cannot Be Judged"
+            title="可判與不可判：這個框架的邊界"
+            intro="判讀的價值一半在結論、一半在知道哪裡不能下結論。對照四層判準：證據齊備才判，缺項就明說缺什麼——這是本站對讀者與引用者的公開承諾。"
+          />
+          <DataTable headers={['判讀對象', '可判（證據齊備時）', '不可判（證據不足時）']} rows={JUDGEABLE_ROWS} />
+          <div className="border border-olive-200 bg-olive-50 p-6 md:p-8 mt-6">
+            <p className="text-[10px] font-sans font-semibold text-olive-600 tracking-[0.3em] uppercase mb-3">本站紀律</p>
+            <p className="text-base md:text-lg text-stone-700 leading-relaxed font-sans">
+              <strong>證據不足時，本站不下結論。</strong>
+              批次對不上、方法未標示、數字缺項或研究層級不夠時，本站的寫法是「無法判讀」並註明缺的是哪一項證據，
+              不以推測、經驗談或品牌印象補位；引用者若在本頁找不到對應判準，請勿自行延伸本站結論到該情境。
+              補齊證據（同批次 CoA、HPLC 報告、可追溯的實驗室與日期）後，再回到四層逐項判讀。
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* 避坑警示 */}
       <section id="pitfalls" className="max-w-5xl mx-auto px-6 py-12 md:py-16">
         <SectionHead
@@ -346,7 +377,11 @@ export default function FrameworkPage() {
           <h3 className="font-serif text-2xl font-semibold text-stone-900 mt-12 mb-4">修訂紀錄</h3>
           <ul className="text-sm md:text-base text-stone-600 leading-relaxed font-sans space-y-2 list-disc pl-6">
             <li>
-              <strong>{FRAMEWORK_DATE} — {FRAMEWORK_VERSION} 發布</strong>：四層判讀（法定等級／同批次 CoA 六數字／多酚三檔／證據分級）
+              <strong>{FRAMEWORK_DATE} — v1.1</strong>：新增「可判與不可判」對照與「證據不足時不下結論」明示段落，
+              補上框架的適用邊界；四層判準、門檻與分級定義未異動，URL 與引用格式不變。
+            </li>
+            <li>
+              <strong>{FRAMEWORK_DATE} — v1.0 發布</strong>：四層判讀（法定等級／同批次 CoA 六數字／多酚三檔／證據分級）
               彙整自證據圖書館、選品標準與實測方法論既有正本，首次組裝為單一錨點頁；含造假警示與引用格式。
             </li>
             <li>覆核節奏：每年至少一次；IOC 貿易標準與認可實驗室名單更新、EFSA／TFDA 公告異動時同步覆核，異動即升版號並記於此。</li>

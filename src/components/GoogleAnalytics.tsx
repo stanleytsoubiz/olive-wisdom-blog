@@ -184,9 +184,19 @@ export default function GoogleAnalytics() {
 
           // ── 4. Subscribe Form Submit ──────────────────────────────────
           document.addEventListener('olive:subscribe', function(e) {
+            var _src = e.detail && e.detail.source ? e.detail.source : 'unknown';
             gtag('event', 'generate_lead', {
               event_category: 'conversion',
-              event_label: e.detail && e.detail.source ? e.detail.source : 'unknown',
+              event_label: _src,
+              value: 1,
+            });
+            // newsletter_signup: aligned with the BNotes event name so both
+            // sites report subscriptions under one GA4 event (added 2026-12-25;
+            // GA4 previously had generate_lead only, no newsletter_signup).
+            gtag('event', 'newsletter_signup', {
+              event_category: 'conversion',
+              event_label: _src,
+              method: _src,
               value: 1,
             });
           });
