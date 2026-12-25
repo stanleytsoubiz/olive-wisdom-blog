@@ -41,6 +41,9 @@ export default function SubscribeForm() {
   const [website, setWebsite] = useState('');
   // Subscribe config gate: null = still loading, false = not configured.
   const [enabled, setEnabled] = useState<boolean | null>(null);
+  // Mail pause (2026-12-25): driven by /api/subscribe-config (mail-config.ts).
+  const [mailPaused, setMailPaused] = useState(false);
+  const [leadMagnetUrl, setLeadMagnetUrl] = useState('/lead-magnet/olive-wisdom-quick-card.pdf');
   const [tsToken, setTsToken] = useState('');
   const widgetRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
@@ -50,7 +53,9 @@ export default function SubscribeForm() {
     (async () => {
       try {
         const res = await fetch('/api/subscribe-config/', { cache: 'no-store' });
-        const cfg = (await res.json()) as { enabled?: boolean; turnstileSiteKey?: string | null };
+        const cfg = (await res.json()) as { enabled?: boolean; turnstileSiteKey?: string | null; mailPaused?: boolean; leadMagnetUrl?: string };
+        if (cfg.mailPaused) setMailPaused(true);
+        if (cfg.leadMagnetUrl) setLeadMagnetUrl(cfg.leadMagnetUrl);
         if (cancelled) return;
         if (!cfg.enabled || !cfg.turnstileSiteKey) {
           setEnabled(false);
@@ -132,7 +137,11 @@ export default function SubscribeForm() {
         // success — the honeypot fake-success path above must not fire it.
         trackSubscribe('footer');
         setStatus('success');
-        setMsg('確認信已寄出，請到你的信箱點擊確認連結，完成訂閱。');
+        setMsg(
+          mailPaused
+            ? '已收到你的訂閱，先為你保留名額。'
+            : '確認信已寄出，請到你的信箱點擊確認連結，完成訂閱。',
+        );
         setEmail('');
       } else {
         resetWidget();
@@ -179,9 +188,25 @@ export default function SubscribeForm() {
       {status === 'success' ? (
         <div className="rounded-lg bg-olive-800 border border-olive-700 px-4 py-3">
           <p className="text-sm text-white font-medium">✅ {msg}</p>
-          <p className="text-xs text-olive-300 mt-1 leading-relaxed">
-            確認連結 7 天內有效；完成確認後，電子報正式開寄時你會是第一批收到的讀者。
-          </p>
+          {mailPaused ? (
+            <>
+              <p className="text-xs text-olive-300 mt-1 leading-relaxed">
+                電子報目前暫停寄送，開寄前不會寄任何信件給你；正式開寄時你會是第一批收到的讀者。
+              </p>
+              <a
+                href={leadMagnetUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-3 bg-white text-olive-900 text-xs font-semibold px-4 py-2 rounded-lg"
+              >
+                先下載：《橄欖油判讀速查卡》入門版 PDF
+              </a>
+            </>
+          ) : (
+            <p className="text-xs text-olive-300 mt-1 leading-relaxed">
+              確認連結 7 天內有效；完成確認後，電子報正式開寄時你會是第一批收到的讀者。
+            </p>
+          )}
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="space-y-2">

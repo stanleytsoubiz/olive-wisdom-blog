@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { MAIL_PAUSED } from '@/lib/mail-config';
 import {
   findTestSend,
   getResendApiKey,
@@ -59,6 +60,11 @@ async function guard(request: Request): Promise<Guard> {
 }
 
 export async function POST(request: Request) {
+  // Mail pause (2026-12-25, see src/lib/mail-config.ts): no sends at all,
+  // including this single-recipient test path. GET status reads stay open.
+  if (MAIL_PAUSED) {
+    return NextResponse.json({ error: 'mail_paused' }, { status: 503 });
+  }
   const g = await guard(request);
   if (!g.ok) return g.response;
   const { subscriber } = g;

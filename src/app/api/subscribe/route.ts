@@ -120,7 +120,12 @@ export async function POST(request: Request) {
 
   // Layer 4 lives inside sendConfirmationEmail (global caps).
   const send = await sendConfirmationEmail(outcome.row);
-  if (!send.sent && !send.capped) {
+  if (!send.sent && !send.capped && 'paused' in send && send.paused) {
+    // Mail paused (2026-12-25): the pending row is the collection result;
+    // no confirmation email is sent. Client offers the lead magnet on-site.
+    return genericOk();
+  }
+  if (!send.sent && !send.capped && 'error' in send) {
     console.error('confirmation send failed:', send.error);
     return NextResponse.json({ error: 'send_failed' }, { status: 502 });
   }
