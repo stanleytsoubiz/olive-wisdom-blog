@@ -10,6 +10,7 @@ export const dynamic = 'force-static';
 const STATIC_PAGE_DATES: Record<string, string> = {
   '/about': '2026-11-22',
   '/selection': '2026-11-22',
+  '/framework': '2026-12-25',
   '/privacy': '2026-11-22',
   '/terms': '2026-11-22',
   '/contact': '2026-06-04',
@@ -64,6 +65,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       lastModified: latestPostDate,
       changeFrequency: 'weekly',
       priority: 0.9,
+    },
+    {
+      url: canonicalUrl('/framework'),
+      lastModified: new Date(STATIC_PAGE_DATES['/framework']),
+      changeFrequency: 'monthly',
+      priority: 0.8,
     },
     {
       url: canonicalUrl('/selection'),
