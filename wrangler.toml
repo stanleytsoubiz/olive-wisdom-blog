@@ -12,6 +12,10 @@ binding = "IMAGES"
 
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://olive-wisdom.com"
+# Turnstile site key is public by design; the matching secret lives only in
+# the Worker secret store (TURNSTILE_SECRET_KEY, set 2026-12-25 via
+# wrangler secret put). Widget "olive-wisdom-subscribe" (Managed mode).
+TURNSTILE_SITE_KEY = "0x4AAAAAAHBkQ_McHnwI6FNu"
 
 # Contact-form + subscriber data, migrated from Supabase to D1 (2026-12-03).
 # Database "olive-wisdom" created 2026-12-04 (region WNAM); schema applied and
