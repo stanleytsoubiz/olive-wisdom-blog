@@ -38,6 +38,7 @@ https://olive-wisdom.com/research/
 - Knowledge Library: https://olive-wisdom.com/blog/
 - About, editorial standards & learning paths: https://olive-wisdom.com/about/
 - Evidence Library: https://olive-wisdom.com/evidence/
+- Grading & Reading Framework (知橄判讀框架 v1.0): https://olive-wisdom.com/framework/
 - How We Research (知橄生活研究團隊): https://olive-wisdom.com/research/
 - About: https://olive-wisdom.com/about/
 - Sitemap: https://olive-wisdom.com/sitemap.xml
