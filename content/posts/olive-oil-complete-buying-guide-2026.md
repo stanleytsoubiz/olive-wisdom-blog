@@ -2,7 +2,7 @@
 title: "橄欖油選購完全指南 2026：從超市到莊園油，五步驟自己判斷"
 slug: "olive-oil-complete-buying-guide-2026"
 date: "2026-11-22"
-updated: "2026-12-01"
+updated: "2026-12-25"
 lastChecked: "2026-12-01"
 excerpt: "站在貨架前，怎麼判斷一瓶橄欖油值不值得買？先看兩關：深色瓶、採收日期 12 個月內，過不了就不用再看。這篇用五個步驟——看包裝、找日期、認品種、查認證、要 CoA——帶你自己完成判斷。"
 category: "guide"
@@ -278,6 +278,7 @@ Q4: 價格 ≥ NT$350 / 500ml 嗎？
 
 ## 延伸閱讀
 
+- [橄欖油要放冰箱嗎？台灣與濕熱城市的保存判斷](/blog/olive-oil-storage-refrigerator-taiwan-guide)
 - [多酚衰減科學：為什麼去年的金牌油，今年可能只是普通烹飪油？](/blog/polyphenol-decay-science-2026)
 - [橄欖油真偽怎麼鑑別？CoA、採收年份與五層防禦](/blog/olive-oil-fraud-detection-authentic-vs-fake)
 - [橄欖油多酚含量怎麼驗證？標籤數字、CoA 與三個感官測試](/blog/olive-oil-polyphenol-content-how-to-verify)

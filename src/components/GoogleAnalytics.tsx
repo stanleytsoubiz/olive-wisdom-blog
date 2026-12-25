@@ -23,7 +23,7 @@ const GA_ID = process.env.NEXT_PUBLIC_GA_ID || 'G-JWJE0S46SE';
 //     worst case they are delivered a few seconds late.
 // Integrity guardrail: page_view (config, with article_slug), scroll_depth,
 // read_time, internal_link_click / outbound_click / affiliate_click,
-// generate_lead (olive:subscribe) and search (olive:search) must all still
+// generate_lead (olive:subscribe), search (olive:search) and web_vitals (field LCP/CLS/INP, added 2026-12-25) must all still
 // reach GA4. Verified pre- and post-deploy by driving a real page load in
 // headless Chrome and asserting the dataLayer entries plus the outgoing
 // /g/collect requests (see perf tranche report, 2026-11-26).
@@ -199,6 +199,48 @@ export default function GoogleAnalytics() {
               });
             }
           });
+
+          // ── 7. Web Vitals field measurement (2026-12-25) ─────────────
+          // CrUX has no data for this origin (traffic below threshold), so
+          // collect real-user LCP / CLS / INP via PerformanceObserver and
+          // send them to GA4 as web_vitals events on pagehide. This gives
+          // a first field dataset in GA4 within days; CrUX remains the
+          // official field source once traffic reaches its threshold.
+          (function() {
+            var vitals = { LCP: 0, CLS: 0, INP: 0 };
+            try {
+              new PerformanceObserver(function(list) {
+                list.getEntries().forEach(function(e) { if (e.startTime > vitals.LCP) vitals.LCP = e.startTime; });
+              }).observe({ type: 'largest-contentful-paint', buffered: true });
+              new PerformanceObserver(function(list) {
+                list.getEntries().forEach(function(e) { if (!e.hadRecentInput) vitals.CLS += e.value; });
+              }).observe({ type: 'layout-shift', buffered: true });
+              new PerformanceObserver(function(list) {
+                list.getEntries().forEach(function(e) {
+                  var d = e.duration || 0;
+                  if (d > vitals.INP) vitals.INP = d;
+                });
+              }).observe({ type: 'event', buffered: true, durationThreshold: 16 });
+            } catch (err) { /* PerformanceObserver unsupported — skip */ }
+            var sent = false;
+            function sendVitals() {
+              if (sent) return; sent = true;
+              if (!vitals.LCP && !vitals.CLS && !vitals.INP) return;
+              gtag('event', 'web_vitals', {
+                event_category: 'web_vitals',
+                page_path: window.location.pathname,
+                article_slug: _slug,
+                lcp_ms: Math.round(vitals.LCP),
+                cls: Math.round(vitals.CLS * 1000) / 1000,
+                inp_ms: Math.round(vitals.INP),
+                non_interaction: true,
+              });
+            }
+            window.addEventListener('pagehide', sendVitals);
+            document.addEventListener('visibilitychange', function() {
+              if (document.visibilityState === 'hidden') sendVitals();
+            });
+          })();
 
           // ── 6. Page Not Found (404) ───────────────────────────────────
           // Fired once by NotFoundTracker on the custom 404 page so 404

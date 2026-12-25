@@ -2,7 +2,7 @@
 title: "2026 特級初榨橄欖油選購完全指南：從 IOC 標準到台灣超市實戰"
 slug: "evoo-buying-guide-2026"
 date: "2026-05-06"
-updated: "2026-12-01"
+updated: "2026-12-25"
 lastChecked: "2026-12-01"
 excerpt: "用 IOC 標準選橄欖油，從酸值、PDO認證、採收年份到CoA文件，完整教你看懂油瓶標籤，避開台灣市場常見陷阱。"
 coverImage: "/images/covers/evoo-buying-guide-2026.jpg"
@@ -202,6 +202,7 @@ EFSA（歐洲食品安全局）2011 年的科學意見書確認：每日攝取 2
 
 ## 延伸閱讀
 
+- [橄欖油要放冰箱嗎？台灣與濕熱城市的保存判斷](/blog/olive-oil-storage-refrigerator-taiwan-guide)
 - [橄欖油分類完整指南：特級初榨、初榨、精製、果渣油，IOC 官方標準一次看懂](/blog/olive-oil-grades-classification-complete-guide)
 - [橄欖油多酚有什麼幫助？PREDIMED 研究告訴你什麼](/blog/olive-oil-health-benefits-polyphenol-science-complete)
 - [橄欖油感官評鑑 IOC 標準全解析](/blog/evoo-sensory-evaluation-ioc-standards)
