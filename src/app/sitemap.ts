@@ -77,18 +77,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'yearly',
       priority: 0.5,
     },
-    {
-      url: canonicalUrl('/privacy'),
-      lastModified: new Date(STATIC_PAGE_DATES['/privacy']),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: canonicalUrl('/terms'),
-      lastModified: new Date(STATIC_PAGE_DATES['/terms']),
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
+    // /privacy and /terms are intentionally noindex (robots: index:false in
+    // their page metadata), so they are excluded from the sitemap — listing
+    // non-indexable URLs in a sitemap is contradictory. (Phase 1 audit 2026-12-25.)
     {
       url: canonicalUrl('/methodology'),
       lastModified: new Date(STATIC_PAGE_DATES['/methodology']),

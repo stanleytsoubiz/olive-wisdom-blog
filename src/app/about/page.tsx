@@ -10,6 +10,7 @@ export const dynamic = 'force-static';
 export const metadata: Metadata = {
   title: '關於知橄生活｜編輯團隊與專業資歷',
   description: '知橄生活 Olive Wisdom 由食品科學、分子生物學與地中海飲食研究背景的編輯團隊撰稿，引用 PREDIMED、哈佛醫學院、EFSA 等權威機構研究文獻，提供可追溯來源的橄欖油知識。',
+  alternates: { canonical: 'https://olive-wisdom.com/about' },
   openGraph: {
     title: '關於知橄生活 Olive Wisdom — 研究團隊與專業資歷',
     description: '由科學審核委員會、歷史文化研究組、感官鑑賞認證組組成的專業編輯團隊，引用來源與證據等級見證據圖書館。',
