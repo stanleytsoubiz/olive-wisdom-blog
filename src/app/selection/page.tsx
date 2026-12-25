@@ -268,6 +268,8 @@ export default function SelectionPage() {
         <p className="text-sm font-sans text-stone-500 mt-10">
           <Link href="/evidence" className="text-olive-600 hover:text-olive-800 font-medium hover:underline">← 證據圖書館</Link>
           <span className="mx-3 text-stone-300">|</span>
+          <Link href="/framework" className="text-olive-600 hover:text-olive-800 font-medium hover:underline">知橄判讀框架</Link>
+          <span className="mx-3 text-stone-300">|</span>
           <Link href="/about" className="text-olive-600 hover:text-olive-800 font-medium hover:underline">關於知橄 →</Link>
         </p>
       </section>
