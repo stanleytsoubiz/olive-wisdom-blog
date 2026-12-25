@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getTurnstileSiteKey } from '@/lib/db';
+import { LEAD_MAGNET_URL, MAIL_PAUSED } from '@/lib/mail-config';
 
 /**
  * GET /api/subscribe-config — public subscribe configuration for the
@@ -16,5 +17,7 @@ export async function GET() {
   return NextResponse.json({
     enabled: Boolean(siteKey),
     turnstileSiteKey: siteKey ?? null,
+    mailPaused: MAIL_PAUSED,
+    leadMagnetUrl: LEAD_MAGNET_URL,
   });
 }

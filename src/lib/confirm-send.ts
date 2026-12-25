@@ -1,3 +1,4 @@
+import { MAIL_PAUSED } from '@/lib/mail-config';
 import {
   countSubscriberEventsSince,
   getResendApiKey,
@@ -35,6 +36,7 @@ const SITE = 'https://olive-wisdom.com';
 export type ConfirmationSendResult =
   | { sent: true; resendId: string | null }
   | { sent: false; capped: true }
+  | { sent: false; capped: false; paused: true }
   | { sent: false; capped: false; error: string };
 
 function escapeHtml(s: string): string {
@@ -79,6 +81,12 @@ function confirmationEmail(confirmUrl: string): { subject: string; html: string;
 }
 
 export async function sendConfirmationEmail(row: PendingSubscriberRow): Promise<ConfirmationSendResult> {
+  // Mail pause (2026-12-25, see src/lib/mail-config.ts): collect-only mode.
+  // The pending row and its token stay intact; nothing calls Resend.
+  if (MAIL_PAUSED) {
+    await recordSubscriberEvent(row.id, 'confirmation_paused', { reason: 'mail_paused' });
+    return { sent: false, capped: false, paused: true };
+  }
   const apiKey = await getResendApiKey();
   if (!apiKey) return { sent: false, capped: false, error: 'resend_not_configured' };
 
@@ -136,6 +144,12 @@ export async function sendConfirmationEmail(row: PendingSubscriberRow): Promise<
  *  send on this site uses. Failures are recorded but never block the
  *  confirmation itself. */
 export async function sendWelcomeEmail(subscriber: { id: string; email: string }): Promise<void> {
+  // Mail pause (2026-12-25): confirmation still activates the row, but no
+  // welcome email is sent while MAIL_PAUSED is on.
+  if (MAIL_PAUSED) {
+    await recordSubscriberEvent(subscriber.id, 'welcome_paused', { reason: 'mail_paused' });
+    return;
+  }
   const apiKey = await getResendApiKey();
   if (!apiKey) return;
   const unsubscribeUrl = `${SITE}/api/unsubscribe/?id=${subscriber.id}`;

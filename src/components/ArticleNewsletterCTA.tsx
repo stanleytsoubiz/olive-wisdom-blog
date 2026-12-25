@@ -21,6 +21,20 @@ export default function ArticleNewsletterCTA() {
       <p className="text-sm text-stone-600 leading-relaxed font-sans max-w-[560px]">
         新文章與研究更新會公布在網站上；官方社群與 LINE 正在籌備中，開通後會在此公布，歡迎常回來看看。
       </p>
+      <p className="text-sm text-stone-600 leading-relaxed font-sans mt-4">
+        先拿一份判讀工具在手邊：
+        <a
+          href="/lead-magnet/olive-wisdom-quick-card.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-olive-700 hover:text-olive-900 font-medium underline underline-offset-4 ml-1"
+        >
+          下載《橄欖油判讀速查卡》入門版 PDF →
+        </a>
+        <span className="block text-xs text-stone-500 mt-1">
+          站內直接下載，不需留信箱、不寄信。
+        </span>
+      </p>
       <p className="text-xs text-stone-500 leading-relaxed font-sans mt-6 pt-5 border-t border-olive-200">
         證據來源與評級標準：
         <Link href="/evidence/" className="text-olive-700 hover:text-olive-900 font-medium underline underline-offset-4 ml-1">
