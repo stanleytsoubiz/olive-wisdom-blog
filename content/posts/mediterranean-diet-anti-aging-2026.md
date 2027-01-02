@@ -2,8 +2,8 @@
 title: "地中海飲食實踐手冊：都市生活裡，多酚怎麼吃夠？"
 slug: "mediterranean-diet-anti-aging-2026"
 date: "2026-04-29"
-updated: "2026-12-16"
-lastChecked: "2026-12-16"
+updated: "2027-01-01"
+lastChecked: "2027-01-01"
 excerpt: "地中海飲食不僅僅是關於橄欖油。本手冊教你如何在高節奏都市生活中，透過數據化的飲食管理，把研究觀察到與端粒保護相關的飲食模式帶進每天的廚房。"
 category: "lifestyle"
 author: "知橄生活研究團隊"
@@ -73,7 +73,7 @@ PREDIMED-Plus 研究（Fernández de la Puente et al., 2021）探討地中海飲
 
 ### 機制三：腸道菌相指標（免疫力的隱形根基）
 
-高纖維、高多酚的地中海飲食結構，與 *Lactobacillus* 與 *Bifidobacterium* 等益菌增殖指標有相關，與促炎性菌群下降有相關。橄欖油多酚本身有**益生元（Prebiotic，即被腸道益菌利用的成分）特性**，與腸道菌代謝產物——短鏈脂肪酸（SCFAs）——的抗炎指標有相關。
+高纖維、高多酚的地中海飲食結構，與 *Lactobacillus* 與 *Bifidobacterium* 等益菌增殖指標有相關，與促炎性菌群下降有相關。橄欖油多酚本身有**益生元（Prebiotic，即被腸道益菌利用的成分）特性**，與腸道菌代謝產物——短鏈脂肪酸（SCFAs）——的抗炎指標有相關。橄欖油多酚與腸道菌相、認知變化之間的完整機制與證據邊界，我們另在[橄欖油腸道菌與認知變化的 PREDIMED-Plus 機制解析](/blog/evoo-gut-microbiome-predimed-plus-mechanism)中拆解。
 
 ## 核心公式：2026 年的「2+1+1 標準餐盤」
 
